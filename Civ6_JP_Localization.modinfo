@@ -1245,6 +1245,9 @@
 		<Criteria id="F_Mods__99_Others__SilkAndSpice_InGameCriteria">
 			<ModInUse>5cbe861e-1e8d-4bfe-9de2-148c2c6b7958</ModInUse>
 		</Criteria>
+		<Criteria id="F_Mods__99_Others__SukritactSimpleUIAdjustments_InGameCriteria">
+			<ModInUse>805cc499-c534-4e0a-bdce-32fb3c53ba38</ModInUse>
+		</Criteria>
 		<Criteria id="F_Mods__99_Others__UrbanIdentities_GameModeEnabled">
 			<ConfigurationValueMatches>
 				<Group>Game</Group>
@@ -4299,6 +4302,20 @@
 			</Properties>
 			<File>Mods/99_Others/SilkAndSpice/Text_SilkRoads.sql</File>
 		</UpdateText>
+		<UpdateText id="SSUIA_UpdateText">
+			<Criteria>F_Mods__99_Others__SukritactSimpleUIAdjustments_InGameCriteria</Criteria>
+			<Properties>
+				<LoadOrder>20000</LoadOrder>
+			</Properties>
+			<File>Mods/99_Others/SukritactSimpleUIAdjustments/Localisation.sql</File>
+		</UpdateText>
+		<ImportFiles id="SSUIA_AddUserInterfaces">
+			<Criteria>F_Mods__99_Others__SukritactSimpleUIAdjustments_InGameCriteria</Criteria>
+			<Properties>
+				<LoadOrder>30</LoadOrder>
+			</Properties>
+			<File>Mods/99_Others/SukritactSimpleUIAdjustments/Suk_YieldTT.lua</File>
+		</ImportFiles>
 		<DoNothing id="UrbanIdentities_JP_Translation_Disabler_InGameActions">
 			<Criteria>F_Mods__99_Others__UrbanIdentities_InGameCriteria</Criteria>
 			<Properties>
@@ -4637,6 +4654,8 @@
 		<File>Mods/99_Others/Misc/Misc.sql</File>
 		<File>Mods/99_Others/Misc/UI.sql</File>
 		<File>Mods/99_Others/SilkAndSpice/Text_SilkRoads.sql</File>
+		<File>Mods/99_Others/SukritactSimpleUIAdjustments/Localisation.sql</File>
+		<File>Mods/99_Others/SukritactSimpleUIAdjustments/Suk_YieldTT.lua</File>
 		<File>Mods/99_Others/UrbanIdentities/Suk_UrbanIdentities_CivilopediaLocalisation.sql</File>
 		<File>Mods/99_Others/UrbanIdentities/Suk_UrbanIdentities_Localisation.sql</File>
 		<File>Mods/99_Others/UrbanIdentities_More/ML_UrbanIdentities_Text.sql</File>

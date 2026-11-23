@@ -323,6 +323,7 @@ Appeal, Loyalty and Prestige (Diplo VP) Font Iconsのアイコン置換部分は
 | [Extended Eras](https://steamcommunity.com/sharedfiles/filedetails/?id=2123444827) |  |
 | [Silk & Spice: Trade Route Rework](https://steamcommunity.com/sharedfiles/filedetails/?id=2794935656) |  |
 | [Immersive Dialogue](https://steamcommunity.com/sharedfiles/filedetails/?id=871120445) |  |
+| [Sukritact's Simple UI Adjustments（SSUIA）](https://steamcommunity.com/sharedfiles/filedetails/?id=939149009) |  |
 | [Sukritact's Urban Identities](https://steamcommunity.com/sharedfiles/filedetails/?id=3305272656) |  |
 | [More Urban Identities](https://steamcommunity.com/sharedfiles/filedetails/?id=3683594177) |  |
 | [Show your ability](https://steamcommunity.com/sharedfiles/filedetails/?id=3329078130) |  |
