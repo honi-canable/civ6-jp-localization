@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="Suk_AnyRework_Text">
+			<Properties><LoadOrder>10002</LoadOrder></Properties>
+			<File>Suk_Any_Rework_Localisation.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Suk_AnyRework_Text">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>Suk_Any_Rework_Localisation.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

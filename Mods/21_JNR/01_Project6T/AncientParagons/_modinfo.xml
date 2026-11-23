@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="8b1e0073-88e9-43e8-b899-fa9baccc2086">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>6T_AGP_Text_JP.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+		<UpdateText id="UpdateText"> 
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>NaturalWonders_Suk.sql</File>
+		</UpdateText>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText"> 
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>Wonders_Albro.sql</File>
+			<File>Wonders_Others.sql</File>
+			<File>NaturalWonders_Suk.sql</File>
+			<File>Wonders_Suk.sql</File>
+		</UpdateText>
+
+		<UpdateDatabase id="UpdateDatabase"> 
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>CivilopediaInsert.sql</File>
+		</UpdateDatabase>
+			
+	</InGameActions>
+</Mod>

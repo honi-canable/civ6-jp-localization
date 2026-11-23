@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="50c021d6-8d28-44ca-bba4-ad68d3f8936e">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+      	<!-- JP Translation Disabler -->
+		<DoNothing id="CB_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="a14e86d8-0b5d-46cd-863f-86d1d92c207c" action_id="Cli_Pack_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>14</LoadOrder></Properties>
+			<File>CB_Carbon_Recapture_Text.sql</File>
+			<File>CB_Decommission_Text.sql</File>
+			<File>CB_Deforestation_Text.sql</File>
+			<File>CB_Severe_Weather_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

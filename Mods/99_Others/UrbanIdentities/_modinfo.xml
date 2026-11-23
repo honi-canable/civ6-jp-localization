@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="b21bf49d-565e-42bb-a4e9-379a9facb54f">
+	<ActionCriteria>
+		
+		<Criteria id="GameModeEnabled">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>GAMEMODE_SUK_URBANIDENTITIES</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+		<DoNothing id="UrbanIdentities_JP_Translation_Disabler_FrontEndActions">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="c3a0b74d-bcaf-4013-af9e-d1fdfcd88483" action_id="Identities_Config_Text" />
+			<Exclude mod_id="c0e11696-b5a2-45fe-94d6-8003d94d9da7" action_id="Identities_Config_Text_ja" />
+		</DoNothing>
+
+
+		<UpdateText id="UpdateText">
+			<File>Suk_UrbanIdentities_Localisation.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+		<DoNothing id="UrbanIdentities_JP_Translation_Disabler_InGameActions">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="c3a0b74d-bcaf-4013-af9e-d1fdfcd88483" action_id="Identities_Text" />
+			<Exclude mod_id="c0e11696-b5a2-45fe-94d6-8003d94d9da7" action_id="Identities_Text_ja" />
+		</DoNothing>
+
+
+		<UpdateText id="UpdateText">
+			<Criteria>GameModeEnabled</Criteria>
+			<File>Suk_UrbanIdentities_Localisation.sql</File>
+			<File>Suk_UrbanIdentities_CivilopediaLocalisation.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

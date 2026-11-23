@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="5a18be19-df93-4322-a2d2-22c5b5087b36">
+	<ActionCriteria>	
+
+		<Criteria id="City_Lights_Criteria">
+			<ModInUse>95b955fc-2dd1-41c5-989e-0265d98a28bd</ModInUse>
+		</Criteria>
+		<Criteria id="DLC6" any="1">
+			<LeaderPlayable>Players:StandardPlayers::LEADER_GITARJA,Players:StandardPlayers::LEADER_JAYAVARMAN,StandardPlayers::LEADER_GITARJA,StandardPlayers::LEADER_JAYAVARMAN,Players:Expansion1_Players::LEADER_GITARJA,Players:Expansion2_Players::LEADER_JAYAVARMAN,Players:Expansion2_Players::LEADER_GITARJA,Players:Expansion2_Players::LEADER_JAYAVARMAN</LeaderPlayable>
+		</Criteria>
+		<Criteria id="DLC8" any="1">
+			<LeaderPlayable>Players:StandardPlayers::LEADER_MENELIK,StandardPlayers::LEADER_MENELIK,Players:Expansion1_Players::LEADER_MENELIK,Players:Expansion2_Players::LEADER_MENELIK</LeaderPlayable>
+		</Criteria>
+		<Criteria id="DLC9" any="1">
+			<LeaderPlayable>Players:StandardPlayers::LEADER_BASIL,Players:StandardPlayers::LEADER_AMBIORIX,StandardPlayers::LEADER_BASIL,StandardPlayers::LEADER_AMBIORIX,Players:Expansion1_Players::LEADER_BASIL,Players:Expansion2_Players::LEADER_AMBIORIX,Players:Expansion2_Players::LEADER_BASIL,Players:Expansion2_Players::LEADER_AMBIORIX</LeaderPlayable>
+		</Criteria>
+		<Criteria id="CL_Diff_Easy">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_COST_DIFFICULTY_LEVEL</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Easy</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Diff_Hard">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_COST_DIFFICULTY_LEVEL</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Hard</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Civ_Changes_Minimal">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_INCLUDE_CIV_CHANGES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Minimal</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Civ_Changes_Full">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_INCLUDE_CIV_CHANGES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Full Integration</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Imp_Changes_Full">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_INCLUDE_IMP_CHANGES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Full Integration</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Multiplayer">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_GAME_MODE</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Multiplayer</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Gov_Changes_Full">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_INCLUDE_GOV_CHANGES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Full Integration</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Pol_Changes_Minimal">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_INCLUDE_POLICY_CHANGES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Minimal</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Pol_Changes_Full">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_INCLUDE_POLICY_CHANGES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Full Integration</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Won_Changes_Full">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_INCLUDE_WONDER_CHANGES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Full Integration</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="CL_Rel_Changes_Full">
+			<ConfigurationValueMatches>
+				<ConfigurationId>CL_INCLUDE_RELIGION_CHANGES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>Full Integration</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="CL_UpdateText">
+			<Properties><LoadOrder>300</LoadOrder></Properties>
+			<File>COREX_Civ_Text.xml</File>
+			<File>COREX_Civ02_Text.xml</File>
+			<File>COREX_Civ02_Text_KI.xml</File>
+			<File>COREX_Civ02_Text_NF_3.xml</File>
+			<File>COREX_GameData_Text.xml</File>
+			<File>COREX_Text_Imp.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_IMP">
+			<Properties><LoadOrder>400</LoadOrder></Properties>
+			<File>COREX_Civ_Imp_Text.xml</File>
+		</UpdateText>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="CL_UpdateText">
+			<File priority="30">COREX_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_NF_2">
+			<Properties>
+				<LoadOrder>150</LoadOrder>
+			</Properties>
+			<Criteria>DLC8</Criteria>
+			<File priority="40">COREX_Text_NF_2.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Diff_Hard">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Diff_Hard</Criteria>
+			<File priority="300">COREX_HARD_CONFIG_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Diff_Easy">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Diff_Easy</Criteria>
+			<File priority="300">COREX_EASY_CONFIG_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Civ">
+			<Properties>
+				<LoadOrder>150</LoadOrder>
+			</Properties>
+			<Criteria>CL_Civ_Changes_Minimal</Criteria>
+			<File priority="200">COREX_Civ_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Civ02">
+			<Properties>
+				<LoadOrder>150</LoadOrder>
+			</Properties>
+			<Criteria>CL_Civ_Changes_Full</Criteria>
+			<File>COREX_Civ_Text.xml</File>
+			<File>COREX_Civ02_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Civ02_KI">
+			<Properties>
+				<LoadOrder>150</LoadOrder>
+			</Properties>
+			<Criteria>DLC6</Criteria>
+			<Criteria>CL_Civ_Changes_Full</Criteria>
+			<File>COREX_Civ02_Text_KI.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Civ02_NF_3">
+			<Properties>
+				<LoadOrder>150</LoadOrder>
+			</Properties>
+			<Criteria>DLC9</Criteria>
+			<Criteria>CL_Civ_Changes_Full</Criteria>
+			<File>COREX_Civ02_Text_NF_3.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_MultiP">
+			<Properties>
+				<LoadOrder>250</LoadOrder>
+			</Properties>
+			<Criteria>CL_Multiplayer</Criteria>
+			<Criteria>CL_Imp_Changes_Full</Criteria>
+			<File>COREX_Text_Imp_MP.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Gov">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Gov_Changes_Full</Criteria>
+			<File>COREX_Text_Governers.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Imp">
+			<Properties>
+				<LoadOrder>150</LoadOrder>
+			</Properties>
+			<Criteria>CL_Imp_Changes_Full</Criteria>
+			<File>COREX_Text_Imp.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Civ_Imp">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Civ_Changes_Minimal</Criteria>
+			<Criteria>CL_Imp_Changes_Full</Criteria>
+			<File>COREX_Civ_Imp_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Civ02_Imp">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Civ_Changes_Full</Criteria>
+			<Criteria>CL_Imp_Changes_Full</Criteria>
+			<File>COREX_Civ_Imp_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Pol">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Pol_Changes_Minimal</Criteria>
+			<File>COREX_Policy_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Pol02">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Pol_Changes_Full</Criteria>
+			<File>COREX_Policy_Text.xml</File>
+			<File>COREX_Policy02_Text.xml</File>
+		</UpdateText>
+
+		<UpdateText id="CL_UpdateText_Won">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Won_Changes_Full</Criteria>
+			<File>COREX_Wonder_Text.xml</File>
+		</UpdateText>
+		
+		<UpdateText id="CL_UpdateText_Rel">
+			<Properties>
+				<LoadOrder>200</LoadOrder>
+			</Properties>
+			<Criteria>CL_Rel_Changes_Full</Criteria>
+			<File>COREX_ReligionBeliefs02_Text.xml</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4cf11700-4bc8-4581-94ea-c39dfa9585cd">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Greenery_Preserve_Text">
+			<Properties><LoadOrder>501</LoadOrder></Properties>
+			<File>PreserveAdjustments_Text.sql</File>
+			<File>PreserveProject_Text.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+
+		<!-- Napoleon gives Wild Card slot -->
+		<Criteria id="GP_Napoleon_Wild_Criteria">
+			<ModInUse>b820e209-c336-7275-b44f-1636a8bedbe5</ModInUse>
+		</Criteria>
+		<Criteria id="GP_Napoleon_Wild_Config_Criteria">
+			<ModIsEnabled>b820e209-c336-7275-b44f-1636a8bedbe5</ModIsEnabled>
+		</Criteria>
+
+		<!-- Noyans -->
+		<Criteria id="GP_Noyans_Criteria">
+			<ModInUse>b820e109-c316-1488-b44f-1635a8bedbe5</ModInUse>
+		</Criteria>
+		<Criteria id="GP_Noyans_Config_Criteria">
+			<ModIsEnabled>b820e109-c316-1488-b44f-1635a8bedbe5</ModIsEnabled>
+		</Criteria>
+
+		<!-- Napoleonic Era -->
+		<Criteria id="GP_Napoleon_Criteria">
+			<ModInUse>b820e109-c316-8841-b44f-1635a8bedbe5</ModInUse>
+		</Criteria>
+		<Criteria id="GP_Napoleon_Config_Criteria">
+			<ModIsEnabled>b820e109-c316-8841-b44f-1635a8bedbe5</ModIsEnabled>
+		</Criteria>
+
+		<!-- Hannibal -->
+		<Criteria id="GP_Hannibal_Criteria">
+			<ModInUse>b820e109-c326-1848-b44f-1635a8bedbe5</ModInUse>
+		</Criteria>
+		<Criteria id="GP_Hannibal_Config_Criteria">
+			<ModIsEnabled>b820e109-c326-1848-b44f-1635a8bedbe5</ModIsEnabled>
+		</Criteria>
+				
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<!-- Hannibal -->
+		<UpdateText id="GP_Hannibal_TEXTn">
+			<Criteria>GP_Hannibal_Config_Criteria</Criteria>
+			<File>GreatHannibals_Localisation.xml</File>
+		</UpdateText>
+			
+		<!-- Noyans -->
+		<UpdateText id="GP_Noyans_TEXTn">
+			<Criteria>GP_Noyans_Config_Criteria</Criteria>
+			<File>GreatKhans_Localisation.xml</File>
+		</UpdateText>
+			
+		<!-- Napoleonic Era -->
+		<UpdateText id="GP_Napoleon_TEXTn">
+			<Criteria>GP_Napoleon_Config_Criteria</Criteria>
+			<File>GreatNapoleons_Localisation.xml</File>
+		</UpdateText>
+			
+		<!-- Napoleon gives Wild Card slot -->
+		<UpdateText id="GP_Napoleon_Wild_GameText">
+			<Criteria>GP_Napoleon_Wild_Config_Criteria</Criteria>
+			<File>PLATI_NAPOLEON_GameText.xml</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- Hannibal -->
+		<UpdateText id="GP_Hannibal_TEXTn">
+			<Criteria>GP_Hannibal_Criteria</Criteria>
+			<File>GreatHannibals_Localisation.xml</File>
+		</UpdateText>
+			
+		<!-- Noyans -->
+		<UpdateText id="GP_Noyans_TEXTn">
+			<Criteria>GP_Noyans_Criteria</Criteria>
+			<File>GreatKhans_Localisation.xml</File>
+		</UpdateText>
+			
+		<!-- Napoleonic Era -->
+		<UpdateText id="GP_Napoleon_TEXTn">
+			<Criteria>GP_Napoleon_Criteria</Criteria>
+			<File>GreatNapoleons_Localisation.xml</File>
+		</UpdateText>
+			
+		<!-- Napoleon gives Wild Card slot -->
+		<UpdateText id="GP_Napoleon_Wild_GameText">
+			<Criteria>GP_Napoleon_Wild_Criteria</Criteria>
+			<File>PLATI_NAPOLEON_GameText.xml</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

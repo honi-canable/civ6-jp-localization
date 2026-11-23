@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+			<Replace Tag="LOC_BUILDING_COREXB_TIER2_GOL_ALT_DESCRIPTION" Language="ja_JP">
+				<Text>オランダ固有の制度。物流産業を置き換える。[NEWLINE][NEWLINE]この都市のすべての都市区に、その生産力 [ICON_PRODUCTION] 隣接ボーナスに等しい [ICON_GOLD] ゴールドを与え、この都市に即座に交易ポストを提供する。労働者ユニットが都市改善オースト＝インディッシュ・ハウスを建設できるようになる。[NEWLINE][NEWLINE]オースト＝インディッシュ・ハウス：[ICON_GOLD] ゴールド+2。隣接する海岸地形から追加の [ICON_GOLD] ゴールド+1。国際および国内の [ICON_TradeRoute] 交易ルートから [ICON_GOLD] ゴールド+2。この都市で最初のオースト＝インディッシュ・ハウス改善に対して [ICON_TradeRoute] 交易ルートの容量+1。飛行の技術を研究すると、その [ICON_GOLD] ゴールドに等しい [ICON_Tourism] 観光を提供する。</Text>
+			</Replace>
+
+		<Replace Tag="LOC_IMP_CL_DUTCH_WAREHOUSE_NAME" Language="ja_JP">
+			<Text>オースト＝インディッシュ・ハウス</Text>
+		</Replace>
+
+			<Replace Tag="LOC_IMP_CL_DUTCH_WAREHOUSE_DESCRIPTION" Language="ja_JP">
+				<Text>労働者が都市改善オースト＝インディッシュ・ハウスを建設できるようになる。海岸に隣接する平坦な地形に建設しなければならない。[NEWLINE][NEWLINE][ICON_GOLD] ゴールド+2。隣接する海岸地形から追加の [ICON_GOLD] ゴールド+1。国際および国内 of [ICON_TradeRoute] 交易ルートから [ICON_GOLD] ゴールド+2。この都市で最初のオースト＝インディッシュ・ハウス改善に対して [ICON_TradeRoute] 交易ルートの容量+1。飛行の技術を研究すると、その [ICON_GOLD] ゴールドに等しい [ICON_Tourism] 観光を提供する。</Text>
+			</Replace>
+
+			<Replace Tag="LOC_BUILDING_COREXA_TIER2_CUL_ALT_DESCRIPTION" Language="ja_JP">
+				<Text>アズテック固有の制度。芸術家ギルドを置き換える。[NEWLINE][NEWLINE]湖に隣接している場合、古典都市区に [ICON_AMENITIES] 快適性+3を与える。労働者ユニットが都市改善テオカリを建設できるようになる。[NEWLINE][NEWLINE]テオカリ：[ICON_FOOD] 食料+1、[ICON_PRODUCTION] 生産力+1。隣接するテオカリから追加の [ICON_PRODUCTION] 生産力+1、隣接する区域から [ICON_FAITH] 信仰力+2。飛行の技術を研究すると、その [ICON_FAITH] 信仰力に等しい [ICON_Tourism] 観光を提供する。都市は最初のテオカリ改善から [ICON_Amenities] 快適性+1を受け取る。少なくとも3つの陸地タイルに隣接する海岸に建設しなければならない。</Text>
+			</Replace>
+
+		<Replace Tag="LOC_IMP_CL_AZTEC_LANDMARK_NAME" Language="ja_JP">
+			<Text>テオカリ</Text>
+		</Replace>
+
+			<Replace Tag="LOC_IMP_CL_AZTEC_LANDMARK_DESCRIPTION" Language="ja_JP">
+				<Text>労働者が都市改善テオカリを建設できるようになる。少なくとも3つの陸地タイルに隣接する海岸に建設しなければならない。[NEWLINE][NEWLINE][ICON_FOOD] 食料+1、[ICON_PRODUCTION] 生産力+1。隣接するテオカリから追加の [ICON_PRODUCTION] 生産力+1、隣接する区域から [ICON_FAITH] 信仰力+2。飛行の技術を研究すると、その [ICON_FAITH] 信仰力に等しい [ICON_Tourism] 観光を提供する。都市は最初のテオカリ改善から [ICON_Amenities] 快適性+1を受け取る。</Text>
+			</Replace>
+
+			<Replace Tag="LOC_BUILDING_COREXC_TIER2_CUL_ALT_DESCRIPTION" Language="ja_JP">
+				<Text>アメリカ固有の制度。起業家を置き換える。[NEWLINE][NEWLINE][ICON_AMENITIES] 快適性+6を提供する高級資源パーソナルコンピュータ [ICON_RESOURCE_COREEX_COMPUTERS] を1つ無料で提供する。この都市のすべての都市区に +100% の [ICON_SCIENCE] 科学力隣接ボーナスを与える。労働者ユニットが都市改善シリコンバレーを建設できるようになる。[NEWLINE][NEWLINE]シリコンバレー：[ICON_SCIENCE] 科学力+4、[ICON_CULTURE] 文化+4。この都市が所有する、隣接する商業ハブ、キャンパス、産業地帯の区域に、それぞれのタイプに対応する [ICON_GreatPerson] 大人物ポイント+4と +100% の区域隣接ボーナスを与える。維持に [ICON_Gold] ゴールド8が必要。1つの都市につき1つしか建設できない。</Text>
+			</Replace>
+
+		<Replace Tag="LOC_IMP_CL_AMERICA_INNOVATION_CENTER_NAME" Language="ja_JP">
+			<Text>シリコンバレー</Text>
+		</Replace>		
+
+			<Replace Tag="LOC_IMP_CL_AMERICA_INNOVATION_CENTER_DESCRIPTION" Language="ja_JP">
+				<Text>労働者が都市改善シリコンバレーを建設できるようになる。[NEWLINE][NEWLINE][ICON_SCIENCE] 科学力+4、[ICON_CULTURE] 文化+4。この都市が所有する、隣接する商業ハブ、キャンパス、産業地帯の区域に、それぞれのタイプに対応する [ICON_GreatPerson] 大人物ポイント+4と +100% の区域隣接ボーナスを与える。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Gold] ゴールド8が必要。1つの都市につき1つしか建設できない。[ENDCOLOR]</Text>
+			</Replace>
+			
+	</LocalizedText>
+</GameData>

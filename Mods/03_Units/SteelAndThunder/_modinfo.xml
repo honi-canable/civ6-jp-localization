@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+
+		<Criteria id="SnT_UE_Criteria">
+			<ModInUse>01159f41-7ca0-4181-84cf-2f2c912edfdd</ModInUse>
+		</Criteria>
+		
+		<Criteria id="SnT_UU_Criteria">
+			<ModInUse>a1fe0ce2-ca98-4998-a0c9-2aa1639eb6d0</ModInUse>
+		</Criteria>
+		<Criteria id="SnT_UU_Config_Criteria">
+			<ModIsEnabled>a1fe0ce2-ca98-4998-a0c9-2aa1639eb6d0</ModIsEnabled>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- Steel and Thunder: Unique Units -->
+		<UpdateText id="SnT_UU_Text">
+			<Criteria>SnT_UU_Config_Criteria</Criteria>
+			<Properties><LoadOrder>10001</LoadOrder></Properties>
+			<File>MoarUniqueUnits_LocalisationText_ja_JP.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+	
+		<!-- Steel and Thunder: Unit Expansion -->
+		<UpdateText id="SnT_UE_Text">
+			<Criteria>SnT_UE_Criteria</Criteria>
+			<Properties><LoadOrder>10001</LoadOrder></Properties>
+			<File>UnitExpansion_LocalisationText_ja_JP.sql</File>
+		</UpdateText>
+		<UpdateText id="SnT_Text">
+			<Properties><LoadOrder>10002</LoadOrder></Properties>
+			<Criteria>SnT_UE_Criteria</Criteria>
+			<File>SnT_AdditionalText.sql</File>
+		</UpdateText>
+
+		<!-- Steel and Thunder: Unique Units -->
+		<UpdateText id="SnT_UU_Text">
+			<Criteria>SnT_UU_Criteria</Criteria>
+			<Properties><LoadOrder>10002</LoadOrder></Properties>
+			<File>MoarUniqueUnits_LocalisationText_ja_JP.sql</File>
+		</UpdateText>
+		<UpdateDatabase id="SnT_UU_Text">
+			<Criteria>SnT_UU_Criteria</Criteria>
+			<Properties><LoadOrder>10002</LoadOrder></Properties>
+			<File>MoarUniqueUnits_LocalisationDatabase_ja_JP.sql</File>
+		</UpdateDatabase>
+
+	</InGameActions>
+</Mod>

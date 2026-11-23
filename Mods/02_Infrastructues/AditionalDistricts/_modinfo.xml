@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+		<Criteria id="HospitalDistrict_Criteria">
+			<ModInUse>892445ff-1ff8-4c6b-9cb5-58f80a31cf24</ModInUse>
+		</Criteria>
+		<Criteria id="LightIndustrialZone_Criteria">
+			<ModInUse>f450a0d2-9801-4824-a333-5685f90d0f46</ModInUse>
+		</Criteria>
+		<Criteria id="MaritimeDistrict_Criteria">
+			<ModInUse>41730ebc-2995-44da-87d4-a60e65751cd9</ModInUse>
+		</Criteria>
+		<Criteria id="WalledQuarter_Criteria">
+			<ModInUse>468f9027-7220-4b0c-8602-209501b3cf34</ModInUse>
+		</Criteria>
+		<Criteria id="ModularAdjacencyBonuses_Criteria">
+			<ModInUse>eaffc7c2-21d2-47e5-a060-ae55780d1337</ModInUse>
+		</Criteria>
+		<Criteria id="MarinePreserve_Criteria">
+			<ModInUse>161a30cc-36bd-4076-a950-7910a2496fd9</ModInUse>
+		</Criteria>
+		<Criteria id="AgriculturalDistrict_Criteria">
+			<ModInUse>de7af20f-843f-4a69-b32a-136af6fb2115</ModInUse>
+		</Criteria>
+		<Criteria id="GeneratorDistrict_Criteria">
+			<ModInUse>2aa92dd3-8465-418e-89e6-e9470dcae93e</ModInUse>
+		</Criteria>
+		<Criteria id="LimeBridges_Criteria">
+			<ModInUse>ccf5951c-1090-4241-8c14-13ab6de30300</ModInUse>
+		</Criteria>
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="HospitalDistrict_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>HospitalDistrict_Criteria</Criteria>
+			<File>HospitalDistrict_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="LightIndustrialZone_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>LightIndustrialZone_Criteria</Criteria>
+			<File>LightIndustrialZone_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="MaritimeDistrictExpansion_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>MaritimeDistrict_Criteria</Criteria>
+			<File>MaritimeDistrictExpansion_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="AgriculturalDistrict_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>AgriculturalDistrict_Criteria</Criteria>
+			<File>AgriculturalDistrict_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="LimeBridges_Text"> 
+			<Properties><LoadOrder>150</LoadOrder></Properties>
+			<Criteria>LimeBridges_Criteria</Criteria>
+			<File>LimeBridges_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="ModularAdjacencyBonuses_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>ModularAdjacencyBonuses_Criteria</Criteria>
+			<File>ModularAdjacencyBonuses_Text.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="HospitalDistrict_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>HospitalDistrict_Criteria</Criteria>
+			<File>HospitalDistrict_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="LightIndustrialZone_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>LightIndustrialZone_Criteria</Criteria>
+			<File>LightIndustrialZone_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="MaritimeDistrictExpansion_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>MaritimeDistrict_Criteria</Criteria>
+			<File>MaritimeDistrictExpansion_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="WalledQuarter_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>WalledQuarter_Criteria</Criteria>
+			<File>WalledQuarter_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="MarinePreserve_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>MarinePreserve_Criteria</Criteria>
+			<File>MarinePreserve_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="AgriculturalDistrict_Text"> 
+			<Properties><LoadOrder>20010</LoadOrder></Properties>
+			<Criteria>AgriculturalDistrict_Criteria</Criteria>
+			<File>AgriculturalDistrict_Text.sql</File>
+			<File>Text_Agronomist.sql</File>
+		</UpdateText>
+		<UpdateText id="GeneratorDistrict_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>GeneratorDistrict_Criteria</Criteria>
+			<File>GeneratorDistrict_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="LimeBridges_Text"> 
+			<Properties><LoadOrder>150</LoadOrder></Properties>
+			<Criteria>LimeBridges_Criteria</Criteria>
+			<File>LimeBridges_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="ModularAdjacencyBonuses_Text"> 
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<Criteria>ModularAdjacencyBonuses_Criteria</Criteria>
+			<File>ModularAdjacencyBonuses_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

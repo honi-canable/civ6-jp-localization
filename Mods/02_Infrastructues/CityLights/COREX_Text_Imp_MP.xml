@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- IMPROVEMENTS - Multiplayer Text -->
+
+			<Replace Tag="LOC_IMP_CL_FOOD_FACTORY_DESCRIPTION" Language="ja_JP">
+				<Text>労働者が改善：缶詰工場を建設できるようになる。1つの都市につき1つしか建設できない。[NEWLINE][NEWLINE][ICON_Food] 食料+6を提供する。所有都市が [ICON_Power] 電力を供給されている必要がある。[NEWLINE][NEWLINE]維持に [ICON_Power] 電力2と [ICON_Gold] ゴールド4が必要。</Text>
+			</Replace>		
+			
+	</LocalizedText>
+</GameData>

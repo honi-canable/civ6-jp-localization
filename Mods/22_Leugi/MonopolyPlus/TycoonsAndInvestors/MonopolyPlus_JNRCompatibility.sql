@@ -1,0 +1,1 @@
+DELETE FROM Unit_BuildingPrereqs WHERE Unit = 'UNIT_LEU_TYCOON';

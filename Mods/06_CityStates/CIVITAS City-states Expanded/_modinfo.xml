@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6">
+	<ActionCriteria>	
+
+		<Criteria id="XP1" any="1">
+			<GameCoreInUse>Expansion1,Expansion2</GameCoreInUse>
+		</Criteria>
+
+		<Criteria id="Ethiopia">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_ETHIOPIA_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+		<Criteria id="XP1_Ethiopia">
+			<GameCoreInUse>Expansion1</GameCoreInUse>
+			<GameCoreInUse inverse="1">Expansion2</GameCoreInUse>
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_ETHIOPIA_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+		<Criteria id="XP2_Ethiopia">
+			<GameCoreInUse>Expansion2</GameCoreInUse>
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_ETHIOPIA_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+		<Criteria id="CSE_Consular_Toggle">
+			<GameCoreInUse>Expansion2</GameCoreInUse>
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_CONSULAR_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+		<Criteria id="XP2_Ethiopia_Consular">
+			<GameCoreInUse>Expansion2</GameCoreInUse>
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_ETHIOPIA_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_CONSULAR_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+		<Criteria id="MMSS_Criteria">
+			<ModInUse>58ecce8a-d3df-430a-b135-280908153662</ModInUse>
+		</Criteria>
+
+		<Criteria id="CSE_Cooks_Criteria">
+			<ModInUse>97a0f1af-eb58-4a86-81a3-12da95ea72f4</ModInUse>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10001</LoadOrder></Properties>
+			<File>CSE_Localisation.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="CSE_Text">
+			<Properties><LoadOrder>10140</LoadOrder></Properties>
+			<File>CSE_Localisation.sql</File>
+		</UpdateText>
+		
+		<UpdateText id="CSE_Text_XP1">
+			<Properties><LoadOrder>10141</LoadOrder></Properties>
+			<Criteria>XP1</Criteria>
+			<File>CSE_Localisation_XP1.sql</File>
+		</UpdateText>
+	
+		<UpdateText id="CSE_Text_Ethiopia">
+			<Properties><LoadOrder>10181</LoadOrder></Properties>
+			<Criteria>Ethiopia</Criteria>
+			<File>CSE_Localisation_Ethiopia.sql</File>
+		</UpdateText>
+		
+		<UpdateText id="CSE_Text_Ethiopia_XP1">
+			<Properties><LoadOrder>10182</LoadOrder></Properties>
+			<Criteria>XP1_Ethiopia</Criteria>
+			<File>CSE_Localisation_XP1_Ethiopia.sql</File>
+		</UpdateText>
+		
+		<UpdateText id="CSE_Text_Ethiopia_XP2">
+			<Properties><LoadOrder>10182</LoadOrder></Properties>
+			<Criteria>XP2_Ethiopia</Criteria>
+			<File>CSE_Localisation_XP1_Ethiopia.sql</File>
+		</UpdateText>
+		
+		<UpdateText id="CSE_Text_XP2">
+			<Properties><LoadOrder>100013</LoadOrder></Properties>
+			<Criteria>CSE_Consular_Toggle</Criteria>
+			<File>CSE_Localisation_XP2.sql</File>
+		</UpdateText>
+		
+		<UpdateText id="CSE_Consular_Ethiopia_Text">
+			<Properties><LoadOrder>100015</LoadOrder></Properties>
+			<Criteria>XP2_Ethiopia_Consular</Criteria>
+			<File>CSE_Localisation_XP2_Ethiopia.sql</File>
+		</UpdateText>
+
+		<UpdateText id="CSE_MMSS_Text">
+			<Properties><LoadOrder>10141</LoadOrder></Properties>
+			<Criteria>MMSS_Criteria</Criteria>
+			<Criteria>CSE_Cooks_Criteria</Criteria>
+			<File>Cooks/CityStatesExpanded_MoreMaritimeSeasideSectors.sql</File>
+		</UpdateText>
+
+		<UpdateText id="CSE_MMSS_Ethiopia_Text">
+			<Properties><LoadOrder>10182</LoadOrder></Properties>
+			<Criteria>Ethiopia</Criteria>
+			<Criteria>MMSS_Criteria</Criteria>
+			<Criteria>CSE_Cooks_Criteria</Criteria>
+			<File>Cooks/CityStatesExpanded_MoreMaritimeSeasideSectors_Ethiopia.sql</File>
+		</UpdateText>
+			
+	</InGameActions>
+</Mod>

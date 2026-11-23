@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FIRSTPIRATE_NAME" Language="ja_JP">
+			<Text>バーソロミュー・ロバーツ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FIRSTPIRATE_ACTIVE" Language="ja_JP">
+			<Text>隣接する敵ユニット（蛮族以外も含む）を支配する。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FIRSTPIRATE_PASSIVE" Language="ja_JP">
+			<Text>隣接するルネサンス時代および産業時代の海洋ユニットは [ICON_Promotion] 沿岸襲撃が可能となる。沿岸襲撃が [ICON_GOLD] ゴールドにボーナスをもたらす。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_BARTHOLOMEW_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>沿岸襲撃が可能。沿岸襲撃が [ICON_GOLD] ゴールドにボーナスをもたらす。</Text>
+		</Replace>
+		<!--  -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ARABPIRATE_NAME" Language="ja_JP">
+			<Text>ジャビル・アル・ジャルハミ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ARABPIRATE_ACTIVE" Language="ja_JP">
+			<Text>2タイル以内のすべての敵ユニットに50ポイントのダメージを与える。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ARABPIRATE_PASSIVE" Language="ja_JP">
+			<Text>隣接する産業時代および近代の海洋ユニットは [ICON_Promotion] 沿岸襲撃が可能となる。沿岸襲撃が [ICON_GOLD] ゴールドにボーナスをもたらす。</Text>
+		</Replace>
+		<!--  -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_BLACKBEARD_NAME" Language="ja_JP">
+			<Text>エドワード・ティーチ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BLACKBEARD_ACTIVE" Language="ja_JP">
+			<Text>敵の領土の港区域で発動。陣形を組んでいる海洋軍事ユニットの購入コストの250%に等しい [ICON_GOLD] ゴールドを獲得。</Text>
+		</Replace>
+		<!--  -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_INDIAN_PIRATE_NAME" Language="ja_JP">
+			<Text>カナージ・アングリア</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_INDIAN_PIRATE_ACTIVE" Language="ja_JP">
+			<Text>敵の領土の港区域で発動。発動した都市の無防備な区域1つにつき、無償の私掠船ユニットを獲得。</Text>
+		</Replace>
+		<!--  -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DUTCH_PIRATE_NAME" Language="ja_JP">
+			<Text>ピート・ハイン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_DUTCH_PIRATE_ACTIVE" Language="ja_JP">
+			<Text>2タイル以内の私掠船は、隣接する蛮族ユニットを支配できる。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_PIET_HEYN_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する蛮族ユニットを支配する。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_PIET_HEYN_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する蛮族ユニットを支配する。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

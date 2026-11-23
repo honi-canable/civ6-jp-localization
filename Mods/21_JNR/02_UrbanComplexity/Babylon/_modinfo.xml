@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="352c2630-46eb-4ce4-b40e-d1c3d03d7b6c">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1300</LoadOrder></Properties>
+			<File>UC_Babylon_Text.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1300</LoadOrder></Properties>
+			<File>UC_Babylon_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- POLICIES -->
+
+			<!-- INSULAE -->
+
+				<Replace Tag="LOC_POLICY_INSULAE_DESCRIPTION" Language="ja_JP">
+					<Text>少なくとも3つの専門区域がある都市において、古典期の都市区に対する [ICON_PRODUCTION] 生産力+25%。</Text>
+				</Replace>
+
+			<!-- COLLECTIVISM -->
+
+				<Replace Tag="LOC_POLICY_COLLECTIVIZATION_DESCRIPTION_XP2" Language="ja_JP">
+					<Text>国内 [ICON_TradeRoute] 交易ルートは [ICON_Production] 生産力+2、[ICON_Food] 食料+4。また、農村コミュニティごとに [ICON_GOLD] ゴールド+3を獲得する。</Text>
+				</Replace>
+
+			<!-- MEDINA QUARTER -->
+
+				<Replace Tag="LOC_POLICY_MEDINA_QUARTER_DESCRIPTION" Language="ja_JP">
+					<Text>都市区区域は [ICON_HOUSING] 住宅+2と +5% の成長を提供する。</Text>
+				</Replace>				
+
+	</LocalizedText>
+</GameData>

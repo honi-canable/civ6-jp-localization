@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="30ca2aac-177e-402d-9bb3-8398102f6aa7">
+	<ActionCriteria>	
+		<!-- Civilizations Expanded -->	
+		<Criteria id="MOD_CX">
+	  		<ModInUse>644fa20f-0686-4195-b71a-68ff3392daa7</ModInUse>		
+		</Criteria>
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="UC_JP_Translation_Config_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="ExpLight_Config_ConfigText"/>
+		</DoNothing>
+
+		<UpdateText id="UC_ExpLight_Config_Text">
+			<Properties><LoadOrder>206</LoadOrder></Properties>
+			<File>UC_Light_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="TextModSupport_CX_Config" criteria="MOD_CX">
+			<Properties><LoadOrder>501</LoadOrder></Properties>
+			<File>UC_Light_Text_CX.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="UC_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="ExpLight_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UC_ExpLight_Text">
+			<Properties><LoadOrder>11206</LoadOrder></Properties>
+			<File>UC_Light_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="TextModSupport_CX" criteria="MOD_CX">
+			<Properties><LoadOrder>11501</LoadOrder></Properties>
+			<File>UC_Light_Text_CX.sql</File>
+		</UpdateText>
+		<UpdateText id="TextModSupport_RwF">
+			<Properties><LoadOrder>11501</LoadOrder></Properties>
+			<File>UC_Light_Text_RwF.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

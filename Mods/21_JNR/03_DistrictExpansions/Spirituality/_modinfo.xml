@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="1047a269-38a8-4cee-b70a-a7681015eed7">
+	<ActionCriteria>
+		<Criteria id="UC">
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_GatheringStorm">
+			<ModInUse inverse="1">1B394FE9-23DC-4868-8F0A-5220CB8FB427</ModInUse>
+			<!-- Ethiopia DLC -->
+			<ModInUse inverse="1">4af91b6e-fc1a-4789-9c22-d939baadec5d</ModInUse>
+			<!-- ReCiv CSB -->
+			<ModInUse inverse="1">7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_CSB">
+			<ModInUse inverse="1">1B394FE9-23DC-4868-8F0A-5220CB8FB427</ModInUse>
+			<!-- Ethiopia DLC -->
+			<ModInUse>4af91b6e-fc1a-4789-9c22-d939baadec5d</ModInUse>
+			<!-- ReCiv CSB -->
+			<ModInUse inverse="1">7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_Ethiopia">
+			<ModInUse>1B394FE9-23DC-4868-8F0A-5220CB8FB427</ModInUse>
+			<!-- Ethiopia DLC -->
+			<ModInUse inverse="1">7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_CSE">
+			<ModInUse>7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_CSE_Ethiopia">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_ETHIOPIA_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_CX">
+			<ModInUse>644fa20f-0686-4195-b71a-68ff3392daa7</ModInUse>
+			<!-- Civilizations Expanded -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_RE">
+			<ModInUse>c6775ded-6693-474a-ade5-b4c51d932bd8</ModInUse>
+			<!-- Religion Expanded -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_AmunRa">
+			<ModInUse>e7662efb-ce66-442f-a5f8-bc6593d8cb65</ModInUse>
+			<!-- Precinct of Amun-Ra -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_Tibet">
+			<ModInUse>c9952976-07a3-4035-a902-b85cab20c60f</ModInUse>
+			<!-- Ngawang Lobsang Gyatso (Tibet) -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+	</ActionCriteria>
+	<FrontEndActions>
+		<DoNothing id="JP_DE_Spirituality_FrontEndActions_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_ConfigText" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextModSupport_CX_Config" />
+		</DoNothing>
+		<UpdateText id="JP_DE_Spirituality_FrontEndActions_ConfigText">
+			<Properties>
+				<LoadOrder>260</LoadOrder>
+			</Properties>
+			<File>UC_REL_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_FrontEndActions_TextModSupport_CX_Config">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_REL_Text_CX.sql</File>
+		</UpdateText>
+	</FrontEndActions>
+	<InGameActions>
+		<DoNothing id="JP_DE_Spirituality_InGameActions_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextBase" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextCS" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextCS_Ethiopia" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextModSupport_AmunRa" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextModSupport_CSB" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextModSupport_CSE" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextModSupport_CSE_Ethiopia" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextModSupport_CX" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextModSupport_RE" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Rel_TextModSupport_RwF" />
+		</DoNothing>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextBase" criteria="UC">
+			<Properties>
+				<LoadOrder>260</LoadOrder>
+			</Properties>
+			<File>UC_REL_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextCS" criteria="CS_GatheringStorm">
+			<Properties>
+				<LoadOrder>262</LoadOrder>
+			</Properties>
+			<File>UC_REL_Text_CS_GS.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextCS_Ethiopia" criteria="CS_Ethiopia">
+			<Properties>
+				<LoadOrder>262</LoadOrder>
+			</Properties>
+			<File>UC_REL_Text_CS_Ethiopia.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextModSupport_CSB" criteria="CS_CSB">
+			<Properties>
+				<LoadOrder>262</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_REL_Text_CS_CSB.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextModSupport_CSE" criteria="CS_CSE">
+			<Properties>
+				<LoadOrder>262</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_REL_Text_CS_CSE_Default.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextModSupport_CSE_Ethiopia" criteria="CS_CSE_Ethiopia">
+			<Properties>
+				<LoadOrder>263</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_REL_Text_CS_CSE_Ethiopia.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextModSupport_CX" criteria="MOD_CX">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_REL_Text_CX.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextModSupport_RwF" criteria="UC">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_REL_Text_RwF.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextModSupport_RE" criteria="MOD_RE">
+			<Properties>
+				<LoadOrder>262</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_REL_Text_RE.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Spirituality_InGameActions_TextModSupport_AmunRa" criteria="MOD_AmunRa">
+			<Properties>
+				<LoadOrder>264</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_REL_Text_AmunRa.sql</File>
+		</UpdateText>
+	</InGameActions>
+</Mod>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="383e7753-bea6-4ff1-9ee4-e78c59f11c4f">
+	<ActionCriteria>	
+	
+		<!-- Leugi's Monopoly++ -->
+		<Criteria id="MnTycoons_Criteria">
+			<ModInUse>b248a322-3e2a-4a6a-830a-6b0d1f3435fc</ModInUse>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="RC_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+          	<Exclude mod_id="b5490bde-22aa-4d04-8c5e-b8a5fb6a41d2" action_id="Ski_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10000</LoadOrder></Properties>
+			<File>II_SR_Text.sql</File>
+		</UpdateText>
+
+		<UpdateText id="UpdateText_MnCompatibility">
+          	<Criteria>MnTycoons_Criteria</Criteria>
+			<Properties><LoadOrder>10001</LoadOrder></Properties>
+			<File>II_SR_Text_MnCompatibility.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

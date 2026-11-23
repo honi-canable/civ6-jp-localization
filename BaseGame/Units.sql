@@ -1,0 +1,72 @@
+
+-- #region 汎用ユニット
+
+UPDATE LocalizedText
+SET Text = "近代の支援ユニット。隣接するユニットの回復力が向上する。補給部隊に隣接した状態で移動を開始したユニットは [ICON_Movement] 移動力+1。"
+WHERE Language = 'ja_JP' And Tag = 'LOC_UNIT_SUPPLY_CONVOY_DESCRIPTION';
+
+UPDATE LocalizedText
+SET Text = Text || "原住民の集落の調査や自然遺産の発見からも経験値を獲得できる。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_SCOUT_DESCRIPTION', 'LOC_UNIT_RANGER_DESCRIPTION', 'LOC_UNIT_SPEC_OPS_DESCRIPTION', 'LOC_UNIT_SKIRMISHER_DESCRIPTION');
+
+UPDATE LocalizedText
+SET Text = Text || "対騎兵ユニットに対して [ICON_Strength] 戦闘力+5。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_WARRIOR_DESCRIPTION', 'LOC_UNIT_SWORDSMAN_DESCRIPTION', 'LOC_UNIT_MUSKETMAN_DESCRIPTION', 'LOC_UNIT_INFANTRY_DESCRIPTION', 'LOC_UNIT_MECHANIZED_INFANTRY_DESCRIPTION', 'LOC_UNIT_MAN_AT_ARMS_DESCRIPTION', 'LOC_UNIT_LINE_INFANTRY_DESCRIPTION');
+
+UPDATE LocalizedText
+SET Text = Text || "騎兵ユニットに対して [ICON_Strength] 戦闘力+10。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_SPEARMAN_DESCRIPTION', 'LOC_UNIT_PIKEMAN_DESCRIPTION', 'LOC_UNIT_AT_CREW_DESCRIPTION', 'LOC_UNIT_MODERN_AT_DESCRIPTION', 'LOC_UNIT_PIKE_AND_SHOT_DESCRIPTION');
+
+UPDATE LocalizedText
+SET Text = Text || "区域と海洋ユニットに対して [ICON_Ranged] 長距離戦闘力-17。支配領域を行使しない。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_SLINGER_DESCRIPTION', 'LOC_UNIT_ARCHER_DESCRIPTION', 'LOC_UNIT_CROSSBOWMAN_DESCRIPTION', 'LOC_UNIT_FIELD_CANNON_DESCRIPTION', 'LOC_UNIT_MACHINE_GUN_DESCRIPTION');
+
+UPDATE LocalizedText
+SET Text = Text || "敵支配領域の影響を受けない。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_HORSEMAN_DESCRIPTION', 'LOC_UNIT_CAVALRY_DESCRIPTION', 'LOC_UNIT_HELICOPTER_DESCRIPTION', 'LOC_UNIT_HEAVY_CHARIOT_DESCRIPTION', 'LOC_UNIT_KNIGHT_DESCRIPTION', 'LOC_UNIT_MODERN_ARMOR_DESCRIPTION', 'LOC_UNIT_TANK_DESCRIPTION', 'LOC_UNIT_NUCLEAR_SUBMARINE_DESCRIPTION', 'LOC_UNIT_SUBMARINE_DESCRIPTION', 'LOC_UNIT_COURSER_DESCRIPTION', 'LOC_UNIT_CUIRASSIER_DESCRIPTION', 'LOC_UNIT_PRIVATEER_DESCRIPTION', "LOC_UNIT_DL_MEDIEVAL_PIRATE_DESCRIPTION");
+UPDATE LocalizedText
+SET Text = REPLACE(Text, "支配領域を無視できる", "")
+WHERE Language = 'ja_JP' And Tag = 'LOC_UNIT_TANK_DESCRIPTION';
+
+UPDATE LocalizedText
+SET Text = Text || "陸上ユニットに対して [ICON_Bombard] 砲撃戦闘力-17。支配領域を行使しない。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_CATAPULT_DESCRIPTION', 'LOC_UNIT_BOMBARD_DESCRIPTION', 'LOC_UNIT_ARTILLERY_DESCRIPTION', 'LOC_UNIT_ROCKET_ARTILLERY_DESCRIPTION', 'LOC_UNIT_TREBUCHET_DESCRIPTION');
+
+UPDATE LocalizedText
+SET Text = Text || "訓練後にユニットを統合して艦隊や大艦隊を編成することができない。"
+WHERE Language = 'ja_JP' And Tag = 'LOC_UNIT_AIRCRAFT_CARRIER_DESCRIPTION';
+
+UPDATE LocalizedText
+SET Text = Text || "区域に対して [ICON_Ranged] 長距離戦闘力-17。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_BIPLANE_DESCRIPTION', 'LOC_UNIT_FIGHTER_DESCRIPTION', 'LOC_UNIT_JET_FIGHTER_DESCRIPTION');
+
+UPDATE LocalizedText
+SET Text = Text || "陸上ユニットに対して [ICON_Bombard] 砲撃戦闘力-17。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_BOMBER_DESCRIPTION', 'LOC_UNIT_JET_BOMBER_DESCRIPTION');
+
+-- #endregion
+
+-- #region 固有ユニット
+UPDATE LocalizedText
+SET Text = "マプチェ固有のルネサンス時代の軽騎兵ユニット。戦略資源を消費せずに訓練できる。友好的な領土から4タイル以内にいる場合、 [ICON_Strength] 戦闘力+5。略奪にかかる消費 [ICON_Movement] 移動力1。"
+WHERE Language = 'ja_JP' And Tag = 'LOC_UNIT_MAPUCHE_MALON_RAIDER_DESCRIPTION';
+
+UPDATE LocalizedText
+SET Text = REPLACE (Text, '大司令官が退職能力を発動する際、一定の範囲内にいると体力が完全に回復する。', "大司令官が退職能力を発動する際、範囲内にいると体力が完全に回復する。")
+WHERE Language = 'ja_JP' And Tag = 'LOC_UNIT_COLOMBIAN_LLANERO_DESCRIPTION';
+UPDATE LocalizedText
+SET Text = REPLACE (Text, 'のユニット。', "の軽騎兵ユニット。")
+WHERE Language = 'ja_JP' And Tag = 'LOC_UNIT_COLOMBIAN_LLANERO_DESCRIPTION';
+-- #endregion
+
+-- #region ユニットアビリティ
+UPDATE LocalizedText
+SET Text = "森、熱帯雨林、丘陵のない平坦なタイルから移動をはじめると [ICON_Movement] 移動力+1。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_ABILITY_HEAVY_CHARIOT_DESCRIPTION', 'LOC_ABILITY_LIGHT_CHARIOT_DESCRIPTION');
+-- #endregion
+
+-- #region ユニットレベルアップ
+UPDATE LocalizedText
+SET Text = REPLACE(Text, 'ジャングル', '熱帯雨林')
+WHERE Language = 'ja_JP' And Tag IN ('LOC_PROMOTION_SENTRY_DESCRIPTION', 'LOC_PROMOTION_CHOKE_POINTS_DESCRIPTION', 'LOC_ABILITY_IGNORE_TERRAIN_COST_DESCRIPTION', 'LOC_ABILITY_IGNORE_TERRAIN_COST_DESCRIPTION');
+-- #endregion

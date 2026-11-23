@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+
+		<Criteria id="MedievalPirate_Criteria">
+			<ModInUse>1d396ebb-6554-4f17-ad44-c95f600b2185</ModInUse>
+		</Criteria>
+		<Criteria id="MedievalPirate_Config_Criteria">
+			<ModIsEnabled>1d396ebb-6554-4f17-ad44-c95f600b2185</ModIsEnabled>
+		</Criteria>
+
+		<Criteria id="AircraftCarriersPerfected_Criteria">
+			<ModInUse>fda41661-187f-4079-9546-9c88b6de0b1d</ModInUse>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="Units_Text">
+			<Criteria>MedievalPirate_Config_Criteria</Criteria>
+			<Properties><LoadOrder>15000</LoadOrder></Properties>
+			<File>pirate.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Units_Text">
+			<Properties><LoadOrder>15000</LoadOrder></Properties>
+			<File>units.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Units_Text">
+			<Criteria>MedievalPirate_Criteria</Criteria>
+			<Properties><LoadOrder>15000</LoadOrder></Properties>
+			<File>pirate.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Units_Text">
+			<Criteria>AircraftCarriersPerfected_Criteria</Criteria>
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>AircraftCarrier.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="b2007676-c4b2-447e-b553-bc41a6d268c5">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="Unique_JP_Translation_Config_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="38221c79-2c9c-487f-95bd-3655e9ae687d" action_id="Babylon_Config_Text"/>
+		</DoNothing>
+
+		<!-- CIVILIZATION VI: WALLS OF BABYLON -->
+		<UpdateText id="BabylonWall_Text">
+			<File>Babylon_Walls_Text.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="Unique_JP_Translation_Config_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="38221c79-2c9c-487f-95bd-3655e9ae687d" action_id="Babylon_Text"/>
+		</DoNothing>
+
+		<!-- CIVILIZATION VI: WALLS OF BABYLON -->
+		<UpdateText id="BabylonWall_Text">
+			<File>Babylon_Walls_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

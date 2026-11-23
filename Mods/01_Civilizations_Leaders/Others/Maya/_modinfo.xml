@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="be5b6091-8219-4d62-8b75-e2492adbccd8">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- Maya Rework: Long Count Calender -->
+		<UpdateText id="MayaRework_LongCountCalender_Text">
+			<Properties><LoadOrder>400000</LoadOrder></Properties>
+			<File>MayaRework_LongCount_ConfigText.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- Maya Rework: Long Count Calender -->
+		<UpdateText id="MayaRework_LongCountCalender_Text">
+			<Properties><LoadOrder>400000</LoadOrder></Properties>
+			<File>MayaRework_LongCount_ConfigText.sql</File>
+			<File>MayaRework_LongCount_Text.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Tag="GREATPERSON_NAPOLEON_BONAPARTE_ACTIVE_PLATI_TEXT" Language="ja_JP"><Text>ワイルドカード政策スロット+1。</Text></Replace>
+	</LocalizedText>
+</GameData>

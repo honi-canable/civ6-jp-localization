@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="73b1478a-73bf-4907-8914-b1b5acca388b">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+      	<!-- JP Translation Disabler -->
+		<DoNothing id="BD_JP_Translation_Config_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="a14e86d8-0b5d-46cd-863f-86d1d92c207c" action_id="Wetland_Config_Text"/>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="Wetland_Config_Text"/>
+		</DoNothing>
+		
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>19001</LoadOrder></Properties>
+			<File>Wetlands_Text_Config.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+      	<!-- JP Translation Disabler -->
+		<DoNothing id="BD_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="a14e86d8-0b5d-46cd-863f-86d1d92c207c" action_id="Wetland_Text"/>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="Wetland_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<File>Wetlands_Text.sql</File>
+			<File>Wetlands_Text_Config.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

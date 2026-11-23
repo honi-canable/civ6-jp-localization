@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="1bd6e042-25c3-4584-9bc3-66f1ce3bd249">
+	<ActionCriteria>	
+		<Criteria id="DE_Religion_Criteria">
+			<ModInUse>1047a269-38a8-4cee-b70a-a7681015eed7</ModInUse>
+		</Criteria>
+		<Criteria id="Greenery_Preserve_Criteria">
+			<ModInUse>4cf11700-4bc8-4581-94ea-c39dfa9585cd</ModInUse>
+		</Criteria>
+		<Criteria id="Garden_NotExclussive">
+			<ConfigurationValueMatches>
+				<ConfigurationId>LEU_GARDEN_PLUS_PRESERVES_SETUP</ConfigurationId>
+				<Group>Game</Group>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+	</ActionCriteria>
+
+	<FrontEndActions>
+		<UpdateText id="Greenery_Garden_Config_Text">
+		<File>GardenConfig_Texts.sql</File>
+	</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Greenery_Garden_Text">
+			<Properties><LoadOrder>2001</LoadOrder></Properties>
+			<File>Garden_Texts.sql</File>
+			<File>GardenProject_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Greenery_Garden_JNRTextCompatibility">
+			<Properties><LoadOrder>3001</LoadOrder></Properties>
+			<Criteria>DE_Religion_Criteria</Criteria>
+			<File>Garden_Compatibility_JNR_HolySite.sql</File>
+		</UpdateText>
+		<UpdateText id="Greenery_Garden_NaturalistTextPreserve">
+			<Properties><LoadOrder>4501</LoadOrder></Properties>
+			<Criteria>Greenery_Preserve_Criteria</Criteria>
+			<File>Garden_Texts_PreserveAdjustments.sql</File>
+		</UpdateText>
+		<UpdateText id="Greenery_Garden_RemoveExclussiveTexts">
+			<Properties><LoadOrder>4001</LoadOrder></Properties>
+			<Criteria>Garden_NotExclussive</Criteria>
+			<File>GardenConfig_Texts.sql</File>
+		</UpdateText>
+		<UpdateText id="Greenery_Garden_GardenTextsPreserveExclusivity">
+			<Properties>
+				<LoadOrder>5001</LoadOrder>
+			</Properties>
+			<File>Garden_Texts_PreserveExclusivity.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

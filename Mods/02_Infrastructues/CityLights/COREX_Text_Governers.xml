@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<Replace Tag="LOC_IMP_CL_CUSTOMES_HOUSE_NAME" Language="ja_JP">
+			<Text>税関</Text>
+		</Replace>		
+
+					<Replace Tag="LOC_IMP_CL_CUSTOMES_HOUSE_DESCRIPTION" Language="ja_JP">
+						<Text>徴税人の昇進を持つ財務官総督が配置され、かつ都市区区域がある都市に建設できる総督固有の都市改善。陸地に隣接する海岸地形に建設しなければならない。[NEWLINE][NEWLINE][ICON_Gold] ゴールド+3。目的地となる都市にある高級資源と戦略資源1つにつき、[ICON_TradeRoute] 交易ルートが [ICON_GOLD] ゴールド+1を獲得する。別の税関に隣接して建設することはできない。</Text>
+					</Replace>
+
+								<Replace Tag="LOC_IMP_CL_CUSTOMES_HOUSE_GOL" Language="ja_JP">
+									<Text>隣接する税関改善から [ICON_GOLD] ゴールド +{1_num}。</Text>
+								</Replace>
+
+		<Replace Tag="LOC_IMP_CL_WAYSTATION_NAME" Language="ja_JP">
+			<Text>宿場町</Text>
+		</Replace>		
+
+					<Replace Tag="LOC_IMP_CL_WAYSTATION_DESCRIPTION" Language="ja_JP">
+						<Text>運輸大臣の昇進を持つ調査官総督が配置された都市に建設できる総督固有の改善。[NEWLINE][NEWLINE][ICON_PRODUCTION] 生産力+1、[ICON_Gold] ゴールド+1。首都への道路を即座に敷設し、4タイル以内にある友好的な都市に快適性 [ICON_AMENITIES] +1を与える。蒸気機関を研究すると、すべての区域に鉄道が敷設され、すべての宿場町に [ICON_PRODUCTION] 生産力+1を与える。</Text>
+					</Replace>
+
+		<!-- GOVERNER -->
+
+		<Replace Tag="LOC_GOVERNOR_PROMOTION_BUILDER_GUILDMASTER_DESCRIPTION" Language="ja_JP">
+			<Text>この都市で生産されたすべての労働者、農民、鉱夫、漁師は労働力（使用回数）+1を獲得する。</Text>
+		</Replace>
+
+			<Replace Tag="LOC_IMP_CL_CENTRAL_PARK_NAME" Language="ja_JP">
+				<Text>都市公園</Text>
+			</Replace>		
+
+						<Replace Tag="LOC_IMP_CL_CENTRAL_PARK_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善都市公園を建設できるようになる。[NEWLINE][NEWLINE][ICON_CULTURE] 文化+2、アピール+1。隣接する都市公園および区域ごとに追加の [ICON_CULTURE] 文化+1。この都市における最初の都市公園改善に対して快適性 [ICON_AMENITIES] +2。飛行の技術を研究すると、その [ICON_CULTURE] 文化に等しい [ICON_Tourism] 観光を提供する。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Gold] ゴールド4が必要。[ENDCOLOR]</Text>
+						</Replace>
+
+									<Replace Tag="LOC_IMP_CL_CENTRAL_PARK_CUL" Language="ja_JP">
+										<Text>隣接する都市公園改善から [ICON_CULTURE] 文化 +{1_num}。</Text>
+									</Replace>		
+
+			<Replace Tag="LOC_GOVERNOR_PROMOTION_PARKS_RECREATION_NAME" Language="ja_JP">
+				<Text>運輸大臣</Text>
+			</Replace>		
+
+						<Replace Tag="LOC_GOVERNOR_PROMOTION_PARKS_RECREATION_DESCRIPTION" Language="ja_JP">
+							<Text>宿場町改善を建設可能になる。[NEWLINE][NEWLINE][ICON_PRODUCTION] 生産力+1、[ICON_Gold] ゴールド+1。首都への道路を提供し、4タイル以内にある都市に快適性 [ICON_AMENITIES] +1を与える。蒸気機関の研究により、すべての区域に鉄道が敷設され、すべての宿場町に [ICON_PRODUCTION] 生産力+1を与える。</Text>
+						</Replace>									
+
+			<Replace Tag="LOC_BUILDING_COREXB_TIER2_CUL_DESCRIPTION" Language="ja_JP">
+				<Text>効果はこの都市にのみ適用される。[NEWLINE][NEWLINE]素敵なアピールのタイルに建設された際、この都市のすべての都市区に [ICON_TOURISM] 観光+2を与える。アピールが2高くなるごと（最大8まで）に、この観光ボーナスは2倍になる。労働者ユニットが都市改善都市公園を建設できるようになる。[NEWLINE][NEWLINE]都市公園：[ICON_CULTURE] 文化+2、アピール+1。隣接する都市公園および区域ごとに追加の [ICON_CULTURE] 文化+1。この都市における最初の都市公園改善に対して快適性 [ICON_AMENITIES] +2。飛行の技術を研究すると、その [ICON_CULTURE] 文化に等しい [ICON_Tourism] 観光を提供する。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Gold] ゴールド4が必要。[ENDCOLOR]</Text>
+			</Replace>
+
+		<Replace Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_CONTRACTOR_DESCRIPTION" Language="ja_JP">
+			<Text>農村コミュニティ区域が一切ない都市で、ゴールド [ICON_Gold] を使用して区域を購入できるようになる。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_DIVINE_ARCHITECT_DESCRIPTION" Language="ja_JP">
+			<Text>農村コミュニティ区域が一切ない都市で、信仰力 [ICON_FAITH] を使用して区域を購入できるようになる。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_TAX_COLLECTOR_DESCRIPTION" Language="ja_JP">
+			<Text>都市の [ICON_Citizen] 人口1ごとに、1ターンあたり [ICON_Gold] ゴールド+2。都市内に固有の都市改善税関を建設できるようになる。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

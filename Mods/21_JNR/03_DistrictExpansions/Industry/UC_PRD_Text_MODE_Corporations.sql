@@ -1,0 +1,69 @@
+INSERT OR REPLACE INTO LocalizedText (Tag, Language, Text)
+VALUES	
+-- Unique building
+		('LOC_BUILDING_KEIRETSU_NAME_UC_JNR', 'ja_JP',						'系列企業'),
+		('LOC_BUILDING_KEIRETSU_DESCRIPTION_UC_JNR', 'ja_JP',				'日本固有の工業地帯の建造物。{LOC_BUILDING_JNR_FREIGHT_YARD_NAME}を置き換える。この都市はプロジェクトに対する [ICON_Production] 生産力+25%。[NEWLINE]戦略資源の備蓄上限+20 (標準のスピードで)。[NEWLINE][NEWLINE]この都市を目的地とする国内 [ICON_TradeRoute] 交易路の [ICON_Production] 生産力+1。'),
+
+-- Factories
+		('LOC_BUILDING_JNR_MODE_MACHINES_NAME', 'ja_JP',					'機械工場'),
+		('LOC_BUILDING_JNR_MODE_MACHINES_DESCRIPTION', 'ja_JP',				'この建造物による [ICON_Production] 生産力は、6タイル以内にある他の都市にも与えられる (他の商品工場と累積しない)。[NEWLINE]この都市で [ICON_RESOURCE_JNR_MACHINES] 機械を用いた商品を作成できる。[NEWLINE]{LOC_PRODUCT_JNR_MACHINES_BONUS_DESCRIPTION}'),
+		('LOC_BUILDING_JNR_MODE_FERTILIZERS_NAME', 'ja_JP',					'肥料工場'),
+		('LOC_BUILDING_JNR_MODE_FERTILIZERS_DESCRIPTION', 'ja_JP',			'この建造物による [ICON_Production] 生産力と [ICON_Food] 食料は、6タイル以内にある他の都市にも与えられる (他の商品工場と累積しない)。[NEWLINE]この都市で [ICON_RESOURCE_JNR_FERTILIZERS] 肥料を用いた商品を作成できる。[NEWLINE]{LOC_PRODUCT_JNR_FERTILIZERS_BONUS_DESCRIPTION}'),
+		('LOC_BUILDING_JNR_MODE_ELECTRONICS_NAME', 'ja_JP',					'電子機器工場'),
+		('LOC_BUILDING_JNR_MODE_ELECTRONICS_DESCRIPTION', 'ja_JP',			'この建造物による [ICON_Production] 生産力と [ICON_Science] 科学力は、6タイル以内にある他の都市にも与えられる (他の商品工場と累積しない)。[NEWLINE]この都市で [ICON_RESOURCE_JNR_ELECTRONICS] 電子機器を用いた商品を作成できる。[NEWLINE]{LOC_PRODUCT_JNR_ELECTRONICS_BONUS_DESCRIPTION}'),
+		('LOC_BUILDING_JNR_MODE_SOUVENIRS_NAME', 'ja_JP',					'土産物工場'),
+		('LOC_BUILDING_JNR_MODE_SOUVENIRS_DESCRIPTION', 'ja_JP',				'この建造物による [ICON_Production] 生産力と [ICON_Culture] 文化力は、6タイル以内にある他の都市にも与えられる (他の商品工場と累積しない)。[NEWLINE]この都市で [ICON_RESOURCE_JNR_SOUVENIRS] 土産物を用いた商品を作成できる。[NEWLINE]{LOC_PRODUCT_JNR_SOUVENIRS_BONUS_DESCRIPTION}'),
+		('LOC_BUILDING_JNR_MODE_PHARMA_NAME', 'ja_JP',						'製薬工場'),
+		('LOC_BUILDING_JNR_MODE_PHARMA_DESCRIPTION', 'ja_JP',				'この建造物による [ICON_Production] 生産力と [ICON_Faith] 信仰力は、6タイル以内にある他の都市にも与えられる (他の商品工場と累積しない)。[NEWLINE]この都市で [ICON_RESOURCE_JNR_PHARMA] 医薬品を用いた商品を作成できる。[NEWLINE]{LOC_PRODUCT_JNR_PHARMA_BONUS_DESCRIPTION}'),
+		('LOC_BUILDING_JNR_MODE_PLASTICS_NAME', 'ja_JP',					'プラスチック工場'),
+		('LOC_BUILDING_JNR_MODE_PLASTICS_DESCRIPTION', 'ja_JP',				'この建造物による [ICON_Production] 生産力と [ICON_Gold] ゴールドは、6タイル以内にある他の都市にも与えられる (他の商品工場と累積しない)。[NEWLINE]この都市で [ICON_RESOURCE_JNR_PLASTICS] プラスチックを用いた商品を作成できる。[NEWLINE]{LOC_PRODUCT_JNR_PLASTICS_BONUS_DESCRIPTION}'),
+
+-- Resources
+		('LOC_RESOURCE_JNR_MACHINES_NAME', 'ja_JP',							'機械'),
+		('LOC_RESOURCE_JNR_FERTILIZERS_NAME', 'ja_JP',						'肥料'),
+		('LOC_RESOURCE_JNR_ELECTRONICS_NAME', 'ja_JP',						'電子機器'),
+		('LOC_RESOURCE_JNR_SOUVENIRS_NAME', 'ja_JP',						'土産物'),
+		('LOC_RESOURCE_JNR_PHARMA_NAME', 'ja_JP',							'医薬品'),
+		('LOC_RESOURCE_JNR_PLASTICS_NAME', 'ja_JP',							'プラスチック'),
+		('LOC_RESOURCE_JNR_MACHINES__NAME', 'ja_JP',						'機械'),
+		('LOC_RESOURCE_JNR_FERTILIZERS__NAME', 'ja_JP',						'肥料'),
+		('LOC_RESOURCE_JNR_ELECTRONICS__NAME', 'ja_JP',						'電子機器'),
+		('LOC_RESOURCE_JNR_SOUVENIRS__NAME', 'ja_JP',						'土産物'),
+		('LOC_RESOURCE_JNR_PHARMA__NAME', 'ja_JP',							'医薬品'),
+		('LOC_RESOURCE_JNR_PLASTICS__NAME', 'ja_JP',						'プラスチック'),
+
+-- Great works
+		('LOC_GREATWORK_PRODUCT_JNR_MACHINES_X_NAME', 'ja_JP',				'量産機械'),
+		('LOC_GREATWORK_PRODUCT_JNR_FERTILIZERS_X_NAME', 'ja_JP',			'量産肥料'),
+		('LOC_GREATWORK_PRODUCT_JNR_ELECTRONICS_X_NAME', 'ja_JP',			'量産電子機器'),
+		('LOC_GREATWORK_PRODUCT_JNR_SOUVENIRS_X_NAME', 'ja_JP',				'量産土産物'),
+		('LOC_GREATWORK_PRODUCT_JNR_PHARMA_X_NAME', 'ja_JP',				'量産医薬品'),
+		('LOC_GREATWORK_PRODUCT_JNR_PLASTICS_X_NAME', 'ja_JP',				'量産プラスチック商品'),
+
+-- Products
+		('LOC_PRODUCT_JNR_MACHINES_BONUS_DESCRIPTION', 'ja_JP',				'[NEWLINE]この商品がある都市の施設のあるタイルの [ICON_Production] 生産力+1。[NEWLINE]作成開始時に [ICON_RESOURCE_IRON] 鉄30が必要。'),
+		('LOC_PRODUCT_JNR_FERTILIZERS_BONUS_DESCRIPTION', 'ja_JP',			'[NEWLINE]この商品がある都市の農場の [ICON_Food] 食料+2。[NEWLINE]作成開始時に [ICON_RESOURCE_NITER] 硝石30が必要。'),
+		('LOC_PRODUCT_JNR_ELECTRONICS_BONUS_DESCRIPTION', 'ja_JP',			'[NEWLINE]この商品がある都市の [ICON_Science] 科学力、 [ICON_Culture] 文化力、 [ICON_Faith] 信仰力+5%。[NEWLINE]この商品がある都市で活動する敵スパイの活動レベル+2。'),
+		('LOC_PRODUCT_JNR_SOUVENIRS_BONUS_DESCRIPTION', 'ja_JP',				'[NEWLINE]近代以降の他文明に対する、この商品がある都市の [ICON_Tourism] 観光力+25%。[NEWLINE]この商品がある都市の [ICON_AMENITIES] 快適性-1。この商品がある都市は、{LOC_WONDER_NAME}に隣接する区域1つにつき、さらに [ICON_AMENITIES] 快適性-1。'),
+		('LOC_PRODUCT_JNR_PHARMA_BONUS_DESCRIPTION', 'ja_JP',				'[NEWLINE]この商品がある都市の [ICON_Citizen] 市民1人につき、ターンごとの [ICON_Food] 食料+0.5、 [ICON_Gold] ゴールド-0.5。[NEWLINE]この商品がある都市の商業ハブと港の第3段階の建造物および空港1つにつき、ターンごとの [ICON_Favor] 外交的支持+1。'),
+		('LOC_PRODUCT_JNR_PLASTICS_BONUS_DESCRIPTION', 'ja_JP',				'[NEWLINE]この商品がある都市の近郊部1つにつき [ICON_Gold] ゴールド+10。[NEWLINE]この商品がある都市のすべてのタイルのアピール-1。'),
+
+-- Projects
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_MACHINES_NAME', 'ja_JP',			'[ICON_RESOURCE_JNR_MACHINES] 機械工場: 新商品の開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_MACHINES_SHORT_NAME', 'ja_JP',		'[ICON_RESOURCE_JNR_MACHINES] 機械の新商品開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_MACHINES_DESCRIPTION', 'ja_JP',	'[ICON_RESOURCE_JNR_MACHINES] 機械を用いた新商品を開発、発売する。[NEWLINE]注意: 自文明の都市に空きスロットがない場合、完成した商品は失われる。{LOC_PRODUCT_JNR_MACHINES_BONUS_DESCRIPTION}'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_FERTILIZERS_NAME', 'ja_JP',		'[ICON_RESOURCE_JNR_FERTILIZERS] 肥料工場: 新商品の開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_FERTILIZERS_SHORT_NAME', 'ja_JP',	'[ICON_RESOURCE_JNR_FERTILIZERS] 肥料の新商品開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_FERTILIZERS_DESCRIPTION', 'ja_JP',	'[ICON_RESOURCE_JNR_FERTILIZERS] 肥料を用いた新商品を開発、発売する。[NEWLINE]注意: 自文明の都市に空きスロットがない場合、完成した商品は失われる。{LOC_PRODUCT_JNR_FERTILIZERS_BONUS_DESCRIPTION}'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_ELECTRONICS_NAME', 'ja_JP',		'[ICON_RESOURCE_JNR_ELECTRONICS] 電子機器工場: 新商品の開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_ELECTRONICS_SHORT_NAME', 'ja_JP',	'[ICON_RESOURCE_JNR_ELECTRONICS] 電子機器の新商品開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_ELECTRONICS_DESCRIPTION', 'ja_JP',	'[ICON_RESOURCE_JNR_ELECTRONICS] 電子機器を用いた新商品を開発、発売する。[NEWLINE]注意: 自文明の都市に空きスロットがない場合、完成した商品は失われる。{LOC_PRODUCT_JNR_ELECTRONICS_BONUS_DESCRIPTION}'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_SOUVENIRS_NAME', 'ja_JP',			'[ICON_RESOURCE_JNR_SOUVENIRS] 土産物工場: 新商品の開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_SOUVENIRS_SHORT_NAME', 'ja_JP',	'[ICON_RESOURCE_JNR_SOUVENIRS] 土産物の新商品開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_SOUVENIRS_DESCRIPTION', 'ja_JP',	'[ICON_RESOURCE_JNR_SOUVENIRS] 土産物を用いた新商品を開発、発売する。[NEWLINE]注意: 自文明の都市に空きスロットがない場合、完成した商品は失われる。{LOC_PRODUCT_JNR_SOUVENIRS_BONUS_DESCRIPTION}'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_PHARMA_NAME', 'ja_JP',				'[ICON_RESOURCE_JNR_PHARMA] 製薬工場: 新商品の開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_PHARMA_SHORT_NAME', 'ja_JP',		'[ICON_RESOURCE_JNR_PHARMA] 医薬品の新商品開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_PHARMA_DESCRIPTION', 'ja_JP',		'[ICON_RESOURCE_JNR_PHARMA] 医薬品を用いた新商品を開発、発売する。[NEWLINE]注意: 自文明の都市に空きスロットがない場合、完成した商品は失われる。{LOC_PRODUCT_JNR_PHARMA_BONUS_DESCRIPTION}'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_PLASTICS_NAME', 'ja_JP',			'[ICON_RESOURCE_JNR_PLASTICS] プラスチック工場: 新商品の開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_PLASTICS_SHORT_NAME', 'ja_JP',		'[ICON_RESOURCE_JNR_PLASTICS] プラスチックの新商品開発'),
+		('LOC_PROJECT_CREATE_PRODUCT_JNR_PLASTICS_DESCRIPTION', 'ja_JP',	'[ICON_RESOURCE_JNR_PLASTICS] プラスチックを用いた新商品を開発、発売する。[NEWLINE]注意: 自文明の都市に空きスロットがない場合、完成した商品は失われる。{LOC_PRODUCT_JNR_PLASTICS_BONUS_DESCRIPTION}');

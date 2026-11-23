@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="46b3efa3-258c-446b-a56b-145d7fe7f45e">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- JP Translation Disabler -->
+		<DoNothing id="CP_JP_Translation_Config_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Domestic_Trade_CPSetupText"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>CaravansAndPilgrims_ConfigurationTexts.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="CP_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="DomesticTexxt"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10001</LoadOrder></Properties>
+			<File>DomesticTradeBonus_Texts.sql</File>
+			<File>AngkorWatRework_Texts.sql</File>
+			<File>JebelBarkalRework_Texts.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

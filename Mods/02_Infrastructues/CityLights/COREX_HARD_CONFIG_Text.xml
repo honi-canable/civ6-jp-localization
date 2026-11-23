@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- Easy Mode Descriptions -->
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_DESCRIPTION" Language="ja_JP">
+			<Text>他のすべての区域に標準の隣接ボーナスを提供し、またそれらから獲得する都心の第1段階の拡張区域。タイルのアピールに基づいて [ICON_Housing] 住宅を提供し、工業時代以降は成長ボーナスを提供する。都心および淡水の供給源（川、湖、山岳、オアシス）に隣接して建設しなければならない。[NEWLINE][NEWLINE][COLOR:Red]一部の基本タイル改善の効果を低下させる。都市の防御力を低下させ、高い維持費（ゴールド [ICON_Gold] -15）と快適性コスト（快適性 [ICON_Amenities] -4）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_DESCRIPTION" Language="ja_JP">
+			<Text>他のすべての区域に大の隣接ボーナスを提供し、またそれらから獲得する都心の第2段階の拡張区域。タイルのアピールに基づいて [ICON_Housing] 住宅を提供し、工業時代以降は成長ボーナスを提供する。都心および淡水の供給源（川、湖、山岳、オアシス）に隣接して建設しなければならない。[NEWLINE][NEWLINE][COLOR:Red]大半の基本タイル改善の効果を低下させる。都市の防御力を低下させ、非常に高い維持費（ゴールド [ICON_Gold] -20）と快適性コスト（快適性 [ICON_Amenities] -6）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_DESCRIPTION" Language="ja_JP">
+			<Text>他のすべての区域に最大の隣接ボーナスを提供し、またそれらから獲得する都心の第3段階の拡張区域。タイルのアピールに基づいて [ICON_Housing] 住宅を提供し、工業時代以降は成長ボーナスを提供する。都心および淡水の供給源（川、湖、山岳、オアシス）に隣接して建設しなければならない。[NEWLINE][NEWLINE][COLOR:Red]すべての基本タイル改善の効果を低下させる。都市の防御力を低下させ、極めて高い維持費（ゴールド [ICON_Gold] -25）と快適性コスト（快適性 [ICON_Amenities] -8）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREX_XIAN_DESCRIPTION" Language="ja_JP">
+			<Text>中国固有の、他のすべての区域に標準の隣接ボーナスを提供し、またそれらから獲得する区域。古典期の都市区を置き換える。タイルのアピールに基づいて [ICON_Housing] 住宅を提供する。[NEWLINE][NEWLINE][COLOR:Red]置き換える古典期の都市区よりも、維持費が高く（ゴールド [ICON_Gold] -15）、快適性のコストは低い（快適性 [ICON_AMENITIES] -3）。農村コミュニティ区域がある都市には建設できない。この区域を略奪すると、通常の3倍の [ICON_GOLD] ゴールドを産出する。[ENDCOLOR][NEWLINE][NEWLINE]隣接する{LOC_WONDER_NAME}から [ICON_CULTURE] 文化+2、隣接する運河から追加の [ICON_PRODUCTION] 生産力+2を獲得する。同じ都市に複数建設することができ、配置制限はない。基本タイル改善に対する標準のデバフは提供しない。</Text>
+		</Replace>	
+
+		<Replace Tag="LOC_DISTRICT_COREX_FUERTE_DESCRIPTION" Language="ja_JP">
+			<Text>スペイン固有の、他のすべての区域に大の隣接ボーナスを提供し、またそれらから獲得する区域。ルネサンス期の都市区の代替区域であり建設コストがより低いが、ルネサンス期の都市区と同じ都市には建設できない。[ICON_Housing] 住宅+4を提供し、工業時代以降は成長ボーナスを提供する。陸地に隣接する海岸または湖の地形に建設しなければならない。[NEWLINE][NEWLINE][COLOR:Red]高い維持費（ゴールド [ICON_Gold] -20）と快適性コスト（快適性 [ICON_Amenities] -6）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR][NEWLINE][NEWLINE]最初から外国貿易会社建物が建設された状態で開始する。植民地主義の社会制度をアンロックすると、物流産業建物が自動的に建設される。外国の大陸に建設された場合、首都に [ICON_Science] 科学力+10%、[ICON_Faith] 信仰力+15%、[ICON_Gold] ゴールド+15%を提供する。防御力を持ち、城壁によって攻撃可能。</Text>
+		</Replace>	
+
+		<Replace Tag="LOC_DISTRICT_COREX_ELYSEE_DESCRIPTION" Language="ja_JP">
+			<Text>フランス固有の、他のすべての区域に最大の隣接ボーナスを提供し、またそれらから獲得する区域。現代の都市区を置き換える。タイルのアピールに基づいて [ICON_Housing] 住宅を提供し、工業時代以降は成長ボーナスを提供する。[NEWLINE][NEWLINE][COLOR:Red]都市の防御力を低下させ、極めて高い維持費（ゴールド [ICON_Gold] -25）と快適性コスト（快適性 [ICON_Amenities] -8）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR][NEWLINE][NEWLINE]隣接する{LOC_WONDER_NAME}から [ICON_Culture] 文化+3を獲得する。工業時代以降、この都市から他の文明への [ICON_Tourism] 観光圧力が +50%、首都ではこのボーナスが [ICON_Tourism] 観光 +200% に増加する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREX_UPAPITHA_DESCRIPTION" Language="ja_JP">
+			<Text>インド固有の、他のすべての区域に標準の隣接ボーナスを提供し、またそれらから獲得する区域。古典期の都市区を置き換え、建設コストがより低い。タイルのアピールに基づいて [ICON_Housing] 住宅を提供する。[NEWLINE][NEWLINE][COLOR:Red]別の区域に隣接していることによる [ICON_Production] 生産力の隣接ボーナスを受け取らない。高い維持費（ゴールド [ICON_Gold] -15）と快適性コスト（快適性 [ICON_AMENITIES] -4）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR][NEWLINE][NEWLINE]農地および階段井戸の改善から大の [ICON_FAITH] 信仰力隣接ボーナスを獲得し、それらの同じ改善に [ICON_PRODUCTION] 生産力+2を提供する。農地は基本改善デバフの影響を受けない。配置制限はない。</Text>
+		</Replace>
+
+			<Replace Tag="LOC_TRAIT_CIVILIZATION_GAUL_DESCRIPTION" Language="ja_JP">
+				<Text>鉱山はすべての区域に小の隣接ボーナスを提供し、所有者不在の領土に文化爆弾を発動させ、[ICON_CULTURE] 文化+1を受け取る。農村コミュニティは専門区域に対する通常のマイナスの標準隣接ペナルティを提供しない。専門区域は別の区域に隣接していることによる小の隣接ボーナスを受け取らず、これらの区域は都心に隣接して建設できない。都市区区域は別の区域に隣接していることによる [ICON_Production] 生産力の隣接ボーナスを受け取らない。都市区区域は建設できない。</Text>
+			</Replace>
+
+	</LocalizedText>
+</GameData>

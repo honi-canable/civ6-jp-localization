@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="46861b79-4a6f-48cb-9df8-33b7eb4b760e">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>Suk_Trisong_Localisation.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Suk_Trisong_Text">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>Suk_Trisong_Localisation.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

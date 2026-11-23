@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="78aa4d0b-742a-4d7a-be7d-a8317d69fb30">
+	<ActionCriteria>	
+
+		<Criteria id="Monopolies_Mode">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>GAMEMODE_MONOPOLIES</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="Resources_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="Latin_Localisation"/>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="Latin_TextMode"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>15</LoadOrder></Properties>
+			<File>Latin American Resources_jp.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Monopoly_UpdateText">
+			<Criteria>Monopolies_Mode</Criteria>
+			<Properties><LoadOrder>15</LoadOrder></Properties>
+			<File>Latin American Resources_MODE_jp.sql</File>
+		</UpdateText>
+			
+	</InGameActions>
+</Mod>

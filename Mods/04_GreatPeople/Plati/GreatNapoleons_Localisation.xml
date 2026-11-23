@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Author: Plati -->
+<GameData>
+	<LocalizedText>
+		<!-- Core -->
+		<Replace tag="LOC_UNIT_GREAT_GreatNapoleons_NAME" Language="ja_JP">
+			<Text>ナポレオン</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_CLASS_GreatNapoleons_NAME" Language="ja_JP">
+			<Text>ナポレオン</Text>
+		</Replace>
+		<Replace tag="LOC_UNIT_GREAT_GreatNapoleons_DESCRIPTION" Language="ja_JP">
+			<Text>フランス固有の特別な偉人。 [ICON_GreatNapoleons] ナポレオンは5つの異なるパーソナリティを持ち、それぞれが固有のボーナスを提供する。[NEWLINE][NEWLINE][ICON_GreatNapoleons] ナポレオンのパーソナリティはランダムで選ばれ、産業時代へ到達した時に一度だけ付与される。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_UNITS_PAGE_UNIT_GREAT_GreatNapoleons_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Napoleon Bonaparte was an extraordinary figure whose unparalleled ambition, military genius, and political acumen reshaped the world, leaving a legacy as transformative as that of Aristotle, Genghis Khan, or Jesus Christ. Born in Corsica in 1769, he rose from humble beginnings to become Emperor of the French, wielding power with an intensity that few have matched in history. Napoleon revolutionized warfare, introducing strategies and tactics that defined modern military science, while his campaigns redrew the map of Europe, breaking old empires and inspiring both nationalism and revolution. As a statesman, he implemented sweeping reforms, from the Napoleonic Code, which remains a cornerstone of modern legal systems, to infrastructure and educational advancements that echoed far beyond France’s borders. His relentless pursuit of power brought both glory and devastation, as his vision of a unified Europe under French dominance resulted in years of war and suffering but also in the spread of Enlightenment ideals that challenged feudalism and authoritarian rule. Napoleon’s exile and ultimate defeat at Waterloo marked the end of an era, yet his impact reverberates through history, comparable to the philosophical foundation laid by Aristotle, the conquests of Genghis Khan, and the spiritual revolution initiated by Jesus Christ. Napoleon was not merely a man of his time; he was a force of history, whose influence altered the trajectory of civilization in ways both profound and enduring.</Text>
+		</Replace>
+		<!-- Napoleons -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_FIRST_NAME" Language="ja_JP">
+			<Text>考古学者</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NAPOLEON_FIRST_ACTIVE" Language="ja_JP">
+			<Text>考古博物館の所蔵する [ICON_GreatWork_Artifact] 秘宝が3つから6つになり、一度に2人の考古学者を支援できる。 [ICON_GreatWork_Artifact] 秘宝が6つになると、考古博物館は自動的にテーマ化される。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_FIRST_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Obviously, Napoleon himself was not an archaeologist. However, his impact in this field is profound: during his military campaigns, particularly in Egypt, he initiated a wave of scientific inquiry and documentation that laid the foundation for modern archaeology. His commission of scholars and scientists, known as the savants, led to the publication of the monumental Description de l'Égypte, a comprehensive record of Egypt’s monuments, artifacts, and natural history. This work not only brought ancient civilizations to the attention of Europe but also inspired a fascination with antiquities that drove archaeological expeditions and the development of museums, most notably the Louvre. Napoleon’s efforts sparked a legacy of systematic study and preservation of ancient sites, fundamentally shaping the field of archaeology as we know it today.</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_FIRST_CHAPTER_HISTORY_PARA_2" Language="ja_JP">
+			<Text>Napoleon's campaign in Egypt also led to one of the most significant discoveries in the history of archaeology: the Rosetta Stone. Unearthed by French soldiers in 1799 near the town of Rosetta (modern-day Rashid), this basalt slab provided the key to deciphering ancient Egyptian hieroglyphs, which had been a mystery for centuries. The trilingual inscription, written in Greek, Demotic, and hieroglyphic scripts, allowed scholars such as Jean-François Champollion to unlock the language of ancient Egypt, revolutionizing our understanding of this ancient civilization. The Rosetta Stone symbolized the meticulous approach to documenting and studying the past that Napoleon’s savants pioneered. Their dedication to recording and preserving artifacts set new standards for archaeological exploration. Furthermore, the rediscovery and documentation of ancient sites and monuments during this campaign ignited a broader European fascination with Egyptology, influencing art, architecture, and scholarship for generations.</Text>
+		</Replace>
+		<!-- 000 -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_EMPEROR_NAME" Language="ja_JP">
+			<Text>皇帝</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NAPOLEON_EMPEROR_ACTIVE" Language="ja_JP">
+			<Text>ワイルドカード政策スロット+1。政府のワイルドカード政策スロット1つにつき、ターンごとの [ICON_Favor] 外交的支持+1。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_EMPEROR_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Napoleon Bonaparte's reign as Emperor of the French, from 1804 to 1814 (and briefly in 1815 during the Hundred Days), marked a transformative era of governance and institutional reform that reshaped France and left a lasting legacy. Proclaimed Emperor in a grand ceremony in Notre-Dame Cathedral, where he famously cReplacened himself to signify his authority independent of the Pope, Napoleon sought to consolidate the revolutionary changes of the past decade while stabilizing the nation under a strong, centralized state. He codified laws in the Napoleonic Code, a monumental legal framework that abolished feudal privileges, ensured equality before the law, and protected property rights, becoming a model for legal systems worldwide. Napoleon restructured the French economy by stabilizing the currency, establishing the Bank of France, and reforming taxation to ensure consistency and reduce corruption. In education, he created a system of lycées to train civil servants and military officers, emphasizing meritocracy as a foundation for advancement. He also reorganized the administration of the empire, dividing it into departments governed by prefects loyal to the central government, thereby improving efficiency and communication. Though his governance often leaned authoritarian, exemplified by strict censorship and a network of secret police to quash dissent, he balanced this with a vision of modernity that promoted scientific advancements, infrastructure development, and public works, including roads, bridges, and monuments like the Arc de Triomphe. Napoleon's Concordat with the Catholic Church in 1801 restored religious stability by reconciling the Church with the state while maintaining state control over many aspects of religious life. His legacy as Emperor, though overshadowed by his military conquests and eventual exile, lies in his ability to institutionalize revolutionary ideals while building a powerful, enduring administrative state that influenced governance across Europe and beyond.</Text>
+		</Replace>
+		<!-- 000 -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_REVOLUTIONARY_NAME" Language="ja_JP">
+			<Text>革命家</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NAPOLEON_REVOLUTIONARY_ACTIVE" Language="ja_JP">
+			<Text>都市を占領すると即座に [ICON_Culture] 文化力を得られる。都市を解放すると、5ターンの間、すべての都市の [ICON_Culture] 文化力+20%。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_REVOLUTIONARY_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>During the French Revolution Napoleon aligned himself with revolutionary forces, supporting the overthReplace of the monarchy and the establishment of the French Republic. His tactical brilliance was first recognized during the Siege of Toulon in 1793, where he played a decisive role in securing a victory for the revolutionary government. Napoleon’s military successes helped stabilize the fledgling Republic against internal and external threats, particularly during the chaotic years of the Revolution. He later used his revolutionary credentials to justify his rise to power, presenting himself as a defender of the revolutionary cause while reshaping its ideals to suit his ambitions. His campaigns across Europe carried the revolutionary banner, dismantling old monarchies and spreading principles of equality and secular governance, even as his gReplaceing authoritarianism reflected a departure from the democratic aspirations of the Revolution.</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_REVOLUTIONARY_CHAPTER_HISTORY_PARA_2" Language="ja_JP">
+			<Text>Napoleon’s rise coincided with a critical juncture for the revolution, as the French Republic faced threats from reactionary monarchies across Europe determined to suppress its influence. Through his military campaigns, Napoleon not only safeguarded revolutionary France but actively carried its transformative ideals across the continent. In Italy, the German states, Spain, and Poland, his conquests dismantled entrenched feudal systems and introduced reforms rooted in Enlightenment principles—legal equality, merit-based advancement, secular governance, and the codification of laws, most famously through the Napoleonic Code. These changes disrupted centuries-old monarchies and aristocratic privileges, sowing the seeds of modern governance. Without Napoleon, the ideals of the Enlightenment and the French Revolution might have remained confined to France, vulnerable to rollback by hostile monarchies eager to restore the old order. Instead, his military dominance and administrative reforms ensured that revolutionary ideas penetrated deeply into the political and social fabric of Europe. Even after his eventual defeat, the reforms he implemented had far-reaching effects, inspiring nationalist and liberal movements throughout the 19th century. While his later years saw a drift toward authoritarianism, Napoleon’s actions as a literal revolutionary reshaped Europe, making him an essential vehicle for the international spread of Enlightenment principles. His legacy underscores how his revolutionary fervor transcended national borders, transforming the very nature of European governance and society.</Text>
+		</Replace>
+		<!-- 000 -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_GENERAL_NAME" Language="ja_JP">
+			<Text>将軍</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NAPOLEON_GENERAL_ACTIVE" Language="ja_JP">
+			<Text>レベルアップを初めから1つ持つ皇帝近衛隊ユニットを1体得る。占領した都市は、皇帝近衛隊と工兵を1体ずつ得る。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_GENERAL_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Napoleon, ascending from an artillery lieutenant during the French Revolution, carved out his legacy through brilliance on the battlefield. Early in his career, he dazzled Europe with his Italian campaign, decisively defeating Austria and securing the Treaty of Campo Formio (1797), a masterpiece of both military and diplomatic skill. Ever ambitious, he convinced the revolutionary government to strike at Britain indirectly by invading Egypt, where his victories displayed tactical genius, though the campaign ultimately faltered. Returning to France, he seized power in the coup of 18 Brumaire, transforming the chaotic Directorate into his personal empire.</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_GENERAL_CHAPTER_HISTORY_PARA_2" Language="ja_JP">
+			<Text>For over a decade, Napoleon commanded armies that reshaped Europe, overcoming coalition after coalition of monarchies—Austria, Prussia, Russia, Britain, Spain, and more. His triumphs, including Austerlitz (1805), where he annihilated a larger Austro-Russian force, and Jena-Auerstedt (1806), where he crushed Prussia, demonstrated unmatched strategic and organizational pReplaceess. Napoleon’s ability to coordinate large armies, innovate logistics, and exploit the weaknesses of his enemies set a new standard for warfare. Even his defeats, such as the desperate retreat from Russia in 1812, showcased his resourcefulness in the face of catastrophe.</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_GENERAL_CHAPTER_HISTORY_PARA_3" Language="ja_JP">
+			<Text>However, the toll of endless campaigns wore down his forces and his nation. The allied powers, learning from their mistakes, struck back decisively at Leipzig in 1813 and finally at Waterloo in 1815, forcing his abdication. Exiled to the remote island of St. Helena, he died in 1821 at age 51, his name synonymous with both military brilliance and relentless ambition. Napoleon’s campaigns remain legendary, a testament to his ability to dominate Europe through sheer force of will and genius.</Text>
+		</Replace>
+		<!-- 000 -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_PATRON_NAME" Language="ja_JP">
+			<Text>パトロン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NAPOLEON_PATRON_ACTIVE" Language="ja_JP">
+			<Text>{LOC_WONDER_NAME}の建設を開始したとき、そのタイルのアピール1ごとに [ICON_Culture] 文化力50を獲得する。傑作スロットが2つ以上ある{LOC_WONDER_NAME}は、スロットがすべて埋まると自動的にテーマ化される。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NAPOLEON_PATRON_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Napoleon Bonaparte was a significant patron of the arts, using artistic and architectural endeavors to bolster his image, promote his regime, and reflect the grandeur of France under his rule. Favoring the Neoclassical style to evoke the authority of ancient Rome, he commissioned monumental works such as the Arc de Triomphe and La Madeleine, symbolizing military glory and imperial power. Napoleon supported prominent artists like Jacques-Louis David, who created iconic works such as The Coronation of Napoleon and Napoleon Crossing the Alps, which glorified his leadership. He transformed the Louvre into a world-class museum, filling it with art and artifacts looted from across Europe during his campaigns, although many were later returned. His Egyptian campaign not only influenced European art through the documentation of ancient sites but also spurred widespread Egyptomania. Additionally, he institutionalized arts education, expanded the École des Beaux-Arts, and supported writers, sculptors, and musicians who aligned with his ideals. While his patronage was often politically motivated, Napoleon’s impact on art, architecture, and cultural institutions left an enduring legacy that continues to be celebrated today.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+
+
+		<!-- IMPROVEMENTS -->
+															
+		<Replace Tag="LOC_IMP_CL_FOOD_FACTORY_NAME" Language="ja_JP">
+			<Text>缶詰工場</Text>
+		</Replace>
+
+					<Replace Tag="LOC_IMP_CL_FOOD_FACTORY_DESCRIPTION" Language="ja_JP">
+						<Text>労働者が改善：缶詰工場を建設できるようになる。1つの都市につき1つしか建設できない。[NEWLINE][NEWLINE]4タイル以内にある自身が所有する農地および漁業改善1つにつき [ICON_Food] 食料+1を獲得する。4タイル以内にある農地および漁業改善は [ICON_Food] 食料を1失う。所有都市が [ICON_Power] 電力を供給されている必要がある。アピール-2。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Power] 電力2と [ICON_Gold] ゴールド4が必要。農村都市では維持費が2倍になる。[ENDCOLOR]</Text>
+					</Replace>		
+
+		<Replace Tag="LOC_IMP_CL_GARBAGE_NAME" Language="ja_JP">
+			<Text>ゴミ集積所</Text>
+		</Replace>
+
+					<Replace Tag="LOC_IMP_CL_GARBAGE_DESCRIPTION" Language="ja_JP">
+						<Text>労働者がゴミ集積所を建設できるようになる。平坦な地形に建設しなければならない。1つの都市につき1つしか建設できない。[NEWLINE][NEWLINE]所有都市に電力が供給されている場合、快適性 [ICON_Amenities] +2を与える。アピール-3。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Power] 電力2と [ICON_Gold] ゴールド4が必要。農村都市では維持費が2倍になる。[ENDCOLOR]</Text>
+					</Replace>	
+
+		<Replace Tag="LOC_IMP_CL_POWER_STATION_NAME" Language="ja_JP">
+			<Text>発電所</Text>
+		</Replace>
+
+					<Replace Tag="LOC_IMP_CL_POWER_STATION_DESCRIPTION" Language="ja_JP">
+						<Text>労働者が改善：発電所を建設できるようになる。平坦な地形に建設しなければならない。1つの都市につき1つしか建設できない。[NEWLINE][NEWLINE]所有都市に様々な供給源から [ICON_Power] 電力+2を与え、4タイル以内にある都市に [ICON_Power] 電力+1を与える。隣接する [ICON_Power] 電力を提供する改善1つにつき、4タイル以内にある都市に追加の [ICON_Power] 電力+1を与える。アピール-1。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Gold] ゴールド4が必要。農村都市ではコストが2倍になる。[ENDCOLOR]</Text>
+					</Replace>				
+
+		<!-- BUILDING DESCRIPTIONS -->
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]隣接する固有の工学系区域（護水路、ダム、運河、近隣住区）1つにつき、古典期の都市区に [ICON_PRODUCTION] 生産力+2を与える。労働者ユニットが都市改善職人街を建設できるようになる。[NEWLINE][NEWLINE]職人街：[ICON_Production] 生産力+1。隣接する区域2つにつき追加の [ICON_PRODUCTION] 生産力+1。戦略資源または高級資源の鉱山や石切り場の上に建設された場合、都市はその資源を利用できるようになる。別の職人街に隣接して建設することはできない。</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_CRAFTSMEN_QUARTER_NAME" Language="ja_JP">
+					<Text>職人街</Text>
+				</Replace>
+
+						<Replace Tag="LOC_IMP_CL_CRAFTSMEN_QUARTER_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：職人街を建設できるようになる。[NEWLINE][NEWLINE][ICON_Production] 生産力+1。隣接する区域2つにつき追加の [ICON_PRODUCTION] 生産力+1。戦略資源または高級資源の鉱山や石切り場の上に建設された場合、都市はその資源を利用できるようになる。別の職人街に隣接して建設することはできない。</Text>
+						</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]{LOC_WONDER_NAME}に隣接している場合、古典期の都市区に快適性 [ICON_AMENITIES] +2を与える。労働者ユニットが都市改善ランドマークを建設できるようになる。[NEWLINE][NEWLINE]ランドマーク：[ICON_Faith] 信仰力+1、アピール+2。隣接する区域2つにつき追加の [ICON_FAITH] 信仰力+1。飛行の技術を研究すると、その [ICON_Faith] 信仰力に等しい [ICON_Tourism] 観光を提供する。別のランドマークに隣接して建設することはできない。</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_LANDMARK_NAME" Language="ja_JP">
+					<Text>ランドマーク</Text>
+				</Replace>
+
+						<Replace Tag="LOC_IMP_CL_LANDMARK_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：ランドマークを建設できるようになる。[NEWLINE][NEWLINE][ICON_Faith] 信仰力+1、アピール+2。隣接する区域2つにつき追加の [ICON_FAITH] 信仰力+1。飛行の技術を研究すると、その [ICON_Faith] 信仰力に等しい [ICON_Tourism] 観光を提供する。別のランドマークに隣接して建設することはできない。</Text>
+						</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]4タイル以内にある自身が所有する商業ハブ区域1つにつき、古典期の都市区に [ICON_GOLD] ゴールド+3を与える。労働者ユニットが都市改善交易ポストを建設できるようになる。[NEWLINE][NEWLINE]交易ポスト：[ICON_Gold] ゴールド+2。隣接する区域2つにつき追加の [ICON_Gold] ゴールド+1。高級資源の農園やキャンプの上に建設された場合、都市はその資源を利用できるようになる。別の交易ポストに隣接して建設することはできない。</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_TRADING_POST_NAME" Language="ja_JP">
+					<Text>交易ポスト</Text>
+				</Replace>
+
+						<Replace Tag="LOC_IMP_CL_TRADING_POST_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：交易ポストを建設できるようになる。[NEWLINE][NEWLINE][ICON_Gold] ゴールド+2。隣接する区域2つにつき追加の [ICON_Gold] ゴールド+1。高級資源の農園やキャンプの上に建設された場合、都市はその資源を利用できるようになる。別の交易ポストに隣接して建設することはできない。</Text>
+						</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]素敵なアピールのタイルに建設された際、この都市のすべての都市区に [ICON_TOURISM] 観光+2を与える。アピールが2高くなるごと（最大8まで）に、この観光ボーナスは2倍になる。労働者ユニットが都市改善セントラルパークを建設できるようになる。[NEWLINE][NEWLINE]セントラルパーク：[ICON_CULTURE] 文化+2、アピール+1。隣接するセントラルパークおよび区域ごとに追加の [ICON_CULTURE] 文化+1。この都市における最初の都市公園改善に対して快適性 [ICON_AMENITIES] +2。飛行の技術を研究すると、その [ICON_CULTURE] 文化に等しい [ICON_Tourism] 観光を提供する。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Gold] ゴールド4が必要。[ENDCOLOR]</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_CENTRAL_PARK_NAME" Language="ja_JP">
+					<Text>セントラルパーク</Text>
+				</Replace>		
+
+						<Replace Tag="LOC_IMP_CL_CENTRAL_PARK_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：セントラルパークを建設できるようになる。[NEWLINE][NEWLINE][ICON_CULTURE] 文化+2、アピール+1。隣接するセントラルパークおよび区域ごとに追加の [ICON_CULTURE] 文化+1。この都市における最初の都市公園改善に対して快適性 [ICON_AMENITIES] +2。飛行の技術を研究すると、その [ICON_CULTURE] 文化に等しい [ICON_Tourism] 観光を提供する。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Gold] ゴールド4が必要。[ENDCOLOR]</Text>
+						</Replace>
+
+								<Replace Tag="LOC_IMP_CL_CENTRAL_PARK_CUL" Language="ja_JP">
+									<Text>隣接するセントラルパーク改善から [ICON_CULTURE] 文化 +{1_num}。</Text>
+								</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]自身の帝国におけるすべてのルネサンス期の都市区に [ICON_PRODUCTION] 生産力+2と [ICON_POWER] 電力+1を与える。労働者ユニットが都市改善製造所を建設できるようになる。[NEWLINE][NEWLINE]製造所：[ICON_PRODUCTION] 生産力+1、アピール-2。隣接する高級資源またはボーナス資源1つにつき追加の [ICON_PRODUCTION] 生産力+2。電力が供給されているときに追加の産出量を提供する建造物は、この都市で最初の製造所に対して、所有都市が [ICON_Power] 電力を供給されている場合にそれぞれの産出量を+2する。別の製造所に隣接して建設することはできない。[COLOR:Red]電力2が必要。[ENDCOLOR]</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_MANUFACTORY_NAME" Language="ja_JP">
+					<Text>製造所</Text>
+				</Replace>		
+
+						<Replace Tag="LOC_IMP_CL_MANUFACTORY_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：製造所を建設できるようになる。別の製造所に隣接して建設することはできない。[NEWLINE][NEWLINE][ICON_PRODUCTION] 生産力+1、アピール-2。隣接する高級資源またはボーナス資源1つにつき追加の [ICON_PRODUCTION] 生産力+2。電力が供給されているときに追加の産出量を提供する建造物は、この都市で最初の製造所に対して、所有都市が [ICON_Power] 電力を供給されている場合にそれぞれの産出量を+2する。別の製造所に隣接して建設することはできない。[NEWLINE][NEWLINE][COLOR:Red]電力2が必要。[ENDCOLOR]</Text>
+						</Replace>
+
+								<Replace Tag="LOC_IMP_CL_MANUFACTORY_PRD" Language="ja_JP">
+									<Text>隣接する製造所改善から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+								</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市のすべての都市区に、その生産力 [ICON_PRODUCTION] 隣接ボーナスに等しい [ICON_GOLD] ゴールドを与える。労働者ユニットが都市改善造船所を建設できるようになる。[NEWLINE][NEWLINE]造船所：[ICON_GOLD] ゴールド+2、アピール-1。隣接する海岸地形から追加の [ICON_GOLD] ゴールド+2。この都市における最初の造船所改善に対して [ICON_TradeRoute] 交易ルートの容量+1。海岸に隣接する平坦な地形に建設しなければならない。[COLOR:Red]快適性 [ICON_Amenities] を1低下させる。[ENDCOLOR]</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_WAREHOUSE_NAME" Language="ja_JP">
+					<Text>造船所</Text>
+				</Replace>
+
+						<Replace Tag="LOC_IMP_CL_WAREHOUSE_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：造船所を建設できるようになる。海岸に隣接する平坦な地形に建設しなければならない。[NEWLINE][NEWLINE][ICON_GOLD] ゴールド+2、アピール-1。隣接する海岸地形から追加の [ICON_GOLD] ゴールド+2。この都市における最初の造船所改善に対して [ICON_TradeRoute] 交易ルートの容量+1。[NEWLINE][NEWLINE][COLOR:Red]快適性 [ICON_Amenities] を1低下させる。[ENDCOLOR]</Text>
+						</Replace>
+
+								<Replace Tag="LOC_IMP_CL_WAREHOUSE_COAST_GOL" Language="ja_JP">
+									<Text>隣接する海岸地形から [ICON_GOLD] ゴールド +{1_num}。</Text>
+								</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市の都市区1つにつき、労働者ユニットに対する [ICON_Production] 生産力+20%。労働者ユニットの使用回数+2。労働者ユニットが都市改善製油所を建設できるようになる。[NEWLINE][NEWLINE]製油所：[ICON_PRODUCTION] 生産力+3、アピール-3。隣接する戦略資源1つにつき追加の [ICON_PRODUCTION] 生産力+3。6タイル以内にある改善された資源供給源1つにつき、1ターンあたり [ICON_RESOURCE_OIL] 石油および [ICON_RESOURCE_ALUMINUM] アルミニウム+1を与える。所有都市が [ICON_Power] 電力を供給されている必要がある。別の製油所に隣接して建設することはできない。[COLOR:Red]電力3が必要。[ENDCOLOR]</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_REFINERY_NAME" Language="ja_JP">
+					<Text>製油所</Text>
+				</Replace>		
+
+						<Replace Tag="LOC_IMP_CL_REFINERY_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：製油所を建設できるようになる。[NEWLINE][NEWLINE][ICON_PRODUCTION] 生産力+3、アピール-3。隣接する戦略資源1つにつき追加の [ICON_PRODUCTION] 生産力+3。6タイル以内にある改善された資源供給源1つにつき、1ターンあたり [ICON_RESOURCE_OIL] 石油および [ICON_RESOURCE_ALUMINUM] アルミニウム+1を与える。所有都市が [ICON_Power] 電力を供給されている必要がある。別の製油所に隣接して建設することはできない。[NEWLINE][NEWLINE][COLOR:Red]電力3が必要。[ENDCOLOR]</Text>
+						</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市のすべての都市区に +100% の [ICON_SCIENCE] 科学力隣接ボーナスを与える。労働者ユニットが都市改善イノベーションハブを建設できるようになる。[NEWLINE][NEWLINE]イノベーションハブ：[ICON_SCIENCE] 科学力+3、[ICON_CULTURE] 文化+3。この都市が所有する、隣接する商業ハブ、キャンパス、産業地帯の区域に、それぞれのタイプに対応する [ICON_GreatPerson] 大人物ポイント+2と +50% の区域隣接ボーナスを与える。[COLOR:Red]維持に [ICON_Gold] ゴールド8が必要。[ENDCOLOR]</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_INNOVATION_CENTER_NAME" Language="ja_JP">
+					<Text>イノベーションハブ</Text>
+				</Replace>		
+
+						<Replace Tag="LOC_IMP_CL_INNOVATION_CENTER_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：イノベーションハブを建設できるようになる。[NEWLINE][NEWLINE][ICON_SCIENCE] 科学力+3、[ICON_CULTURE] 文化+3。この都市が所有する、隣接する商業ハブ、キャンパス、産業地帯の区域に、それぞれのタイプに対応する [ICON_GreatPerson] 大人物ポイント+2と +50% の区域隣接ボーナスを与える。[NEWLINE][NEWLINE][COLOR:Red]維持に [ICON_Gold] ゴールド8が必要。[ENDCOLOR]</Text>
+						</Replace>					
+
+								<Replace Tag="LOC_IMP_CL_INNOVATION_GOL" Language="ja_JP">
+									<Text>隣接するイノベーションハブ改善から [ICON_GOLD] ゴールド +{1_num}。</Text>
+								</Replace>
+
+								<Replace Tag="LOC_IMP_CL_INNOVATION_PRD" Language="ja_JP">
+									<Text>隣接するイノベーションハブ改善から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+								</Replace>
+
+								<Replace Tag="LOC_IMP_CL_INNOVATION_SCI" Language="ja_JP">
+									<Text>隣接するイノベーションハブ改善から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+								</Replace>	
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市の都市区1つにつきアピール+1。都市の [ICON_Citizen] 人口1ごとに [ICON_PRODUCTION] 生産力+0.5。労働者ユニットが都市改善コンドミニアム棟を建設できるようになる。[NEWLINE][NEWLINE]コンドミニアム棟：[ICON_Gold] ゴールド+3、[ICON_Food] 食料+6。タイルのアピールの3倍に等しい [ICON_Gold] ゴールドを獲得する。最高のアピールのタイルに建設された場合、成長率 [ICON_FOOD] +15% を提供する。[NEWLINE][NEWLINE][COLOR:Red]快適性 [ICON_Amenities] を1低下させる。[ENDCOLOR]</Text>
+		</Replace>
+
+				<Replace Tag="LOC_IMP_CL_CONDO_NAME" Language="ja_JP">
+					<Text>コンドミニアム棟</Text>
+				</Replace>
+
+						<Replace Tag="LOC_IMP_CL_CONDO_DESCRIPTION" Language="ja_JP">
+							<Text>労働者が都市改善：コンドミニアム棟を建設できるようになる。[NEWLINE][NEWLINE][ICON_Gold] ゴールド+3、[ICON_Food] 食料+6。タイルのアピールの3倍に等しい [ICON_Gold] ゴールドを獲得する。最高のアピールのタイルに建設された場合、成長率 [ICON_FOOD] +15% を提供する。[NEWLINE][NEWLINE][COLOR:Red]快適性 [ICON_Amenities] を1低下させる。[ENDCOLOR]</Text>
+						</Replace>
+
+	<Replace Tag="LOC_IMPROVEMENT_AGRICULTURAL_FAIR_NAME" Language="ja_JP">
+		<Text>農業共進会</Text>
+	</Replace>
+
+			<Replace Tag="LOC_IMPROVEMENT_AGRICULTURAL_FAIR_DESCRIPTION" Language="ja_JP">
+				<Text>労働者および農民が農業共進会を建設できるようになる。[NEWLINE][NEWLINE]隣接する農地、牧場、高級資源農園改善1つにつき [ICON_FAITH] 信仰力+2を獲得し、2タイル以内にあるそれらの同じ改善に [ICON_Production] 生産力+1を提供する。4タイル以内にあるすべての都市は快適性 [ICON_Amenities] +2を獲得する。1つの都市につき1つしか建設できない。農業委員会建物が必要。</Text>
+			</Replace>
+
+					<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDA_DESCRIPTION" Language="ja_JP">
+						<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]農業町区域1つにつき、国内 [ICON_TradeRoute] 交易ルートに追加の [ICON_FOOD] 食料+1。[NEWLINE][NEWLINE]農民および労働者ユニットが農業共進会改善を建設できるようになる。[NEWLINE][NEWLINE]農業共進会は隣接する農地、牧場、高級資源農園改善1つにつき [ICON_FAITH] 信仰力+2を獲得し、2タイル以内にあるそれらの同じ改善に [ICON_Production] 生産力+1を提供する。4タイル以内にあるすべての都市は快適性 [ICON_Amenities] +2を獲得する。1つの都市につき1つしか建設できない。</Text>
+					</Replace>
+
+	<Replace Tag="LOC_IMPROVEMENT_RESEARCH_BASE_NAME" Language="ja_JP">
+		<Text>野外研究キャンプ</Text>
+	</Replace>
+
+			<Replace Tag="LOC_IMPROVEMENT_RESEARCH_BASE_DESCRIPTION" Language="ja_JP">
+				<Text>労働者および鉱夫が野外研究キャンプを建設できるようになる。[NEWLINE][NEWLINE]2タイル以内にある固有の地形クラス1つにつき [ICON_Science] 科学力+2を獲得する。隣接する鉱山、石切り場、製材所改善に、 [ICON_PRODUCTION] 生産力-1のコストで [ICON_SCIENCE] 科学力+1を与える。1つの都市につき1つしか建設できない。野外研究グループ建物が必要。</Text>
+			</Replace>			
+
+					<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDB_DESCRIPTION" Language="ja_JP">
+						<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]採掘入植地区域1つにつき、国内 [ICON_TradeRoute] 交易ルートに追加の [ICON_Production] 生産力+1。[NEWLINE][NEWLINE]鉱夫および労働者ユニットが野外研究キャンプ改善を建設できるようになる。[NEWLINE][NEWLINE]野外研究キャンプは2タイル以内にある固有の地形クラス1つにつき [ICON_Science] 科学力+2を獲得する。隣接する鉱山、石切り場、製材所改善に、 [ICON_PRODUCTION] 生産力-1のコストで [ICON_SCIENCE] 科学力+1を与える。1つの都市につき1つしか建設できない。</Text>
+					</Replace>
+
+	<Replace Tag="LOC_IMPROVEMENT_ARTIFICIAL_REEF_NAME" Language="ja_JP">
+		<Text>人工礁</Text>
+	</Replace>
+
+			<Replace Tag="LOC_IMPROVEMENT_ARTIFICIAL_REEF_DESCRIPTION" Language="ja_JP">
+				<Text>労働者および漁師が人工礁を建設できるようになる。[NEWLINE][NEWLINE]隣接する区域から [ICON_Culture] 文化+1、隣接する海洋資源から [ICON_Culture] 文化+2、隣接する礁特徴から [ICON_Culture] 文化+3、隣接する自然遺産から [ICON_Culture] 文化+4を獲得する。文化の4倍に等しい観光を獲得するが、市民を配置して働かせることはできない。隣接する海岸タイルに [ICON_Culture] 文化+1を与え、資源がある場合は追加の [ICON_Culture] 文化+1を与える。1つの都市につき1つしか建設できない。海洋保護活動家建物が必要。</Text>
+			</Replace>	
+
+					<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDC_DESCRIPTION" Language="ja_JP">
+						<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]漁村区域1つにつき、国内 [ICON_TradeRoute] 交易ルートに追加の [ICON_FOOD] 食料+1。[NEWLINE][NEWLINE]漁師および労働者ユニットが人工礁改善を建設できるようになる。[NEWLINE][NEWLINE]人工礁は隣接する区域から [ICON_Culture] 文化+1、隣接する海洋資源から [ICON_Culture] 文化+2、隣接する礁特徴から [ICON_Culture] 文化+3、隣接する自然遺産から [ICON_Culture] 文化+4を獲得する。文化の4倍に等しい観光を獲得するが、市民を配置して働かせることはできない。隣接する海岸タイルに [ICON_Culture] 文化+1を与え、資源がある場合は追加の [ICON_Culture] 文化+1を与える。1つの都市につき1つしか建設できない。</Text>
+					</Replace>
+
+	</LocalizedText>
+</GameData>

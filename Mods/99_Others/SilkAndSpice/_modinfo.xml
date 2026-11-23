@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="5cbe861e-1e8d-4bfe-9de2-148c2c6b7958">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="Silk_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="1e0ba0d0-d504-435b-89b5-adaa6a8ab95a" action_id="SilkRoad_Text"/>
+			<Exclude mod_id="2c064c5c-1477-4c18-8ebf-d9c3a23d9a44" action_id="SilkRoad_Text"/>
+			<Exclude mod_id="21af328e-e272-497c-a3d5-53d8ef53a456" action_id="SilkRoad_Text"/>
+		</DoNothing>
+				
+		<UpdateText id="JP_TextSilkRoads">
+			<Properties><LoadOrder>11037</LoadOrder></Properties>
+			<File>Text_SilkRoads.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

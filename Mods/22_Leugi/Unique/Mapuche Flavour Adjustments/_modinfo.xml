@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4132f8e6-2f22-4ab1-81c1-efe8e94c4f1c">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="Leugi_Mapuche_Text">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>Mapuche_TextUpdates.sql</File>
+		</UpdateText>
+	
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Leugi_Mapuche_Text">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>Mapuche_TextUpdates.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

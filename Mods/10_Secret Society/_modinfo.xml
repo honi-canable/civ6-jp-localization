@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+
+		<Criteria id="Fuzzle_SS_Hermetic_Criteria">
+			<ModInUse>e3b4b693-c734-4e53-8248-f82a1d55bced</ModInUse>
+		</Criteria>
+
+		<Criteria id="Fuzzle_SS_Hermetic_Config_Criteria">
+			<ModIsEnabled>e3b4b693-c734-4e53-8248-f82a1d55bced</ModIsEnabled>
+		</Criteria>
+
+		<Criteria id="Fuzzle_SS_Solomon_Criteria">
+			<ModInUse>7545336d-d025-4b89-b9df-033c666a4497</ModInUse>
+		</Criteria>
+
+		<Criteria id="Fuzzle_SS_Harmony_Criteria">
+			<ModInUse>8c7c29b8-50cd-4132-8ebf-5aa2dc3d5e26</ModInUse>
+		</Criteria>
+
+		<Criteria id="Fuzzle_SS_Brigand_Criteria">
+			<ModInUse>34e01496-35e3-4989-b9f0-0246fcf55f72</ModInUse>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="Fuzzle_SS_Hermetic_Text">
+			<Criteria>Fuzzle_SS_Hermetic_Config_Criteria</Criteria>
+			<File>Hermetic_Rework_Front_End_Text.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Fuzzle_SS_Hermetic_Text">
+			<Properties><LoadOrder>601</LoadOrder></Properties>
+			<Criteria>Fuzzle_SS_Hermetic_Criteria</Criteria>
+			<File>Hermetic_Rework_In_Game_Text_ja_JP.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Fuzzle_SS_Solomon_Text">
+			<Properties><LoadOrder>1000001</LoadOrder></Properties>
+			<Criteria>Fuzzle_SS_Solomon_Criteria</Criteria>
+			<File>Knights_Society_Loc.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Fuzzle_SS_Harmony_Text">
+			<Properties><LoadOrder>1001</LoadOrder></Properties>
+			<Criteria>Fuzzle_SS_Harmony_Criteria</Criteria>
+			<File>Harmony_Society_Loc.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Fuzzle_SS_Brigand_Text">
+			<Properties><LoadOrder>10001</LoadOrder></Properties>
+			<Criteria>Fuzzle_SS_Brigand_Criteria</Criteria>
+			<File>Buccaneers_Society_Loc.sql</File>
+		</UpdateText>
+		
+		<ImportFiles id="Fuzzle_SS_Brigand_Import">
+			<Properties>
+				<LoadOrder>10001</LoadOrder>
+			</Properties>
+			<File>UnitPanel_Fuzzle.lua</File>
+			<Criteria>Fuzzle_SS_Brigand_Criteria</Criteria>
+		</ImportFiles>
+			
+	</InGameActions>
+</Mod>

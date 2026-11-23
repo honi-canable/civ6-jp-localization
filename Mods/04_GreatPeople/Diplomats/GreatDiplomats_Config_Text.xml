@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>	
+	<Replace tag="LOC_GAME_PLATI_DIPLOMAT_RECLASSIFY_NAME" Language="ja_JP">
+		<Text>Great Diplomats: ラッフルズの再分類</Text>
+	</Replace>
+	<Replace tag="LOC_GAME_PLATI_DIPLOMAT_RECLASSIFY_DESC" Language="ja_JP">
+		<Text>スタンフォード・ラッフルズ (大商人) が大外交官とみなされる。ボーナスはそのまま。</Text>
+	</Replace>
+  </LocalizedText>
+</GameData>

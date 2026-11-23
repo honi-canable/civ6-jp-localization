@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+		<UpdateText id="VanillaText">
+			<Properties><LoadOrder>3</LoadOrder></Properties>
+			<File>Buildings.sql</File>
+			<File>CityStates.sql</File>
+			<File>Civilizations.sql</File>
+			<File>Districts.sql</File>
+			<File>Governments.sql</File>
+			<File>Governors.sql</File>
+			<File>GreatPeople.sql</File>
+			<File>Improvements.sql</File>
+			<File>Leaders.sql</File>
+			<File>NaturalWonders.sql</File>
+			<File>Policies.sql</File>
+			<File>Tech_Civic.sql</File>
+			<File>Units.sql</File>
+			<File>Wonders.sql</File>
+			<File>Misc.sql</File>
+		</UpdateText>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="VanillaText">
+			<Properties><LoadOrder>3</LoadOrder></Properties>
+			<File>Buildings.sql</File>
+			<File>CityStates.sql</File>
+			<File>Civilizations.sql</File>
+			<File>Districts.sql</File>
+			<File>Governments.sql</File>
+			<File>Governors.sql</File>
+			<File>GreatPeople.sql</File>
+			<File>Improvements.sql</File>
+			<File>Leaders.sql</File>
+			<File>NaturalWonders.sql</File>
+			<File>Policies.sql</File>
+			<File>Tech_Civic.sql</File>
+			<File>Units.sql</File>
+			<File>Wonders.sql</File>
+			<File>Misc.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

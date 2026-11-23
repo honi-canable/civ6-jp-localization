@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="1373373a-f34d-4041-a0f8-49e2004e19a1">
+	<ActionCriteria>
+		<Criteria id="UC">
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_CSE">
+			<ModInUse>7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_CSE_Ethiopia">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_ETHIOPIA_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_CX">
+			<ModInUse>644fa20f-0686-4195-b71a-68ff3392daa7</ModInUse>
+			<!-- Civilizations Expanded -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_Suk_Khmer">
+			<ModInUse>0be03c78-49f0-473f-9865-6a5004994397</ModInUse>
+			<!-- Sukritact's Khmer Rework (Baray) -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_UD_Icons">
+			<ModInUse>83710098-5cae-4c9f-a1e4-8dc652a537fe</ModInUse>
+			<!-- Unique District Icons -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+	</ActionCriteria>
+	<FrontEndActions>
+		<DoNothing id="JP_DE_Aqueduct_FrontEndActions_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Aqu_ConfigText" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Aqu_TextModSupport_CX_Config" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Aqu_TextModSupport_Suk_Khmer" />
+		</DoNothing>
+		<UpdateText id="JP_DE_Aqueduct_FrontEndActions_ConfigText">
+			<Properties>
+				<LoadOrder>310</LoadOrder>
+			</Properties>
+			<File>UC_AQD_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Aqueduct_FrontEndActions_TextModSupport_CX_Config">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_AQD_Text_Baray.sql</File>
+			<File>ModSupport/UC_AQD_Text_CX.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Aqueduct_FrontEndActions_TextModSupport_Suk_Khmer">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_AQD_Text_Baray.sql</File>
+		</UpdateText>
+	</FrontEndActions>
+	<InGameActions>
+		<DoNothing id="JP_DE_Aqueduct_InGameActions_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="TextBase" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="TextModSupport_CSE" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="TextModSupport_CSE_Ethiopia" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="TextModSupport_CX" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="TextModSupport_Suk_Khmer" />
+		</DoNothing>
+		<UpdateText id="JP_DE_Aqueduct_InGameActions_TextBase" criteria="UC">
+			<Properties>
+				<LoadOrder>310</LoadOrder>
+			</Properties>
+			<File>UC_AQD_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Aqueduct_InGameActions_TextModSupport_CSE" criteria="CS_CSE">
+			<Properties>
+				<LoadOrder>312</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_AQD_Text_CS_CSE_Default.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Aqueduct_InGameActions_TextModSupport_CSE_Ethiopia" criteria="CS_CSE_Ethiopia">
+			<Properties>
+				<LoadOrder>313</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_AQD_Text_CS_CSE_Ethiopia.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Aqueduct_InGameActions_TextModSupport_CX" criteria="MOD_CX">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_AQD_Text_Baray.sql</File>
+			<File>ModSupport/UC_AQD_Text_CX.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Aqueduct_InGameActions_TextModSupport_Suk_Khmer" criteria="MOD_Suk_Khmer">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_AQD_Text_Baray.sql</File>
+		</UpdateText>
+	</InGameActions>
+</Mod>

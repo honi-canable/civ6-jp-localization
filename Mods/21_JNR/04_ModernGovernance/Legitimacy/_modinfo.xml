@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="9ef3fb6f-17bd-4500-a185-5304cfff2426">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+      	<!-- JP Translation Disabler -->
+        <DoNothing id="MG_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="19c22c90-af6f-4970-8a61-389e70bf0d20" action_id="Authority_Text"/>
+        </DoNothing>
+
+		<UpdateText id="MG_ReconSiege_Text">
+			<Properties><LoadOrder>1000013</LoadOrder></Properties>
+			<File>Legitimacy_Text.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="MG_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="19c22c90-af6f-4970-8a61-389e70bf0d20" action_id="Authority_Text"/>
+        </DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1000013</LoadOrder></Properties>
+			<File>Legitimacy_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

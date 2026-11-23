@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<!-- GOLDEN -->
+		<Replace Tag="LOC_POLICY_CARD_PLATI_FIRST_ONE_NAME" >
+			<Text>秘密枢密官房Geheime Kabinettskanzlei</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_FIRST_ONE_DESCRIPTION" >
+			<Text>自文明のスパイの6タイル以内にいる敵ユニットは [ICON_Strength] 戦闘力-4。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_FIRST_ONE_CHAPTER_HISTORY_PARA_1" >
+			<Text>「秘密枢密官房（Geheime Kabinettskanzlei）」は、17世紀から18世紀にかけてオーストリアやプロイセンなどのヨーロッパ諸国で存在した秘密行政機関である。この機関は君主直属の組織として機密性の高い国家運営に関わり、外交文書の管理、諜報活動、内政への干渉などを担っていた。通常の官僚制度を迂回することで、君主が情報と意思決定の流れを直接掌握することを可能としていた。
+			Secret Cabinet Office or Geheime Kabinettskanzlei was a secretive administrative office that existed in various European states, particularly in the Austrian and Prussian monarchies, during the 17th and 18th centuries. This office operated directly under the authority of the monarch, handling sensitive matters of state, including diplomatic correspondence, intelligence, and sometimes even domestic affairs. The Geheime Kabinettskanzlei bypassed the regular bureaucratic channels, allowing the monarch to control information and decision-making processes more directly and privately.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_FIRST_ONE_CHAPTER_HISTORY_PARA_2" >
+			<Text>このような秘密官房制度は、意思決定の迅速化と統治効率の向上をもたらした。特にプロイセンでは、中央集権的かつ機密重視の運用が軍事力と行政力の強化につながり、国家としての成功に寄与した。
+			The Secret Cabinet streamlined decision-making processes and enabled more effective governance. Its focus on secrecy and centralized control allowed for more agile and decisive leadership, which was crucial for the administrative success and military pReplaceess of Prussia.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_SECOND_ONE_NAME" >
+			<Text>海洋諜報部隊Maritime Intelligencer Unit</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_SECOND_ONE_DESCRIPTION" >
+			<Text>スパイは視界内にあるステルスユニットを可視化できるようになり、視界が+3される。さらに、ルネサンス時代の海洋長距離ユニットに対する [ICON_Production] 生産力+50%。
+			Spies reveal Stealth units within their Sight and gain +3 Sight range. +50% [ICON_Production] Production towards Renaissance era Naval Ranged units.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_SECOND_ONE_CHAPTER_HISTORY_PARA_1" >
+			<Text>海洋諜報部隊とは、海上活動に関する情報収集と分析を専門とする組織や部門を指す。この部隊は艦隊の動向監視、航路の保護、海賊行為の防止、外国艦隊のスパイ活動などに従事する。
+			The Maritime Intelligencer Unit refers to a specialized branch or division focused on gathering and analyzing intelligence related to maritime activities. This could involve monitoring naval movements, safeguarding shipping routes, preventing piracy, or even engaging in espionage on foreign naval capabilities.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_SECOND_ONE_CHAPTER_HISTORY_PARA_2" >
+			<Text>17世紀のオランダ共和国は、その黄金時代において高度な海洋情報機関とネットワークを構築し、広大な海上交易と軍事的優位を支えた。海上諜報の重視は、オランダが海洋国家として繁栄する一因となった。
+
+
+One notable example of a state that adopted a form of maritime intelligence is the Dutch Republic in the 17th century. The Dutch, during their Golden Age, established various intelligence operations and networks to protect their extensive maritime trade and naval interests. Their emphasis on maritime intelligence contributed to their success as a dominant naval power and influential trading nation.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DIWAN_NAME" >
+			<Text>ディーワーンDiwan</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DIWAN_DESCRIPTION" >
+			<Text>征服した都市は、[ICON_Citizen] 市民1人につき [ICON_Gold] ゴールド+0.5。該当都市に[ICON_Governor] 総督が配属されている場合、この[ICON_Gold] ゴールド収入は4倍になる。
+			Conquered cities yield +0.5 [ICON_Gold] Gold per [ICON_Citizen] Citizen. If a [ICON_Governor] Governor is established, this [ICON_Gold] Gold bonus is increased fourfold.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DIWAN_CHAPTER_HISTORY_PARA_1" >
+			<Text>ムガル帝国における「ディーワーン（Diwan）」は、財政・税務・行政を統括する高官、あるいはその職務機関を意味する。国家財政の管理、租税の徴収体制整備などにおいて重要な役割を果たしていた。
+			The Diwan in the Mughal Empire referred to the chief revenue officer or the office responsible for overseeing finance, taxation, and administration within the empire. The Diwan played a crucial role in managing the empire's wealth and ensuring the efficient collection of taxes, which were vital for the maintenance and expansion of the state.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DIWAN_CHAPTER_HISTORY_PARA_2" >
+			<Text>ディーワーンの下で管理された歳入は、軍事遠征、公共事業、文化振興に活用され、帝国の拡張と繁栄を支えた。資源を効果的に集め、国家の利益に資する形で再配分する能力は、「黄金時代」の典型的な特徴でもある。
+			The revenues managed by the Diwan would fund military campaigns, public works, and cultural projects, all of which are associated with the gReplaceth and expansion typical of a Golden Age. The ability to effectively gather and deploy resources for the empire's benefit underscores a period of flourishing.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_HARBOR_BUILDING_FAVOR_NAME" >
+			<Text>海洋領邦Stato da Mar</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_HARBOR_BUILDING_FAVOR_DESCRIPTION" >
+			<Text>港区域の建造物1つにつき毎ターン [ICON_FAVOR] 外交的支持+1。
+			Harbor district buildings provide +1 [ICON_FAVOR] Diplomatic Favor per turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_HARBOR_BUILDING_FAVOR_CHAPTER_HISTORY_PARA_1" >
+			<Text>「海洋領邦（Stato da Màr）」は、13世紀末から1797年の共和国崩壊まで続いたヴェネツィア共和国の広範な海外領土を指す。この領土群にはアドリア海沿岸、エーゲ海の諸島、クレタやキプロスなどの重要都市が含まれ、ヴェネツィアの経済・政治基盤を成していた。
+			The Stato da Màr (State of the Sea) was a term used to describe the Venetian Republic's extensive maritime territories and overseas possessions from the late 13th century until the fall of the Republic in 1797. This collection of territories included parts of the Adriatic coast, various Aegean islands, and important cities such as Crete and Cyprus. The administration of these regions was crucial for Venice’s economic and political power, given its reliance on maritime trade and naval dominance.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_HARBOR_BUILDING_FAVOR_CHAPTER_HISTORY_PARA_2" >
+			<Text>ヴェネツィアはこれらの領土を通じて、地中海全域で外交・交易ネットワークを構築し、多くの軍事・経済同盟を結んだ。これらの海洋領邦は、文化的・宗教的な交差点としても機能し、東西の橋渡しを担うことで、ヴェネツィアの外交的存在感を高めた。
+			The extensive network of Venetian territories allowed the Republic to establish numerous diplomatic and commercial alliances across the Mediterranean. Venice often used these relationships to secure favorable trade terms, military support, or political alliances. Venetian territories in the Stato da Mar often served as cultural and religious bridges between the West and the East. Venice’s role as a mediator between different cultures and religious communities enhanced its diplomatic profile.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_JNR_HARBOR_BUILDING_FAVOR_NAME" >
+			<Text>Stato da Mar</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_JNR_HARBOR_BUILDING_FAVOR_DESCRIPTION" >
+			<Text>Harbor district buildings provide +1 [ICON_FAVOR] Diplomatic Favor per turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_JNR_HARBOR_BUILDING_FAVOR_CHAPTER_HISTORY_PARA_1" >
+			<Text>The Stato da Màr (State of the Sea) was a term used to describe the Venetian Republic's extensive maritime territories and overseas possessions from the late 13th century until the fall of the Republic in 1797. This collection of territories included parts of the Adriatic coast, various Aegean islands, and important cities such as Crete and Cyprus. The administration of these regions was crucial for Venice’s economic and political power, given its reliance on maritime trade and naval dominance.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_JNR_HARBOR_BUILDING_FAVOR_CHAPTER_HISTORY_PARA_2" >
+			<Text>The extensive network of Venetian territories allowed the Republic to establish numerous diplomatic and commercial alliances across the Mediterranean. Venice often used these relationships to secure favorable trade terms, military support, or political alliances. Venetian territories in the Stato da Mar often served as cultural and religious bridges between the West and the East. Venice’s role as a mediator between different cultures and religious communities enhanced its diplomatic profile.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_SORTITION_NAME" >
+			<Text>ソーティションSortition</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_SORTITION_DESCRIPTION" >
+			<Text>敵スパイのレベルが自国領内で1減少する。[ICON_Capital]首都から4タイル以内の都市は常に忠誠を保つ。
+			Enemy Spies level reduced by 1 in your lands. Cities within 4 tiles of your [ICON_Capital] Capital are always loyal.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_SORTITION_CHAPTER_HISTORY_PARA_1" >
+			<Text>ソーティションとは、選挙や任命ではなく無作為抽選によって政治的役職や代表を選出する制度である。この制度の根底にあるのは、すべての市民に政府参加の平等な機会を与えることにより、公正性を高め、腐敗やエリート支配を防ぐという理念である。
+			Sortition is the practice of selecting political officials or representatives by random draw, rather than by election or appointment. The idea behind sortition is to ensure that all citizens have an equal chance of participating in government, thus promoting fairness and preventing corruption or the dominance of elites.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_SORTITION_CHAPTER_HISTORY_PARA_2" >
+			<Text>ソーティションの採用は、政府内部に潜入しようとする内外の勢力にとって、誰が権力の座に就くかを予測不可能にするという利点があった。官職が無作為に選ばれるのであれば、スパイや敵対者が事前に標的を定めて工作することは困難になる。ヴェネツィアの「十人委員会」や「国家異端審問官」などの機関はもともと秘密主義と内部監視体制で知られており、これらの組織でソーティションが用いられたことで、意思決定者の身元がさらに不明瞭となり、諜報活動を一層困難にした。
+			Sortition made it difficult for any external or internal parties to predict who would be in a position of power, thus complicating efforts to infiltrate the government. If officials were chosen at random, it was much harder for spies or hostile actors to influence or bribe the right people ahead of time. Venetian institutions like the Council of Ten and the Inquisitors of State were already known for their secrecy and internal security measures. Sortition within such bodies further obscured the identities of decision-makers, making it difficult for spies to target or compromise specific individuals.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_COVERT_OPERATIVES_NAME" >
+			<Text>スペクラトーレスSpeculatores</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_COVERT_OPERATIVES_DESCRIPTION" >
+			<Text>隣接する斥候またはスキルミッシャー1体ごとに、軍事ユニットの[ICON_Strength]戦闘力が+2される。偵察ユニットはステルス能力を得る。
+			Military units gain +2 [ICON_Strength] Combat Strength per adjacent Scout or Skirmisher. Recon units gain Stealth ability.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_COVERT_OPERATIVES_CHAPTER_HISTORY_PARA_1" >
+			<Text>スペクラトーレスは、ローマ帝国における軍事および情報活動に従事した精鋭工作員であり、偵察・諜報・潜入任務などを担っていた。彼らは、戦略的計画や国家の安全保障において重要な役割を果たし、ローマ帝国の組織的かつ戦術的な優位性を体現していた。高度な技術と専門的な技能を駆使することで、ローマの軍事力を陰から支え、その黄金時代の軍事戦略の洗練度を示す存在であった。
+			Speculatores were elite operatives within the Roman military and intelligence apparatus, tasked with gathering intelligence, conducting reconnaissance, and performing covert operations. Their role was crucial for the empire's strategic planning and security, reflecting a sophisticated approach to military intelligence. By employing advanced techniques and specialized skills, the Speculatores demonstrated the Roman Empire's high level of organizational and tactical expertise. Their effectiveness in gathering critical information and conducting reconnaissance contributed significantly to Rome's military pReplaceess, showcasing the advanced strategic capabilities of the empire during its Golden Age.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_COVERT_OPERATIVES_CHAPTER_HISTORY_PARA_2" >
+			<Text>スペクラトーレスは、現地の協力者や情報提供者と連携して情報を収集していた。征服地や敵地においてスパイ網を構築し、地元の知識や人脈を活用して極めて重要な情報を入手していたのである。収集された情報は精査・分析された上で、ローマ軍の指揮官や高官へと報告され、戦略的意思決定や作戦立案に反映された。彼らの活動は、ローマの軍事行動の有効性に大きく貢献していた。
+			The Speculatores often relied on local informants and contacts to provide intelligence. They established networks of spies and informants in conquered or enemy regions, leveraging local knowledge and connections to gather critical information. Once gathered, the intelligence collected by the Speculatores was analyzed and compiled into reports for Roman military commanders and officials. These reports informed strategic decisions and operational planning, contributing to the effectiveness of Roman military campaigns.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_ROYAL_CHARTERS_NAME" >
+			<Text>富裕者支配の精神Plutocratic Ethos</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_ROYAL_CHARTERS_DESCRIPTION" >
+			<Text>現政府における経済政策カード1枚につき、毎ターン+1の[ICON_Favor]外交的支持を得る。宗主国となっている都市国家1つにつき、[ICON_Gold]ゴールド+1%を得る。
+			+1 [ICON_Favor] Diplomatic Favor per turn for each Economic policy card in the current government. +1% [ICON_Gold] Gold per City-State you are the Suzerain of.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_ROYAL_CHARTERS_CHAPTER_HISTORY_PARA_1" >
+			<Text>富裕者支配の精神とは、富裕な個人や団体がその経済力を用いて国際関係や外交交渉に強い影響を及ぼす体制を指す。このような体制では、経済的資源を駆使して外交政策を誘導し、有利な結果を導くことが可能となる。経済力を背景とする戦略的外交は、黄金時代における洗練された国際戦略の一形態であった。
+			Plutocratic Ethos is characterised by wealthy individuals or entities exerting substantial influence over international relations and negotiations through their financial resources. This system allows those with significant economic power to leverage their wealth to shape foreign policy and achieve advantageous outcomes. By utilizing their financial assets, they can secure strategic advantages and influence diplomatic strategies, reflecting the effective and sophisticated nature of diplomacy during a Golden Age.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_ROYAL_CHARTERS_CHAPTER_HISTORY_PARA_2" >
+			<Text>ヴェネツィア共和国やオランダ共和国は、富裕階級の外交的影響力を体現する例として知られる。ヴェネツィアでは商人階級が経済力を背景に外交を動かし、交易路の確保やヨーロッパ政治への影響を通じて都市の繁栄を支えた。同様に、17世紀のオランダ共和国では、東インド会社などの富裕な商人や貿易団体が国家の外交方針を牽引し、多大な成功を収めた。これらの事例は、経済力を巧みに活用することで政治・経済・文化の発展を実現し、黄金時代の特性を顕著に示している。
+			Historical examples like the Republic of Venice and the Dutch Republic illustrate the impact of plutocratic diplomacy. In Venice, the wealthy merchant class used their economic clout to drive foreign policy, secure trade routes, and influence European politics, contributing to the city’s stability and prosperity. Similarly, during the 17th century, the Dutch Republic’s wealthy merchants and trading companies, such as the Dutch East India Company, played a pivotal role in shaping the republic’s foreign relations and achieving diplomatic successes. In both cases, the strategic use of wealth in diplomacy supported not only political goals but also broader economic and cultural achievements, highlighting the characteristics of a Golden Age.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_TABLE_OF_RANKS_NAME" >
+			<Text>位階表Table of Ranks</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_TABLE_OF_RANKS_DESCRIPTION" >
+			<Text>陸上の軍事ユニットが敵を倒すと、[ICON_GreatGeneral]大将軍、[ICON_GreatEngineer]大技術者、[ICON_GreatMerchant]大商人のポイントを獲得する。
+			Land Military units generate Great [ICON_GreatGeneral] General, [ICON_GreatEngineer] Engineer and [ICON_GreatMerchant] Merchant points from kills.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_TABLE_OF_RANKS_CHAPTER_HISTORY_PARA_1" >
+			<Text>位階表とは、1722年にロシア皇帝ピョートル大帝が導入した国家改革の一環であり、帝国内の文官・軍官の職位を統一的に階層化した制度である。軍務・宮廷・文官部門にわたり、全14等級に分かれたこの制度は、統治の一元化と忠誠の確保を目的としており、一定の階級に到達すれば個人貴族の称号と特権が与えられた。
+			The Table of Ranks was a formal list of positions and ranks created by Peter the Great in 1722 as part of his ambitious reforms to modernize and centralize the administration of the Russian Empire. This system classified the hierarchy of state positions within both the civil and military administrations, organizing almost every job within the empire into a coherent hierarchy intended to facilitate control and ensure loyalty. The Table of Ranks was divided into fourteen ranks across various departments including military, court, and civil service. Individuals could advance in rank through service, and reaching certain levels in the Table granted personal nobility and various privileges, thus intertwining loyalty to the emperor with personal advancement.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_TABLE_OF_RANKS_CHAPTER_HISTORY_PARA_2" >
+			<Text>この制度は完全な能力主義とは言えなかったが、下級兵士でも功績と勤続によって昇進し、やがて技術官僚や行政官といった民間職への転身も可能であった。第14等級に到達した者は貴族に列せられ、社会的地位の上昇と文官職への道が開かれた。この制度は理論上すべての男性に開かれており、下級階層に属する者にとって努力による成功の道を示した。ただし、現実には縁故主義や汚職の温床となることもあり、制度の運用には限界もあった。
+			In this meritocratic, yet imperfect system, a simple soldier could ascend through the military ranks based on merit, performance, and service duration, eventually transitioning to higher civilian positions, such as that of an engineer or administrative officer. After reaching the 14th rank, soldiers were eligible for nobility, which often came with substantial social mobility and the opportunity to enter civil service roles. This path was theoretically open to all men and served as a motivation for lower-ranking individuals to strive for excellence. While the system aimed to reward merit and service, it was not immune to corruption and patronage, as influential figures often manipulated appointments and advancements to favor allies or family members. Nonetheless, the Table of Ranks provided a structured pathway that allowed diligent and skilled individuals from modest backgrounds to reach influential positions in both military and civil spheres.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_SOVEREIGNS_NAME" >
+			<Text>五賢帝Five Good Emperors</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_SOVEREIGNS_DESCRIPTION" >
+			<Text>忠誠度が最大の都市1つにつき、毎ターン+1の[ICON_GreatSovereigns]偉大なる主権者ポイントを得る。征服した都市1つにつき、さらに+1を得る。
+			+1 [ICON_GreatSovereigns] Great Sovereign point per turn for each City at maximum Loyalty. +1 [ICON_GreatSovereigns] Great Sovereign point per turn for each conquered City.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_SOVEREIGNS_CHAPTER_HISTORY_PARA_1" >
+			<Text>五賢帝とは、西暦96年から180年まで在位した5人のローマ皇帝を指し、その治世は「パクス・ロマーナ（ローマの平和）」と称される安定と繁栄の時代であった。この時代の始まりを告げたネルウァは、世襲ではなく能力に基づいた後継者の選出を慣例とし、良き統治者を続けて輩出する基盤を築いた。次代のトラヤヌスは領土を最大規模に拡張し、多くの公共建築を進めた。
+			The "Five Good Emperors" refers to a series of Roman emperors who reigned from 96 to 180 CE and are renowned for their effective and benevolent governance, contributing to a period of relative peace and stability known as the "Pax Romana." This era began with Emperor Nerva, who initiated the practice of adopting a capable successor rather than relying on hereditary succession, setting a precedent that helped ensure good leadership. His successor, Trajan, expanded the Roman Empire to its greatest territorial extent and presided over an era of extensive public building projects. Following Trajan, Hadrian focused on consolidating and fortifying the empire's borders, most notably through the construction of Hadrian's Wall in Britain and significant contributions to architecture and the arts.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_SOVEREIGNS_CHAPTER_HISTORY_PARA_2" >
+			<Text>続くハドリアヌスは、防衛線の強化に重点を置き、ブリテン島に「ハドリアヌスの長城」を築くなど帝国の安定を図った。アントニヌス・ピウスの治世は平和で行政の効率に優れており、マルクス・アウレリウスに至っては哲人皇帝として知られ、ストア哲学に基づいた統治を行い、内外の困難にも堅実に対応した。これらの皇帝たちは、有徳かつ有能な統治者の理想像を体現し、ローマ帝国の黄金期を築き上げた。
+			Antoninus Pius, the next in the line, is celebrated for his peaceful and prosperous reign, marked by effective administration and minimal military conflict. His governance laid a solid foundation for the empire's continued stability. The final "Good Emperor," Marcus Aurelius, known as the philosopher-king, is remembered for his Stoic philosophy and his efforts to maintain the empire's stability during a period of increasing external pressures and internal challenges. Together, these emperors exemplified the ideal of virtuous and competent leadership, which allowed the Roman Empire to flourish during their combined reigns, leaving a lasting legacy of good governance and prosperity.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_ENTERTAINMENT_BUILDING_FAVOR_NAME">
+			<Text>ソフト・パワー</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_ENTERTAINMENT_BUILDING_FAVOR_DESCRIPTION">
+			<Text>娯楽施設の建造物は、毎ターン+1[ICON_FAVOR]外交的支持を生み出す。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_ENTERTAINMENT_BUILDING_FAVOR_CHAPTER_HISTORY_PARA_1">
+			<Text>「ソフト・パワー」とは、ジョセフ・ナイによって提唱された概念であり、他国に対して強制力や経済的圧力ではなく、文化的・理念的手段によって影響力を行使する国家の能力を指す。娯楽産業においてこれは特に顕著であり、テレビ、プロスポーツ、漫画などがその例である。各国で制作されたテレビ番組は世界的な影響力を持ち、多様な文化、価値観、社会問題への理解を促進する。たとえば、韓国ドラマは世界中で高い人気を誇り、単なる娯楽にとどまらず、韓国文化や社会的価値観への理解と関心を深めるきっかけとなっている。英国のテレビ番組やドイツ映画もまた、国際的な文化交流に寄与しており、それぞれが独自の価値観を世界に伝えている。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_ENTERTAINMENT_BUILDING_FAVOR_CHAPTER_HISTORY_PARA_2">
+			<Text>プロスポーツもまたソフト・パワーの媒体であり、FIFAワールドカップやオリンピックのような国際大会は多様な文化を紹介し、世界的なつながりを育む機会を提供する。こうした大会では、競技の技術だけでなく、各国におけるスポーツの文化的意義も浮き彫りになる。漫画やグラフィック・ノベルもまた、各国固有の物語や価値観を反映し、文化的交流に貢献している。たとえば、日本のマンガやアニメは独自の表現と物語性で世界中の人々を魅了し、日本文化の視点や思想を伝えている。アメリカン・コミックスのキャラクター、たとえばスーパーマンやキャプテン・アメリカなどは、正義や英雄性、道徳的価値観といった理念を体現し、それらがアメリカの理想像として国際社会に影響を及ぼしている。このように、娯楽産業は文化外交の担い手として機能し、国境を越えた価値と理解の共有を促進している。</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_ENTERTAINMENT_BUILDING_FAVOR_NAME" >
+			<Text>Soft Power</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_ENTERTAINMENT_BUILDING_FAVOR_DESCRIPTION" >
+			<Text>Entertainment Complex buildings provide +1 [ICON_FAVOR] Diplomatic Favor per turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_ENTERTAINMENT_BUILDING_FAVOR_CHAPTER_HISTORY_PARA_1" >
+			<Text>Soft power, a term introduced by Joseph Nye, refers to a nation's ability to shape global perceptions and influence others through cultural and ideological means rather than through coercion or economic leverage. In the realm of the entertainment industry, this is particularly evident in television, professional sports, and comic books. Television series produced by various countries can have a profound impact worldwide, offering insights into different cultures, values, and societal issues. For instance, South Korean dramas have gained immense popularity across the globe, not only entertaining but also fostering a greater understanding and appreciation of Korean culture and societal norms. Similarly, British television shows and German cinema can influence international audiences, contributing to the global exchange of cultural values and ideas.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_ENTERTAINMENT_BUILDING_FAVOR_CHAPTER_HISTORY_PARA_2" >
+			<Text>Professional sports also serve as a vehicle for soft power, with major international events like the FIFA World Cup or the Olympics showcasing diverse cultures and fostering global connections. These events highlight not only athletic pReplaceess but also the cultural significance of sports in different societies, creating a platform for mutual respect and understanding. Comic books and graphic novels from various countries also play a role in this exchange, with characters and stories reflecting the unique cultural narratives and values of their origin. For example, Japanese manga and anime have captivated global audiences with their distinctive storytelling and artistic styles, while also introducing audiences to Japanese culture and perspectives. Additionally, through characters like Superman or Captain America, comic books convey messages of justice, heroism, and moral values that can resonate across cultures and influence perceptions of American ideals worldwide. Thus, the entertainment industry, through its diverse offerings, facilitates cultural diplomacy and the sharing of ideas, contributing to a more interconnected and understanding world.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_JNR_EXPLORER_NAME">
+			<Text>プルス・ウルトラ</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_JNR_EXPLORER_DESCRIPTION">
+			<Text>[ICON_JNR_GreatExplorer]偉大な探検家に+1[ICON_Charges]チャージを付与。毎ターン+1[ICON_JNR_GreatExplorer]偉大な探検家ポイントを得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_JNR_EXPLORER_CHAPTER_HISTORY_PARA_1">
+			<Text>「プルス・ウルトラ（Plus Ultra）」とは、「さらに先へ」という意味のラテン語であり、大航海時代を象徴する標語である。15世紀から17世紀にかけてのこの時代、ヨーロッパ諸国は世界各地への探索と拡張を進めた。スペインのカール5世やフェリペ2世といった王たちはこの語を国家の標語として掲げ、未知への挑戦と限界の超越を志した。特に、1492年にクリストファー・コロンブスがスペインの支援を受けて航海に出たことは、アメリカ大陸との歴史的な接触の契機となった。「プルス・ウルトラ」は、ヘラクレスの柱（ジブラルタル海峡）以西には何も存在しないとする古代ギリシアの「ノン・プルス・ウルトラ（Non Plus Ultra）」の概念を否定し、果てなき探求の精神を象徴する言葉として用いられた。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_JNR_EXPLORER_CHAPTER_HISTORY_PARA_2">
+			<Text>この大航海時代には、多くの著名な探検家たちが未知の世界への航路を開拓した。コロンブスは大西洋を越える航海によりヨーロッパ人にアメリカ大陸の存在を知らしめ、ヴァスコ・ダ・ガマは喜望峰を経由してインドに至る海路を切り拓き、ユーラシア間の海上交易を可能にした。フェルディナンド・マゼランは自らは帰還しなかったものの、人類初の世界一周航海を主導し、地球がいかに広大で連続した存在であるかを証明した。さらに、エルナン・コルテスやフランシスコ・ピサロはアステカ帝国とインカ帝国の征服を通じてスペインの勢力を新大陸に拡大させた。こうした探検家たちは皆、「プルス・ウルトラ」の精神を体現し、既知の限界を越えて歴史の流れを塗り替えたのである。</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_JNR_EXPLORER_NAME" >
+			<Text>Plus Ultra</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_JNR_EXPLORER_DESCRIPTION" >
+			<Text>[ICON_JNR_GreatExplorer] Great Explorers gain +1 [ICON_Charges] Charge. +1 [ICON_JNR_GreatExplorer] Great Explorer point per turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_JNR_EXPLORER_CHAPTER_HISTORY_PARA_1" >
+			<Text>"Plus Ultra," a Latin phrase meaning "more beyond," became a prominent symbol during the Age of Discovery, a transformative period from the 15th to the 17th centuries marked by European exploration and expansion across the globe. Adopted as a motto by Spanish monarchs such as Charles V and Philip II, "Plus Ultra" embodied the era’s adventurous spirit and the belief in the possibility of surpassing known boundaries. This motto was particularly poignant in the context of Spanish exploration, including Christopher Columbus's 1492 voyage under the Spanish flag, which led to the European encounter with the Americas. By embracing "Plus Ultra," Spain rejected the ancient Greek notion of "Non Plus Ultra," which suggested that the Pillars of Hercules (the straits of Gibraltar) were the edge of the known world. Instead, the phrase signified an open-ended quest for new territories and knowledge, reflecting the unbounded ambition of the explorers of the time.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_JNR_EXPLORER_CHAPTER_HISTORY_PARA_2" >
+			<Text>Among the icons of this Age of Discovery were several notable explorers who expanded the horizons of the known world. Christopher Columbus, whose voyages across the Atlantic led to the European awareness of the American continents, is perhaps the most famous. Vasco da Gama was another key figure, as his route around the Cape of Good Hope to India established a crucial maritime link between Europe and Asia. Ferdinand Magellan, though he did not survive the entire journey, initiated the first circumnavigation of the Earth, demonstrating the vastness and interconnectedness of the globe. Additionally, Hernán Cortés and Francisco Pizarro played significant roles in the Spanish conquests of the Aztec and Incan empires, respectively, further expanding European influence and presence in the New World. Each of these explorers exemplified the spirit of "Plus Ultra," pushing beyond known limits and charting new courses for the future of global exploration.</Text>
+		</Replace>
+		<!-- DARK -->
+		<Replace Tag="LOC_POLICY_CARD_PLATI_LOYALTY_COLONIAL_NAME">
+		<Text>穏健な放任主義</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_LOYALTY_COLONIAL_DESCRIPTION">
+		<Text>本土以外の[ICON_Capital]大陸にある都市は、毎ターン+10の忠誠心を得る。ただし、これらの都市の[ICON_Gold]ゴールド産出は-75%となる。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_LOYALTY_COLONIAL_CHAPTER_HISTORY_PARA_1">
+		<Text>穏健な放任主義とは、政府や権力機関がある領域への介入を意図的に控え、状況の自然な推移に委ねる政策方針である。この用語は特に18世紀初頭のイギリスによるアメリカ植民地政策に関連して語られることが多い。当時の貿易規制や統治の執行は緩やかであり、その結果として植民地は経済的に成長し、比較的高い自治を享受した。</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_LOYALTY_COLONIAL_NAME" >
+			<Text>Benign Neglect</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_LOYALTY_COLONIAL_DESCRIPTION" >
+			<Text>Cities on non-home [ICON_Capital] Continent gain +10 Loyalty per turn. BUT: Those cities yield -75% [ICON_Gold] Gold.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_LOYALTY_COLONIAL_CHAPTER_HISTORY_PARA_1" >
+			<Text>Benign Neglect refers to a policy approach where a government or authority deliberately chooses to refrain from interfering in certain areas, allowing events or developments to unfold naturally without active management or intervention. The term is often associated with British colonial policy towards the American colonies in the early 18th century, where minimal enforcement of trade regulations and oversight led to a period of economic gReplaceth and relative autonomy for the colonies.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_VETTING_NAME">
+			<Text>軍政主義の精神</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_VETTING_DESCRIPTION">
+		<Text>軍事施設を有する都市は、1人の[ICON_Citizen]市民ごとに+0.8の忠誠心圧力を発生させる。ただし、[ICON_GreatPerson]偉人ポイントの獲得量は毎ターン-25%となる。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_VETTING_CHAPTER_HISTORY_PARA_1">
+		<Text>軍政とは、国家の行政や統治において軍が実質的な支配権を有する政治体制である。軍政下では、軍の指導者や機構が政治と行政の中枢を担い、国家の意思決定過程に深く関与する。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_VETTING_CHAPTER_HISTORY_PARA_2">
+		<Text>このような体制では、軍の権限が民間の統制や民主的な手続きに優越し、国家運営において軍事目的が最優先されがちである。経済や文化、社会福祉は後回しにされ、結果として権威主義的かつ停滞的な社会構造が生じる。古代スパルタや18〜19世紀のプロイセンは、軍政の歴史的な事例として知られており、いずれも革新よりも秩序と統制を重視する社会を築いた。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_CARD_PLATI_VETTING_NAME" >
+			<Text>Stratocratic Ethos</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_VETTING_DESCRIPTION" >
+			<Text>Your cities with an Encampment exert +0.8 Loyalty pressure per [ICON_Citizen] Citizen. BUT: -25% [ICON_GreatPerson] Great People points generated per turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_VETTING_CHAPTER_HISTORY_PARA_1" >
+			<Text>Stratocratic Administration refers to a form of governance where the military holds significant power over state functions and administration. In a stratocratic system, military leaders or institutions are directly involved in political and administrative roles, and the military often plays a central role in the governance of the state.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_VETTING_CHAPTER_HISTORY_PARA_2" >
+			<Text>In such systems, military leaders or institutions wield substantial control, often at the expense of democratic processes and civilian oversight. This centralization of power typically prioritizes military objectives over economic development, cultural advancement, and social welfare, leading to a more authoritarian and less progressive state. Historical examples like Ancient Sparta and 18th-19th century Prussia illustrate how stratocratic administration can result in a rigid, militarized society that stifles innovation and broader state interests.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DEVSHIRME_NAME">
+			<Text>デヴシルメ制</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DEVSHIRME_DESCRIPTION">
+		<Text>征服した都市では、軍事ユニットへの[ICON_Production]生産力が+100%される。ただし、[ICON_Culture]文化および[ICON_Science]科学の産出量は-50%となる。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DEVSHIRME_CHAPTER_HISTORY_PARA_1">
+		<Text>デヴシルメ制とは、オスマン帝国がバルカン半島などの支配地域においてキリスト教徒の少年を家族から徴用し、イスラム教に改宗させた上で、軍や官僚機構へと登用した制度である。彼らはしばしば精鋭軍団イェニチェリの兵士や高官として出世し、帝国内で大きな影響力を持つに至った。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DEVSHIRME_CHAPTER_HISTORY_PARA_2">
+		<Text>この制度は支配地域の共同体を分断し、住民の間に大きな反発を引き起こした。デヴシルメ制は、国家が文化的・社会的融和よりも、支配と統制の維持を重視した時代を象徴している。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DEVSHIRME_NAME" >
+			<Text>Devshirme</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DEVSHIRME_DESCRIPTION" >
+			<Text>+100% [ICON_Production] Production towards Military units in Conquered cities. BUT: -50% [ICON_Culture] Culture and -50% [ICON_Science] Science in Conquered cities.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DEVSHIRME_CHAPTER_HISTORY_PARA_1" >
+			<Text>The Devshirme System was an Ottoman practice where Christian boys from the Balkans and other regions under Ottoman control were taken from their families, converted to Islam, and trained for service in the Ottoman military or administration. These boys often rose to significant positions of power within the Ottoman Empire, particularly as Janissaries, an elite military corps, or as high-ranking officials.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DEVSHIRME_CHAPTER_HISTORY_PARA_2" >
+			<Text>The Devshirme System disrupted local communities and was a source of resentment among the populations subjected to it. The imposition of such a system indicates a period where the state is more focused on maintaining its dominance and control, often through oppressive means, rather than fostering cultural and social harmony.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_PEN_SWORD_NAME" >
+			<Text>剣に依存するペンPen Relies on the Sword</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_PEN_SWORD_DESCRIPTION" >
+			<Text>毎ターンの[ICON_InfluencePerTurn]影響力ポイントが+3される。だが、毎ターンの[ICON_FAVOR]外交的支持が-3される。
+			+3 [ICON_InfluencePerTurn] Influence points per turn. BUT: -3 [ICON_FAVOR] Diplomatic favor per turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_PEN_SWORD_CHAPTER_HISTORY_PARA_1" >
+			<Text>「剣に依存するペン」は、国家の力と影響力を高めるために、外交と軍事の戦略を融合させることを重視する政策または行動様式である。熟練した外交官や雄弁な演説家と、強力な軍事力を並立させることで、外交的主張に確かな裏付けを与える。この二重の戦略は、国際社会における国家の立場を強化し、軍事力による裏付けによって、外交交渉をより効果的で信頼に足るものとすることを目的としている。
+			The Pen Relies on the Sword is a policy or act that emphasizes the integration of diplomatic and military strategies to enhance a nation's power and influence. By employing both skilled ambassadors and persuasive orators alongside a robust military force, this policy ensures that diplomatic arguments are supported by tangible military might. This dual approach aims to bolster a nation's position in international affairs, making its diplomatic efforts more credible and effective through the assurance of military backing.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_PEN_SWORD_CHAPTER_HISTORY_PARA_2" >
+			<Text>この政策は、外交的努力を軍事力によって支える姿勢を反映しており、しばしば平和的な交渉や外交が軍事的優位にかき消される時代を象徴している。歴史的には、軍事力によって外交的主張や要求を強制した事例は、しばしば激しい地政学的対立と不安定さの時期と重なる。各帝国の征服期に見られたように、強大な軍事力を外交交渉の場に持ち込む姿勢は、相手に圧力をかけ、望ましい結果を引き出す手段として用いられてきた。
+			This policy reflects a reliance on military power to support diplomatic efforts, indicating a period where military might often overshadows peaceful negotiation and diplomacy. Historically, periods marked by the use of military power to enforce diplomatic claims or arguments often correspond with times of intense geopolitical conflict and instability. The policy mirrors historical examples where strong military presence was used to influence or compel outcomes in diplomatic negotiations, such as in the expansionist policies of various empires during their periods of conquest.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_PIRATES_NAME" >
+			<Text>黒旗を掲げよHoist the Black Flag</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_PIRATES_DESCRIPTION" >
+			<Text>海軍ユニットは隣接する蛮族ユニットを味方に引き入れることができる。だが、毎ターンの[ICON_FAVOR]外交的支持が-2される。
+			Naval units can convert adjacent Barbarian units to your side. BUT: -2 [ICON_FAVOR] Diplomatic favor per turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_PIRATES_CHAPTER_HISTORY_PARA_1" >
+			<Text>海賊の黄金時代（おおよそ1650年～1730年）において、「黒旗を掲げる」ことは、海上における無法状態への転落を象徴する行為であった。骸骨が描かれた黒旗、いわゆるジョリー・ロジャーは、暴力と冷酷な戦術を辞さない姿勢を誇示し、恐怖を植え付ける手段として用いられた。このような姿勢は海上における秩序を崩壊させ、国家間の外交においても孤立を招いた。彼らの容赦なき戦術と無法ぶりは、列強の海軍や植民地勢力から忌避される要因となった。
+			During the Golden Age of Piracy (roughly 1650-1730), "Hoisting the Black Flag" exemplified a policy that underscored the era's descent into maritime lawlessness. The black flag, featuring the menacing Jolly Roger, was used by pirates to project dominance and instill fear, signaling their readiness to employ extreme violence and ruthless tactics. This approach created an environment of terror on the high seas, leading to widespread instability and a breakdown of maritime order. Pirates operating under this banner were effectively isolated from international diplomacy, as their aggressive tactics and lawlessness made them pariahs in the eyes of established naval and colonial powers.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_PIRATES_CHAPTER_HISTORY_PARA_2" >
+			<Text>その凶悪な行動と恐怖の象徴としての黒旗によって、海賊たちは執拗に追跡され、苛烈な討伐を受けることとなった。黒旗は海賊行為を世界的な脅威として印象づけ、彼らを社会的にも完全な追放者とした。暴力と威圧による政策は、秩序ある官僚制度の崩壊を招き、海上における暗黒時代とも言える混乱と抑圧の象徴となった。
+			As a result of their ruthless methods and the fear they engendered, pirates were subjected to relentless pursuit and were hunted with increasing vigor. The black flag's symbolism exacerbated the perception of piracy as a threat to global maritime security, further entrenching pirates in their status as outlaws. This policy of intimidation and violence contributed to a period marked by aggressive conduct and a significant erosion of structured, meritocratic systems, reflecting the chaotic and repressive nature of a Dark Age where organized governance and diplomatic relations were severely undermined.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_CONDOTTIERI_NAME" >
+			<Text>コンドッティエーリondottieri</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_CONDOTTIERI_DESCRIPTION" >
+			<Text>陸上戦闘ユニットの購入費が[ICON_Gold]ゴールドで20%割引される。だが、駐屯ユニットのいる都市は毎ターン忠誠心が-10される。
+			Land combat units recieve -20% [ICON_Gold] Gold discount on purchases. BUT: Cities with a garrisoned unit lose -10 Loyalty per turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_CONDOTTIERI_CHAPTER_HISTORY_PARA_1" >
+			<Text>コンドッティエーリとは、中世末期からルネサンス期にかけてのイタリアにおいて活動した傭兵隊長たちである。13世紀頃から登場し、「コンドッタ（契約）」に基づいて都市国家や教皇領から雇われ、戦争を代行した。彼らは戦術に長け、しばしば戦場に革新をもたらしたばかりでなく、政治的影響力も大きく、実力で都市を掌握したり、王朝を築く者もいた。
+			The Condottieri were Italian mercenary leaders who played a significant role in the military and political landscapes of Italy during the late Middle Ages and Renaissance. Emerging around the 13th century, these commanders led bands of mercenaries, often referred to as "companies," which were hired by city-states, principalities, and even the Papal States to wage war on their behalf. The term "Condottiero" itself comes from the Italian word "condotta," meaning contract, highlighting the transactional nature of their services. The Condottieri were highly skilled in the art of war, often introducing innovative tactics and strategies to the battlefield, and their influence extended beyond mere military endeavors, as they could wield significant political power. Some Condottieri even became rulers in their own right, founding dynasties or taking control of cities through force or political maneuvering.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_CONDOTTIERI_CHAPTER_HISTORY_PARA_2" >
+			<Text>しかし、コンドッティエーリはしばしばその不誠実さで悪名高く、利得や情勢の変化によって容易に寝返る傾向があった。契約や忠誠よりも利益を優先するため、戦闘中に敵側に転じることすらあった。有名な例として、ミラノのヴィスコンティ家に仕えた後に裏切り、最終的にはミラノ公となったフランチェスコ・スフォルツァや、数々のイタリア国家を渡り歩いたジョヴァンニ・アクート（ジョン・ホークウッド）などが挙げられる。また、ニッコロ・ピッチニーノのように、ミラノとその敵との間を何度も行き来した者もいた。こうした逸話は、雇われた傭兵に依存することの危うさを物語っている。
+			However, the Condottieri were often notorious for their unreliability and propensity for betrayal, driven by shifting allegiances and the lure of greater rewards. Because their loyalty was to the highest bidder rather than to any particular cause or state, they could and did switch sides during conflicts, sometimes in the midst of a battle. A famous example of such betrayal is Francesco Sforza, who, while initially serving the Milanese Visconti family, eventually turned against them to become Duke of Milan himself. Another notable case is that of Giovanni Acuto (John Hawkwood), an English mercenary who served various Italian states but was known for his willingness to abandon employers in favor of better offers. The Capitanio di Ventura Niccolò Piccinino also exemplified this trait; he frequently changed sides between the Milanese and their adversaries during the Italian Wars. These actions underline the precarious nature of hiring Condottieri, whose ambitions and pursuit of profit often superseded any contractual obligation or sense of loyalty.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_PYRAMID_NAME" >
+			<Text>頭蓋の塔Pyramid of Skulls</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_CARD_PLATI_DRAMATIC_PYRAMID_DESCRIPTION" >
+			<Text>敵領内でタイルを略奪すると、その都市の忠誠心が-15される。だが、自国領内で敵ユニットを撃破すると、自国の都市の忠誠心が-30される。
+			Pillaging tiles in enemy territory makes the targeted City lose -15 Loyalty. BUT: Killing enemy units in your own territory makes your cities lose -30 Loyalty.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_PYRAMID_CHAPTER_HISTORY_PARA_1" >
+			<Text>トルコ系やモンゴル系遊牧戦士によって用いられた戦術は、略奪と焼き討ちに重点を置く迅速かつ冷酷な手法であった。これらの戦術は物資の獲得だけでなく、恐怖を用いた抵抗の抑止も意図されていた。馬による優れた機動力を活かし、都市を包囲し、防衛の隙を突いて急襲する彼らの攻撃は、心理的にも極めて大きな打撃を与えた。
+			Nomadic military tactics, famously employed by Turkic and Mongol warriors, were characterized by their swift and ruthless methods of pillaging and razing settlements. These tactics were designed not only to seize wealth and resources but also to instill fear and deter resistance among the besieged populations. When a nomadic horde descended upon a settled city or town, their approach was marked by unparalleled speed and coordination. Utilizing superior mobility on horseback, they encircled and overwhelmed defenses with strategic strikes, often bypassing fortified walls or exploiting weaknesses to swiftly breach and occupy urban centers. The ferocity of their raids left a lasting psychological impact, sowing panic and despair among inhabitants who saw their homes and livelihoods devastated in a matter of hours.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_PYRAMID_CHAPTER_HISTORY_PARA_2" >
+			<Text>これらの戦術の効果は軍事的優位だけではなく、支配者に対する忠誠の崩壊にも起因していた。略奪の標的はしばしば権威の象徴に及び、支配層の正統性を損なうことによって、民衆の心を揺るがした。結果として、都市は見捨てられたと感じ、降伏や寝返りを選ぶ例もあった。だが、遊牧勢力が自領内で侵攻を受けた際には、分散した指導体系や流動的な同盟関係が脆さを露呈し、内部崩壊を招く要因ともなった。征服と拡張に有効な戦術は、彼ら自身の社会の脆弱性も同時に浮き彫りにしたのである。
+			However, the effectiveness of these tactics was not solely due to their military pReplaceess but also to their ability to erode loyalty to established rulers. As nomadic forces pillaged, they often targeted symbols of authority and prestige, undermining the legitimacy of local leaders and challenging the populace's allegiance. This deliberate destabilization of governance structures created a vacuum that could be exploited, leading to instances where besieged cities, feeling abandoned or betrayed by their rulers' inability to protect them, surrendered or even defected to the nomads' side. Yet, when the nomadic tribes themselves faced invasion or conflict on their own territory, they encountered similar challenges of loyalty and cohesion. Their decentralized leadership and fluid alliances meant that internal divisions could weaken their unity and resilience, making them vulnerable to counterattacks or internal strife amidst the pressures of defending their homeland against formidable adversaries. Thus, while nomadic military tactics were instrumental in conquest and expansion, they also underscored the delicate balance of loyalty and power within their own nomadic societies.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CARD_PLATI_DRAMATIC_PYRAMID_CHAPTER_HISTORY_PARA_3" >
+			<Text>ティムールによる「頭蓋の塔」は、遊牧戦争の残虐性と心理戦術を象徴する恐るべき実例である。1387年、彼がイスファハンを攻略した際、数千の人間の頭蓋骨からなる巨大な塔を築かせた。この行為は単なる報復ではなく、抵抗への代償を誇示し、徹底した恐怖を植え付けるための冷徹な戦略であった。その規模と凄惨さは、ティムールの支配力を他都市に示す一方、服従を強いる心理的圧力としても機能した。
+			Timur’s infamous 'Pyramid of Skulls' serves as a stark and chilling testament to the brutality of nomadic warfare and the psychological tactics employed by these conquerors. After capturing the city of Isfahan in 1387, Timur ordered the construction of a towering pyramid made entirely of human skulls, a grisly monument to his victory. This macabre display was not merely an act of revenge but a deliberate and calculated move to instill terror and demonstrate the consequences of resistance. The sheer scale of the pyramid, composed of thousands of skulls, underscored the enormity of the bloodshed and the ruthlessness with which Timur and his forces dealt with those who opposed them. It sent a powerful message to other cities and states about the severe repercussions of defiance, thereby consolidating Timur’s power and deterring potential challengers through sheer psychological intimidation.</Text>
+		</Replace>
+		<!-- ABILITIES -->
+		<Replace Tag="LOC_ABILITY_SPY_AOE_FIRST_DESCRIPTION" >
+			<Text>-4 [ICON_Strength] Combat Strength to enemy units within 6 tiles of your Spy (Geheime Kabinettskanzlei)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SPY_AOE_FIRST_BUFF_MODIFIER_DESCRIPTION" >
+			<Text>-4 [ICON_Strength] Combat Strength from being within 6 tiles from Enemy Spy (Geheime Kabinettskanzlei)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SPY_REVEAL_STEALTH_DESCRIPTION" >
+			<Text>Reveals Stealth units within Sight (Maritime Intelligencer Unit)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SPY_SIGHT_INCREASE_DESCRIPTION" >
+			<Text>+3 Sight (Maritime Intelligencer Unit)</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_ABILITY_SPY_REVEAL_STEALTH_MODIFIER_DESCRIPTION" >
+			<Text>Reveals Stealth units within Sight (Maritime Intelligencer Unit)</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_ABILITY_SPY_SIGHT_INCREASE_MODIFIER_DESCRIPTION" >
+			<Text>+3 Sight (Maritime Intelligencer Unit)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SPECULATORES_SCOUTS_DESCRIPTION" >
+			<Text>+2 [ICON_Strength] Combat Strength per adjacent Scout or Skirmisher (Speculatores)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SPECULATORES_SIEGE_DESCRIPTION" >
+			<Text>Remains hidden from units more than 1 hex away (Speculatores)</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_SPECULATORES_COMBAT_BUFF_FROM_SCOUTS_MODIFIER_DESCRIPTION" >
+			<Text>+2 [ICON_Strength] Combat Strength per adjacent Scout or Skirmisher (Speculatores)</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_SPECULATORES_RANGE_BUFF_FROM_SPIES_MODIFIER_DESCRIPTION" >
+			<Text>Remains hidden from units more than 1 hex away (Speculatores)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_PIRATE_CONVERSION_DESCRIPTION" >
+			<Text>Can convert adjacent Barbarian units (Hoist the Black Flag)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_TOR_GENERAL_POINTS_DESCRIPTION" >
+			<Text>Generates Great [ICON_GreatGeneral] General, [ICON_GreatEngineer] Engineer and [ICON_GreatMerchant] Merchant points from kills (Table of Ranks)</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_TABLE_OF_RANKS_POINTS_FROM_KILLS_GENERAL_DESCRIPTION" >
+			<Text>Generates Great [ICON_GreatGeneral] General, [ICON_GreatEngineer] Engineer and [ICON_GreatMerchant] Merchant points from kills (Table of Ranks)</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

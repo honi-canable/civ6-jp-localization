@@ -1,0 +1,4 @@
+INSERT OR REPLACE INTO LocalizedText (Tag, Language, Text)
+VALUES	('LOC_POLICY_JFD_SCHOLASTIC_METHOD_DESCRIPTION_UC_JNR', 'ja_JP',		'キャンパスの [ICON_SCIENCE] 科学力の隣接ボーナス+100%。大学があれば、さらに+50%。'),
+		('LOC_POLICY_JFD_SCIENCE_ACADEMIES_DESCRIPTION_UC_JNR', 'ja_JP',		'キャンパスの [ICON_SCIENCE] 科学力の隣接ボーナス+100%。大学があれば、さらに+50%。工業地帯の [ICON_PRODUCTION] 生産力の隣接ボーナス+100%。'),
+		('LOC_POLICY_JFD_RATIONAL_BUREAUCRACY_DESCRIPTION_UC_JNR', 'ja_JP',	'キャンパスの建造物の [ICON_SCIENCE] 科学力+1。');

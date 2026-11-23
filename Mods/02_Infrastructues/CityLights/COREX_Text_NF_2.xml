@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- ADJACENCIES -->
+
+		<Replace Tag="LOC_COREEX_DIPLO_QUARTER_CUL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?外交街; other?外交街;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREEX_DIPLO_QUARTER_SCI" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?外交街; other?外交街;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

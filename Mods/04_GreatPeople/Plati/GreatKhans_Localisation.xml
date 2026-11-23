@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Author: Plati -->
+<GameData>
+	<LocalizedText>
+		<!-- Core -->
+		<Replace tag="LOC_UNIT_GREAT_GreatKhans_NAME" Language="ja_JP">
+			<Text>ノヤン</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_CLASS_GreatKhans_NAME" Language="ja_JP">
+			<Text>ノヤン</Text>
+		</Replace>
+		<Replace tag="LOC_UNIT_GREAT_GreatKhans_DESCRIPTION" Language="ja_JP">
+			<Text>チンギス・ハンおよびフビライ・ハン固有の特別な偉人。パッシブ効果と退職効果を含め、それぞれ騎兵に特化した固有の能力を持つ。主要文明との戦争中に新たな時代へ突入すると獲得できる。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_UNITS_PAGE_UNIT_GREAT_GreatKhans_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Noyans were high-ranking nobles and leaders in the Mongol Empire, serving as military commanders, political advisers, and administrative governors. Their role extended far beyond that of mere generals, as they wielded significant authority and influence in the empire's political and social structure. Noyans were often close confidants of the Khans, contributing not only to military campaigns but also to governance, strategy, and state-building. They managed territories, oversaw taxation, and acted as intermediaries between the Khan and the broader populace. Their aristocratic status often meant they were tied to the Mongol elite through kinship or loyalty, making them integral to maintaining the cohesion of the empire. Thus, their roles encompassed military, political, and administrative responsibilities, cementing their status as indispensable architects of Mongol power, rather than just battlefield commanders.</Text>
+		</Replace>
+		<Replace tag="LOC_TRAIT_PLATI_MONGOLIA_KHAN_NAME" Language="ja_JP">
+			<Text>ノヤン</Text>
+		</Replace>
+		<Replace tag="LOC_TRAIT_PLATI_MONGOLIA_KHAN_TRAIT_NAME" Language="ja_JP">
+			<Text>ハンの中のハン</Text>
+		</Replace>
+		<Replace tag="LOC_TRAIT_PLATI_MONGOLIA_KHAN_DESCRIPTION" Language="ja_JP">
+			<Text>チンギス・ハンおよびフビライ・ハン固有の特別な偉人。パッシブ効果と退職効果を含め、それぞれ騎兵に特化した固有の能力を持つ。戦争中に新たな時代へ突入すると獲得できる。</Text>
+		</Replace>
+		<!-- Khans -->
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_KHAN_FIRST_NAME" Language="ja_JP">
+			<Text>ジェベ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_KHAN_FIRST_ACTIVE" Language="ja_JP">
+			<Text>2タイル以内にいるすべての陸上ユニットがレベルアップする。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_KHAN_FIRST_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Jebe, originally named Zurgadai, was a renowned general and strategist in the Mongol Empire, serving under Genghis Khan. His rise to prominence is a remarkable tale; initially, Jebe was a rival of Genghis Khan who shot the Khan’s horse during a battle. When later captured, he openly admitted his actions and impressed Genghis Khan with his bravery and honesty, earning his life and a position in the Mongol army. Jebe quickly distinguished himself through his unparalleled military acumen, becoming one of Genghis Khan's most trusted commanders. He played a pivotal role in campaigns across Central Asia and Persia, including the defeat of the Khwarezmian Empire and the pursuit of its Shah, Muhammad II. Jebe, alongside Subutai, led the famed reconnaissance expedition into the Caucasus and Eastern Europe, achieving victories over the Georgians, the Cumans, and an allied Russian force at the Battle of the Kalka River. His legacy endures as one of the most brilliant military tacticians in Mongol history, instrumental in the empire’s rapid expansion..</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_BAYAN_NAME" Language="ja_JP">
+			<Text>バヤン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_BAYAN_ACTIVE" Language="ja_JP">
+			<Text>現在の [ICON_Gold] 資金を1.5倍にする。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_BAYAN_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Bayan (literally - "rich" in the Mongolian language) of the Baarin was a prominent general and statesman during the Yuan Dynasty, known for his unparalleled military pReplaceess and immense personal wealth. As one of the most trusted generals of Kublai Khan, Bayan played a pivotal role in expanding and consolidating the Mongol Empire’s dominance over China and surrounding territories. His most celebrated military achievement was the conquest of the Southern Song Dynasty, culminating in the siege of Xiangyang, a strategic victory that paved the way for Mongol control over the entirety of China. Beyond his battlefield successes, Bayan amassed tremendous wealth, earning him a reputation as one of the most affluent figures of his time, a testament to both the spoils of war and the favor he enjoyed at the Yuan court. His riches, combined with his tactical brilliance, solidified his legacy as a symbol of Mongol imperial ambition and capability.</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_ZHANG_NAME" Language="ja_JP">
+			<Text>張弘範</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_ZHANG_ACTIVE" Language="ja_JP">
+			<Text>現在訓練可能な最強の海洋戦闘ユニット2体が瞬時に完成する。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_ZHANG_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Zhang Hongfan (1238–1280) was a prominent Chinese general and naval commander who served under the Yuan Dynasty established by the Mongols. Born in the Southern Song Dynasty, Zhang eventually joined the Mongol forces and played a decisive role in their conquest of the Song. His most famous achievement was his leadership during the Battle of Yamen in 1279, where he commanded the Yuan navy in a critical victory over the Song forces led by the loyalist Zhang Shijie. This battle marked the final defeat of the Southern Song and the consolidation of Yuan rule over China. Zhang Hongfan's naval strategy and effective command were key to overcoming the formidable Song fleet, despite the treacherous waters and the strong defensive positions of the enemy. The battle ended with the tragic mass suicide of the Song loyalists, including the young Emperor Bing, effectively ending centuries of Song rule. Zhang Hongfan's military pReplaceess solidified his legacy as a critical figure in the Yuan Dynasty’s establishment of dominion over all of China.</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_SUBUTAI_NAME" Language="ja_JP">
+			<Text>スブタイ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_SUBUTAI_ACTIVE" Language="ja_JP">
+			<Text>軍事政策スロット+1。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_SUBUTAI_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Subutai, the legendary Mongol general, stands as one of history’s most brilliant military minds, a true God of War whose genius shaped the conquests of the Mongol Empire. Born into humble origins among the Uriankhai tribe, he rose to become Genghis Khan’s most trusted strategist, leading campaigns of such unparalleled precision that his name became synonymous with victory. Subutai orchestrated the defeat of over thirty nations and armies across Eurasia, employing tactics that blended speed, deception, and adaptability, often conquering enemies who vastly outnumbered his forces. His campaigns stretched from the steppes of Mongolia to the gates of Europe, with legendary victories such as the annihilation of European forces at the Battle of Mohi and the crushing defeat of the Kievan Rus at the Kalka River. Subutai's strategies—such as the coordinated pincer movements, feigned retreats, and multi-pronged invasions—remain subjects of admiration in military academies today. His brilliance, however, was not confined to the battlefield; he meticulously planned logistics, ensuring his armies could traverse immense distances with efficiency that stunned his adversaries. Though his greatness was monumental, it was ultimately overshadowed by the towering figures of Genghis Khan, the unifier of the Mongols, and Kublai Khan, the emperor who extended Mongol rule to its zenith. Yet, Subutai’s legacy endures as a testament to unparalleled martial ingenuity, a timeless reminder of a warrior who shaped the course of history.</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_AJU_NAME" Language="ja_JP">
+			<Text>アジュ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_AJU_ACTIVE" Language="ja_JP">
+			<Text>防御施設に対する攻囲ユニットの [ICON_Bombard] 砲撃戦闘力+3。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_AJU_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Aju (1227–1287), a distinguished Mongol general and loyal commander under Kublai Khan, played a pivotal role in the Mongol conquest of the Southern Song Dynasty, particularly at the Battle of Xiangyang (1267–1273). Aju's leadership during this protracted siege showcased his ingenuity and adaptability in integrating advanced technologies into Mongol warfare. Drawing on the expertise of Persian engineers, Aju introduced counterweight trebuchets, or huihui pao ("Muslim trebuchets"), whose devastating power was instrumental in breaching the formidable city walls of Xiangyang. His ability to synthesize traditional Mongol strategies with innovative siege weaponry marked a turning point in the campaign, enabling the Mongols to overcome the Song Dynasty's strongest defensive strongholds. While other figures like Guo Kan contributed to the logistics and broader strategy, it was Aju's decisive command and innovative use of siege tactics that cemented his legacy as a masterful general and a key architect of the Mongol Empire's triumph in China.</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_OGEDEI_BONUS_NAME" Language="ja_JP">
+			<Text>襄陽の教訓</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_OGEDEI_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>防御施設に対して [ICON_Bombard] 砲撃戦闘力+3。</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_TOLUI_NAME" Language="ja_JP">
+			<Text>トルイ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_TOLUI_ACTIVE" Language="ja_JP">
+			<Text>重騎兵ユニットは略奪に必要な [ICON_Movement] 移動ポイントが1になる。施設の略奪による報酬+100%。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_TOLUI_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Tolui, the youngest son of Genghis Khan, was a highly competent and trusted military leader who played a crucial role in the Mongol Empire's expansion, particularly during the conquest of the Khwarazmian Empire, where he led devastating campaigns involving both destruction and extensive plundering of cities like Nishapur, Merv, and Herat. While not chosen as Great Khan, Genghis Khan entrusted Tolui with safeguarding the Mongol heartland and serving as regent after his death, reflecting his immense trust in Tolui's leadership. Renowned for his ruthless efficiency in war, Tolui gained significant spoils of war, including wealth and human resources, which strengthened his position and legacy. Genghis Khan deeply valued Tolui for his loyalty, strategic acumen, and foundational contributions to the empire, paving the way for his descendants to play pivotal roles in its future.</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_TOLUI_BONUS_NAME" Language="ja_JP">
+			<Text>ニーシャープールの蹂躙</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_TOLUI_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>略奪に必要な [ICON_Movement] 移動ポイントが1になる。</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_BATU_NAME" Language="ja_JP">
+			<Text>バトゥ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_BATU_ACTIVE" Language="ja_JP">
+			<Text>開拓者と労働者をそれぞれ1体ずつ即座に獲得する。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_BATU_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Batu Khan, a prominent Mongol leader and grandson of Genghis Khan, was a key figure in expanding the Mongol Empire into Europe during the 13th century. Renowned for his military pReplaceess, he led the Mongol invasion of Kievan Rus' and conducted campaigns across Eastern Europe, demonstrating strategic brilliance and ruthlessness. However, Batu’s legacy extends beyond conquest; he founded the city of Sarai, which became the capital of the Golden Horde. Situated along the Volga River, Sarai flourished as a major hub of trade, culture, and governance, transforming into one of the wealthiest cities of its time. Batu's establishment of Sarai laid the foundation for an enduring Mongol influence in the region, bridging East and West through commerce and diplomacy.</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_OGEDEI_NAME" Language="ja_JP">
+			<Text>オゴデイ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_OGEDEI_ACTIVE" Language="ja_JP">
+			<Text>征服したすべての都市に [ICON_TradingPost] 交易施設が築かれる。 [ICON_TradeRoute] 交易路の容量+1。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_OGEDEI_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Ögedei Khan, the third son of Genghis Khan and second Great Khan of the Mongol Empire (1229–1241), was a visionary leader who expanded his father's conquests while establishing a legacy of governance and development. Beyond military campaigns, he centralized administration, implemented legal and tax reforms, and built Karakorum as the empire's capital. His most impressive feat, the Yam postal system, revolutionized communication, trade, and governance across the vast empire. Ögedei also promoted infrastructure, such as road networks and bridges, and adopted advanced siege and military engineering techniques, enabling the Mongols to overcome fortified cities and natural obstacles. A patron of trade and religious tolerance, his reign exemplified the Mongols' dual identity as conquerors and empire-builders, fostering economic prosperity and cultural exchange on an unprecedented scale.</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_HULAGU_NAME" Language="ja_JP">
+			<Text>フレグ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_HULAGU_ACTIVE" Language="ja_JP">
+			<Text>余剰の高級資源1つにつき [ICON_Gold] ゴールド+100 (取引や宗主国の都市国家に由来するものを含む)。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_HULAGU_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Hulagu Khan, a grandson of Genghis Khan and brother of the famed Kublai Khan, was a key figure in the expansion of the Mongol Empire, establishing the Ilkhanate in Persia, a dynasty that would rule much of the Middle East. In 1256, he led a military campaign across the Islamic world, marked by the destruction of the Nizari Ismailis, or Hashishin, whose mountain fortresses, including their stronghold of Alamut, fell to his forces, effectively ending their influence. Hulagu's most infamous conquest was the siege and sack of Baghdad in 1258, which resulted in the collapse of the Abbasid Caliphate and a profound cultural and scientific loss for the Islamic Golden Age. This brutal conquest opened the way for Mongol dominance over the lucrative Silk Road, enabling them to control the vast trade networks that connected Asia, the Middle East, and Europe. Hulagu's control over the rich lands of Persia and Mesopotamia granted the Ilkhanate immense wealth, drawn from trade, agriculture, and tribute, which made it a center of cultural and economic exchange. His reign symbolized a blending of Mongol military power with the immense riches and complex societies of Asia, leaving a legacy of both devastation and transformation in the regions he conquered.</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_GUYUK_NAME" Language="ja_JP">
+			<Text>ムカリ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_GUYUK_ACTIVE" Language="ja_JP">
+			<Text>2タイル以内にいる騎兵ユニットに [ICON_Movement] 移動力+1と「蛮族を帰服させる」アクションを与える。このアクションを実行すると、選択されたユニットが消費され、隣接するタイルにいる蛮族ユニットが自文明に帰服する。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_GUYUK_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Muqali (1170–1223) was one of the most trusted and accomplished generals of Genghis Khan, renowned not only for his military skill but also for his preference for diplomacy and conciliation. Rising from humble origins, Muqali became one of Genghis Khan's closest advisors and was appointed as viceroy of the Mongol-controlled regions of northern China. While leading campaigns against the Jin Dynasty, Muqali often sought to convert foes into allies, favoring negotiation and leniency over outright destruction. His diplomatic approach helped to secure the loyalty of local leaders and stabilize newly conquered territories, creating a foundation for sustainable Mongol rule. This strategy minimized resistance, preserved resources, and reinforced the Mongols' reputation for pragmatic governance. Despite commanding relatively small forces, Muqali’s blend of conciliatory tactics and strategic brilliance ensured the success of his campaigns and made him one of the most celebrated figures in the early Mongol Empire. He remained steadfastly loyal to Genghis Khan until his death in 1223.</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_MUQALI_BONUS_NAME" Language="ja_JP">
+			<Text>ムカリの説得</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_MUQALI_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する蛮族ユニットを帰服させることができる。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_MUQALI_SPEED_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>ムカリにより [ICON_Movement] 移動力+1。</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_CHAGATAI_NAME" Language="ja_JP">
+			<Text>チャガタイ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_CHAGATAI_ACTIVE" Language="ja_JP">
+			<Text>軽騎兵ユニットに対する [ICON_Production] 生産力+20%。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_CHAGATAI_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Chagatai Khan (1183–1242) was the second son of Genghis Khan and a key figure in the early expansion of the Mongol Empire. He played a vital role in consolidating Mongol rule in Central Asia, a region he would later govern as the founder of the Chagatai Khanate. A fierce warrior and an ardent supporter of his father's laws, particularly the Yassa legal code, Chagatai was instrumental in campaigns against the Khwarezmian Empire and the conquests in Persia. After Genghis Khan's death in 1227, Chagatai inherited the lands that would form the Chagatai Khanate, encompassing much of modern-day Uzbekistan, Tajikistan, southern Kazakhstan, and parts of Afghanistan. Known for his administrative skills, he maintained the empire's unity and fostered stability in his domain while remaining loyal to the overarching authority of the Mongol Empire under his brother Ögedei Khan. Chagatai's legacy endured for over a century, as the Chagatai Khanate became a major power in Central Asia, playing a crucial role in trade and cultural exchange along the Silk Road.</Text>
+		</Replace>
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_NOGAI_NAME" Language="ja_JP">
+			<Text>ノガイ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NOYAN_NOGAI_ACTIVE" Language="ja_JP">
+			<Text>ターン毎の [ICON_InfluencePerTurn] 影響力ポイント+2。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_NOYAN_NOGAI_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>Nogai Khan (c. 1235–1299) was a powerful Mongol leader and kingmaker who played a significant role in the politics of the Golden Horde. A great-grandson of Genghis Khan through his son Jochi, Nogai was a skilled general and diplomat, serving under various khans while carving out considerable autonomy for himself in the western regions of the Horde, near the Black Sea. He wielded immense influence over the succession of khans, often acting as a kingmaker, and effectively ruled as an independent power despite his nominal subordination to the khans of Sarai. The Russian chroniclers gave him the title of tsar, and the Franciscan missionaries in the Crimea spoke of him as a co-emperor. Nogai fostered alliances through marriage and diplomacy, notably with the Byzantine Empire and neighboring states, and controlled lucrative trade routes linking Europe and Asia. His ambition and autonomy, however, ultimately led to conflict within the Golden Horde, culminating in a civil war with Khan Toqta. Nogai was defeated and killed in 1299, but his legacy as a formidable and ambitious figure in the Mongol world endured, particularly as a symbol of the decentralized nature of the Golden Horde in its later years.</Text>
+		</Replace>
+		<!-- Abilities -->
+		<Replace tag="LOC_ABILITY_ALL_KHANS_PASSIVE_BONUS_NAME" Language="ja_JP">
+			<Text>ノヤン</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_ALL_KHANS_PASSIVE_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>ノヤンのボーナス効果により [ICON_Strength] 戦闘力+5。</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_KHAN_AOE_DESC" Language="ja_JP">
+			<Text>2タイル以内にいる騎兵ユニットの [ICON_Strength] 戦闘力+5。[NEWLINE][NEWLINE][ICON_GreatKhans] ノヤンは [ICON_Movement] 移動力を5持つ。</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="2226e753-417e-431a-ac8a-47bac8d1767f">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>20014</LoadOrder></Properties>
+			<File>Statecraft_Text.sql</File>
+			<File>Statecraft_Text_Uniques.sql</File>
+			<File>Statecraft_Text_Alternatives.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>20014</LoadOrder></Properties>
+			<File>Statecraft_Text.sql</File>
+			<File>Statecraft_Text_Civilopedia.sql</File>
+			<File>Statecraft_Text_Uniques.sql</File>
+			<File>Statecraft_Text_Alternatives.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

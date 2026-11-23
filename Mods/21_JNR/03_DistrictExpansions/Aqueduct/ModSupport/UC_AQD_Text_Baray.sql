@@ -1,0 +1,2 @@
+INSERT OR REPLACE INTO LocalizedText (Tag, Language, Text)
+VALUES	('LOC_DISTRICT_SUK_BARAY_DESCRIPTION_JNR_UC', 'ja_JP',	'クメール固有の区域。{LOC_DISTRICT_AQUEDUCT_NAME_JNR_UC}を置き換えて、半分のコストで建設できる。[NEWLINE][ICON_Amenities] 快適性+2、 [ICON_Housing] 住宅+2。隣接する農場か{LOC_WONDER_NAME}1つにつき [ICON_Housing] 住宅+1。[NEWLINE]隣接する農場の [ICON_Food] 食料と [ICON_Faith] 信仰力+1。[NEWLINE]{LOC_BUILDING_JNR_HAMMER_WORKS_NAME}を建設すると、隣接する{LOC_WONDER_NAME}1つにつき [ICON_Production] 生産力+2。干ばつ中に [ICON_Food] 食料が失われない。[NEWLINE]丘陵には建設できない。[NEWLINE]工兵は [ICON_Charges] チャージ1を消費して、この区域の建設を20%進められる。');

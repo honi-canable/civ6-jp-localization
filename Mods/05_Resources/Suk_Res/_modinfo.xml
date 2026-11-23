@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="37fdca0b-9275-4235-9c18-c7ec348f930e">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="Resources_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="Suk_Resources_BaseLocalisation"/>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="Suk_Resources_AltEconLocalisation"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>15</LoadOrder></Properties>
+			<File>Sukritact Resources_jp.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Monopolies_UpdateText">
+			<Criteria>Monopolies_Mode</Criteria>
+			<Properties><LoadOrder>15</LoadOrder></Properties>
+			<File>Sukritact Resources_MODE_jp.sql</File>
+		</UpdateText>
+		
+	</InGameActions>
+</Mod>

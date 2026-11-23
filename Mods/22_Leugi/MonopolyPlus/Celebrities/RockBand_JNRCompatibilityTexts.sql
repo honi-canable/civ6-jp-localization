@@ -1,0 +1,3 @@
+INSERT OR REPLACE INTO LocalizedText
+	(Language,	Tag,					Text)
+SELECT	"ja_JP",	"LOC_UNIT_ROCK_BAND_DESCRIPTION",	"近代の民間人ユニット。購入には{LOC_BUILDING_BROADCAST_CENTER_NAME_UC_JNR}か{LOC_BUILDING_JNR_MEDIA_CENTER_NAME}のある劇場広場区域が必要。[NEWLINE][NEWLINE]セレブツアーを開催できる。開催できる場所は、{LOC_WONDER_NAME}、必要な建造物がある区域、セレブのレベルアップによって開催が可能になるタイルなど。人気は、ツアーに成功するたびに上昇する。人気の値は、次のツアーの期待 [ICON_TOURISM] 観光力となる。ツアーを開催すると、人気とセレブレベルが上昇する可能性がある。[ICON_Gold] ゴールドでしか購入できない。同じタイルで2回開催することはできない。";

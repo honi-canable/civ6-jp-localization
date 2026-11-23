@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="a3aa04e1-af4a-4364-a53f-d2ce6433ad71">
+	<ActionCriteria>
+		<Criteria id="CS_Ethiopia">
+			<ModInUse inverse="1">7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+		</Criteria>
+		<Criteria id="CS_CSE_Ethiopia">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_ETHIOPIA_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+	</ActionCriteria>
+	<FrontEndActions />
+	<InGameActions>
+		<DoNothing id="JP_DE_Diplomacy_InGameActions_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Dip_TextBase" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Dip_TextCS_Ethiopia" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Dip_TextModSupport_CSE_Ethiopia" />
+		</DoNothing>
+		<UpdateText id="JP_DE_Diplomacy_InGameActions_TextBase">
+			<Properties>
+				<LoadOrder>1290</LoadOrder>
+			</Properties>
+			<File>UC_DIP_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Diplomacy_InGameActions_TextCS_Ethiopia" criteria="CS_Ethiopia">
+			<Properties>
+				<LoadOrder>1292</LoadOrder>
+			</Properties>
+			<File>UC_DIP_Text_CS_Ethiopia.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Diplomacy_InGameActions_TextModSupport_CSE_Ethiopia" criteria="CS_CSE_Ethiopia">
+			<Properties>
+				<LoadOrder>1293</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_DIP_Text_CS_CSE_Ethiopia.sql</File>
+		</UpdateText>
+	</InGameActions>
+</Mod>

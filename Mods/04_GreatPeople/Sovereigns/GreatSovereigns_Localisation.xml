@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text -->
+<!-- Author: Plati -->
+<GameData>
+	<LocalizedText>
+
+		<!-- Core -->
+		<Replace tag="LOC_UNIT_GREAT_GreatSovereigns_NAME" Language="ja_JP">
+			<Text>大統治者</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_CLASS_GreatSovereigns_NAME" Language="ja_JP">
+			<Text>大統治者</Text>
+		</Replace>
+
+		<Replace tag="LOC_PROJECT_GreatSovereigns_DISTRICT_GOVERNMENT_NAME" Language="ja_JP">
+			<Text>メリトクラシー (政府複合施設)</Text>
+		</Replace>
+		<Replace tag="LOC_PROJECT_GreatSovereigns_DISTRICT_GOVERNMENT_DESCRIPTION" Language="ja_JP">
+			<Text>区域ベースのプロジェクト。生産力の15%に等しい [ICON_Gold] ゴールドが毎ターン得られ、完了時に [ICON_GreatSovereigns] 大統治者ポイントが得られる。</Text>
+		</Replace>
+
+		<Replace tag="LOC_UNIT_GREAT_GreatSovereigns_DESCRIPTION" Language="ja_JP">
+			<Text>偉大な統治者とは、必ずしも国王や皇帝とは限らないが、歴史にその影を落とすほどの強大な権力を振るい、重大な決断を下した統治者たちを指す。言うまでもなく、多くの君主は「偉大」な業績を成し遂げた──しばしば、それは恐ろしく、忌まわしいものでもあったが、偉大であることに変わりはない。彼らは戦争を引き起こし、国家を滅ぼし、数百万の命を奪ってきた。しかし、歴史において「偉大」と讃えられる者たちは、同時に黄金時代の幕開けをもたらし、壮麗な建造物を築き、無名の国や民を繁栄へと導き、羨望の対象となる「文明」へと押し上げた存在でもある。繁栄の時代や歴史的な偉業の多くは、アメリカ合衆国やイタリアの「建国の父祖」たちのように、集団の力によるものとされる。しかし偉大なる統治者とは、卓越した政治手腕と巧みな統治によって歴史を変えた一個人のことである。大敗を喫し、国を失い、自国民の数百万もの命を失わせた者を、「偉大」と呼ぶことは難しいだろう。</Text>
+		</Replace>
+
+		<!-- Pantheon -->
+		<Replace tag="LOC_PLATI_BELIEF_SOVEREIGN_NAME" Language="ja_JP">
+			<Text>天の皇帝</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_BELIEF_SOVEREIGN_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_GreatSovereigns] 大統治者ポイント+1。[ICON_GLORY_GOLDEN_AGE] 黄金時代の間はさらに+1。</Text>
+		</Replace>
+
+		<!-- 2025 -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ISABELLA_NAME" Language="ja_JP">
+			<Text>イサベル1世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ISABELLA_ACTIVE" Language="ja_JP">
+			<Text>[ICON_JNR_GreatExplorer] 大探検家を無料で1人得る。交易商ユニットの視界+2。海洋ユニットが敵ユニットを倒すと、 [ICON_JNR_GreatExplorer] 大探検家ポイントを得る。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ISABELLA_ACTIVE_ALTERNATIVE" Language="ja_JP">
+			<Text>[ICON_JNR_GreatExplorer] 大探検家を無料で1人得る。聖地の建造物1つにつき [ICON_JNR_GreatExplorer] 大探検家ポイント+1。</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DANDOLO_NAME" Language="ja_JP">
+			<Text>エンリコ・ダンドロ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_DANDOLO_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Capital] 宮殿に2つの [ICON_GreatWork_Relic] 遺物と遺物スロットを与える。[ICON_TradeRoute] 交易商ユニットが外国の都市のタイルを通過するとき、その都市の忠誠心-20。</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_MONACO_NAME" Language="ja_JP">
+			<Text>レーニエ3世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_MONACO_ACTIVE" Language="ja_JP">
+			<Text>余剰の高級資源1つにつき [ICON_Tourism] 観光力+200。{LOC_DISTRICT_WATERFRONT_NAME}と{LOC_DISTRICT_WATER_ENTERTAINMENT_COMPLEX_NAME}の建造物1つにつき、シーサイドリゾートの [ICON_Tourism] 観光力+60% (最大+300%)。</Text>
+		</Replace>
+
+		<!-- 2024 -->
+		<Replace tag="LOC_GREATPERSON_NAPOLEON_BONAPARTE_ACTIVE_PLATI_SOVEREIGN_TEXT" Language="ja_JP">
+			<Text>ワイルドカード政策スロット+1。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_GUSTAVUS_ADOLPHUS_ACTIVE_PLATI_SOVEREIGN_TEXT" Language="ja_JP">
+			<Text>軍事政策スロット+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ALFRED_THE_GREAT_NAME" Language="ja_JP">
+			<Text>アルフレッド大王</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SOVEREIGN_ALFRED_ACTIVE" Language="ja_JP">
+			<Text>{LOC_DISTRICT_ARSENAL_NAME}区域を建設すると、無償の海洋軍事ユニットを1つ得る。{LOC_DISTRICT_ARSENAL_NAME}区域は区域との隣接により [ICON_Science] 科学力+1、[ICON_Production] 生産力+1。</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_ALFRED_ADJACENCY_DISTRICT_MARITIME" Language="ja_JP">
+			<Text>隣接する区域により [ICON_Production] 生産力+1。</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_ALFRED_ADJACENCY_SCIENCE_DISTRICT_MARITIME" Language="ja_JP">
+			<Text>隣接する区域により [ICON_Science] 科学力+1。</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_ALFRED_ADJACENCY_DISTRICT_MARITIME_ENCAMPMENT" Language="ja_JP">
+			<Text>隣接する政府複合施設により [ICON_Culture] 文化力+2。</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_ALFRED_ADJACENCY_SCIENCE_DISTRICT_MARITIME_ENCAMPMENT" Language="ja_JP">
+			<Text>隣接する兵営区域により [ICON_Science] 科学力+2。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_ALFRED_PROMOTION_DESCRIPTION" Language="ja_JP">
+			<Text>無償のレベルアップを1つ持った状態でスタートする。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DENG_NAME" Language="ja_JP">
+			<Text>スカンデルベグ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_DENG_ACTIVE" Language="ja_JP">
+			<Text>2タイル以内のすべての敵ユニットを即座に倒す。2タイル以内の自文明の陸上軍事ユニットは [ICON_Movement] 移動や攻撃を再びおこなえる。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ISMAIL_NAME" Language="ja_JP">
+			<Text>イスマーイール1世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ISMAIL_ACTIVE" Language="ja_JP">
+			<Text>[ICON_GLORY_DARK_AGE] 暗黒時代の間、騎兵ユニットで占領した都市に自文明の宗教が伝播する。[ICON_GLORY_GOLDEN_AGE] 黄金時代の間、[ICON_GreatWork_Landscape] 傑作 (芸術) の [ICON_Culture] 文化力が2倍になる。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_ISMAIL_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_GLORY_DARK_AGE] 暗黒時代の間、このユニットが都市を制圧するか、このユニットが隣接した状態で都市を制圧すると、自文明の宗教が自動的にその都市の主流宗教になる。(イスマーイール1世)</Text>
+		</Replace>
+
+		<!-- People -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FIRST_NAME" Language="ja_JP">
+			<Text>ソロモン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FIRST_ACTIVE" Language="ja_JP">
+			<Text>即座にこの区域に神殿が建設される。神殿による [ICON_Production] 生産力+2。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SECOND_NAME" Language="ja_JP">
+			<Text>マルクス・アウレリウス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SECOND_ACTIVE" Language="ja_JP">
+			<Text>中世の全社会制度に対して [ICON_CivicBoosted] 天啓を発動。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_THIRD_NAME" Language="ja_JP">
+			<Text>トレミー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_THIRD_ACTIVE" Language="ja_JP">
+			<Text>{LOC_WONDER_NAME}の建設に対して [ICON_Production] 生産力+100。都市国家への [ICON_Envoy] 代表団からそれぞれ [ICON_Culture] 文化力+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FOURTH_NAME" Language="ja_JP">
+			<Text>アショーカ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FOURTH_ACTIVE" Language="ja_JP">
+			<Text>都市の専門区域1つにつき [ICON_FAITH] 信仰力+1、 [ICON_FOOD] 食料力+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FIFTH_NAME" Language="ja_JP">
+			<Text>フリードリヒ2世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FIFTH_ACTIVE" Language="ja_JP">
+			<Text>経済政策スロット+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SIXTH_NAME" Language="ja_JP">
+			<Text>メフメト・アリー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SIXTH_ACTIVE" Language="ja_JP">
+			<Text>すべてのユニットのアップグレードにかかる [ICON_Gold] ゴールド-100%。ランダムに選ばれた技術を無料で得られる。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SEVENTH_NAME" Language="ja_JP">
+			<Text>シャルルマーニュ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SEVENTH_ACTIVE" Language="ja_JP">
+			<Text>軍事政策スロット+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SIXTEENTH_NAME" Language="ja_JP">
+			<Text>ラームカムヘーン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SIXTEENTH_ACTIVE" Language="ja_JP">
+			<Text>宗主国となっている都市国家の種類ごとに、すべての都市の [ICON_Citizen] 人口+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_TWELWTH_NAME" Language="ja_JP">
+			<Text>マリア・テレジア</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_TWELWTH_ACTIVE" Language="ja_JP">
+			<Text>都市国家による固有の施設は、すべての都市に [ICON_GreatArtist] 大芸術家、[ICON_GreatMusician] 大音楽家ポイント+20%を与える。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FIFTEENTH_NAME" Language="ja_JP">
+			<Text>ハイレ・セラシエ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FIFTEENTH_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+2。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FOURTEENTH_NAME" Language="ja_JP">
+			<Text>アタテュルク</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FOURTEENTH_ACTIVE" Language="ja_JP">
+			<Text>この都市に即座に [ICON_PRODUCTION] 生産力+400。([ICON_Charges] 使用回数3)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_THIRTEENTH_NAME" Language="ja_JP">
+			<Text>明治天皇</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_THIRTEENTH_ACTIVE" Language="ja_JP">
+			<Text>農場を工業地帯や近郊部区域に置き換える際、[ICON_GOLD] ゴールドを獲得。工業地帯と近郊部区域は、隣接する区域1つにつき [ICON_FOOD] 食料+2。</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_MEIJI_FOOD_ADJACENCY" Language="ja_JP">
+			<Text>効率的な都市化により [ICON_FOOD] 食料+2。(明治天皇)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ELEVENTH_NAME" Language="ja_JP">
+			<Text>リー・クアンユー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ELEVENTH_ACTIVE" Language="ja_JP">
+			<Text>[ICON_GreatMerchant] 大商人の使用可能回数が1回多くなる。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_LKY_CORPORATE_ACTIVE" Language="ja_JP">
+			<Text>[ICON_GreatMerchant] 大商人の使用可能回数が1回多くなる。{LOC_UNIT_LEU_INVESTOR_NAME}ユニットが瞬時に完成する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_TENTH_NAME" Language="ja_JP">
+			<Text>アクバル</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_TENTH_ACTIVE" Language="ja_JP">
+			<Text>ワイルドカード政策スロット+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NINTH_NAME" Language="ja_JP">
+			<Text>アスキア</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NINTH_ACTIVE" Language="ja_JP">
+			<Text>モニュメントのある都市を占領すると [ICON_RESOURCE_COWRIE] {LOC_RESOURCE_COWRIE_NAME}+1。{LOC_RESOURCE_COWRIE_NAME}は特別に生産される高級資源で、 [ICON_Amenities] 快適性+4をもたらす。[ICON_District] 区域の略奪による報酬2倍。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_EIGHTH_NAME" Language="ja_JP">
+			<Text>ハールーン・ラシード</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_EIGHTH_ACTIVE" Language="ja_JP">
+			<Text>[ICON_GLORY_GOLDEN_AGE] 黄金時代の間、[ICON_TradeRoute] 交易路の移動距離6タイルごとに [ICON_SCIENCE] 科学力+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SOVEREIGN_FIRST_NAME" Language="ja_JP">
+			<Text>ルイ14世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SOVEREIGN_FIRST_ACTIVE" Language="ja_JP">
+			<Text>すべての政府複合施設の建造物に [ICON_GreatWork_Landscape] 傑作 (芸術) スロット+3。このスロットに展示された [ICON_GreatWork_Sculpture] 彫刻の [ICON_CULTURE] 文化力が3倍になる。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SOVEREIGN_ZAYED_NAME" Language="ja_JP">
+			<Text>ザーイド・ビン・スルターン・アール・ナヒヤーン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SOVEREIGN_ZAYED_ACTIVE" Language="ja_JP">
+			<Text> [ICON_Power] 電力を提供する異なる種類の戦略資源1つにつき都市の [ICON_GOLD] ゴールド+20%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SOVEREIGN_FRIDRIK_GREAT_NAME" Language="ja_JP">
+			<Text>パラメスワラ </Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SOVEREIGN_FRIDRIK_GREAT_ACTIVE" Language="ja_JP">
+			<Text>この都市がターン毎におこなえる [ICON_Ranged] 長距離攻撃の回数+1。この都市の港、商業ハブ、外交街区域1つにつき [ICON_Gold] ゴールド+5%、[ICON_FAITH]信仰力+5%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SOVEREIGN_GEDIMINAS_NAME" Language="ja_JP">
+			<Text>ヴィータウタス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SOVEREIGN_GEDIMINAS_ACTIVE" Language="ja_JP">
+			<Text>この都市のターン毎の忠誠心+8。レベルアップを1つ持つ騎士ユニットが瞬時に完成する。([ICON_Charges] 使用回数2)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_RBORGIA_NAME" Language="ja_JP">
+			<Text>ハカム2世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RBORGIA_ACTIVE" Language="ja_JP">
+			<Text>礼拝堂のある都市は、崇拝の信仰にかかわらず、大聖堂、モスク、シナゴーグを追加で1つ建設できる。これらの建造物は、目的地の都市にいる他宗教の信者1人につき国内 [ICON_TradeRoute] 交易路の [ICON_Science] 科学力+1。</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_HAKAM_CATHEDRAL_NAME" Language="ja_JP">
+			<Text>大聖堂 (コンビベンシア)</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_HAKAM_MOSQUE_NAME" Language="ja_JP">
+			<Text>モスク (コンビベンシア)</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_HAKAM_SYNAGOGE_NAME" Language="ja_JP">
+			<Text>シナゴーグ (コンビベンシア)</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RBORGIA_OLD_ACTIVE" Language="ja_JP">
+			<Text>{LOC_WONDER_NAME}の建設に対して [ICON_Production] 生産力+180。[ICON_GLORY_GOLDEN_AGE] 黄金時代の間、主流宗教の無い自文明の都市に [ICON_Amenities] 快適性+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_BISMARK_NAME" Language="ja_JP">
+			<Text>オットー・フォン・ビスマルク</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BISMARK_ACTIVE" Language="ja_JP">
+			<Text>この都市国家の宗主国になるのに十分な [ICON_ENVOY] 代表団が得られる。他のプレイヤーの [ICON_ENVOY] 代表団はすべて取り除かれる。政府の外交政策カード1つにつき毎ターン [ICON_FAVOR] 外交的支持+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ARBE_NAME" Language="ja_JP">
+			<Text>ロレンツォ・デ・メディチ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ARBE_ACTIVE" Language="ja_JP">
+			<Text>この都市のルネサンス時代の{LOC_WONDER_NAME}に [ICON_GreatWork_Landscape] 傑作 (芸術) スロット+2。[ICON_GLORY_GOLDEN_AGE] 黄金時代であれば、[ICON_GreatArtist] 大芸術家を無料で1人得る。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_KOSEMI_NAME" Language="ja_JP">
+			<Text>プリトビ・ナラヤン・シャハ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_KOSEMI_ACTIVE" Language="ja_JP">
+			<Text>すべての近接戦闘ユニットと長距離戦闘ユニットの [ICON_Strength] 戦闘力+3。[ICON_CAPITAL] 首都と異なる大陸での戦闘時はさらに+3。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_BEG_NAME" Language="ja_JP">
+			<Text>ウルグ・ベク</Text>
+		</Replace>
+		<Replace tag="LOC_GOODYHUT_LARGE_SCIENCE_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_Science] [ICON_Science] [ICON_Science]</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BEG_ACTIVE" Language="ja_JP">
+			<Text>新たなキャンパス区域が完成するたびに [ICON_Science] 科学力+200。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_AKBAR_NAME" Language="ja_JP">
+			<Text>ユリウス2世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_AKBAR_ACTIVE" Language="ja_JP">
+			<Text>{LOC_WONDER_NAME}の建設に対して [ICON_Production] 生産力+455。</Text>
+		</Replace>
+
+		<!-- POLICIES -->
+		<Replace Tag="LOC_POLICY_SOVEREIGNS_NAME" Language="ja_JP">
+			<Text>メリトクラシー</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_SOVEREIGNS_DESCRIPTION" Language="ja_JP">
+			<Text>ターンごとに [ICON_GreatSovereigns] 大統治者ポイント+2。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_DIPLO_SOVER_POINTS_NAME" Language="ja_JP">
+			<Text>国際的な貴族</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_DIPLO_SOVER_POINTS_DESCRIPTION" Language="ja_JP">
+			<Text>領事館から [ICON_GreatSovereigns] 大統治者ポイント+2。在外公館から [ICON_GreatSovereigns] 大統治者ポイント+2。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_SOVEREIGNS_BUFFED_NAME" Language="ja_JP">
+			<Text>リトル・レッド・ドット</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_SOVEREIGNS_BUFFED_DESCRIPTION" Language="ja_JP">
+			<Text>ターンごとに [ICON_GreatSovereigns] 大統治者ポイント+2。[ICON_CAPITAL] 首都の [ICON_District] 区域1つにつきターンごとの [ICON_GreatSovereigns] 大統治者ポイント+1。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_PLUTOCRACY_SOV_CARD_NAME" Language="ja_JP">
+			<Text>セレニッシマ</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_PLUTOCRACY_SOV_CARD_DESCRIPTION" Language="ja_JP">
+			<Text>宗主国になっている異なる種類の都市国家1つにつきターンごとの [ICON_GreatSovereigns] 大統治者ポイント+2。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_THEOCRACY_SOV_CARD_NAME" Language="ja_JP">
+			<Text>カエサルに捧げよ</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_THEOCRACY_SOV_CARD_DESCRIPTION" Language="ja_JP">
+			<Text>礼拝堂1つにつきターンごとの [ICON_GreatSovereigns] 大統治者ポイント+2。</Text>
+		</Replace>
+		
+		<!-- 6T Policies -->
+		<Replace Tag="LOC_POLICY_DIPLO_SOVER_POINTS_6T_NAME" Language="ja_JP">
+			<Text>三部会</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_DIPLO_SOVER_POINTSS_6T_DESCRIPTION" Language="ja_JP">
+			<Text>兵営、商業ハブ、聖地を持つ都市にターンごとの [ICON_GreatSovereigns] 大統治者ポイント+2。</Text>
+		</Replace>
+		
+		<Replace Tag="LOC_ABILITY_TIMOCRACY_POINTS_NAME" Language="ja_JP">
+			<Text>ティモクラシー</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_TIMOCRACY_POINTS_DESCRIPTION" Language="ja_JP">
+			<Text>敵ユニットを倒すと [ICON_GreatSovereigns] 大統治者ポイント+8。</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_OLIGARCHY_NAME" Language="ja_JP">
+			<Text>ティモクラシー</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_OLIGARCHY_DESCRIPTION" Language="ja_JP">
+			<Text>敵ユニットを倒すと [ICON_GreatSovereigns] 大統治者ポイント+8。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_6T_AUTOCRACY_NAME" Language="ja_JP">
+			<Text>大理石の都</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_AUTOCRACY_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_Capital] 首都に建設された古典、後古典時代の{LOC_WONDER_NAME}1つにつきターンごとの [ICON_GreatSovereigns] 大統治者ポイント+1。</Text>
+		</Replace>
+		
+		<Replace Tag="LOC_POLICY_6T_CLASSICAL_NAME" Language="ja_JP">
+			<Text>ポリテイア</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_CLASSICAL_DESCRIPTION" Language="ja_JP">
+			<Text>3つ以上の専門区域を持つ都市1つにつきターンごとの [ICON_GreatSovereigns] 大統治者ポイント+1。</Text>
+		</Replace>
+		
+		<Replace Tag="LOC_POLICY_6T_ABSOLUTE_NAME" Language="ja_JP">
+			<Text>太陽王</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_ABSOLUTE_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_Capital] 首都に建設されたルネサンス、産業時代の{LOC_WONDER_NAME}1つにつきターンごとの [ICON_GreatSovereigns] 大統治者ポイント+3。</Text>
+		</Replace>
+		
+		<Replace Tag="LOC_POLICY_6T_REVOLUTIONARY_NAME" Language="ja_JP">
+			<Text>ジロンド派</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_REVOLUTIONARY_DESCRIPTION" Language="ja_JP">
+			<Text>占領した都市1つにつきターンごとの [ICON_GreatSovereigns] 大統治者ポイント+1。不忠の都市1つにつきターンごとの [ICON_GreatSovereigns] 大統治者ポイント+4。</Text>
+		</Replace>
+		
+		<Replace Tag="LOC_POLICY_6T_COMMONWEALTH_NAME" Language="ja_JP">
+			<Text>同君連合</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_COMMONWEALTH_DESCRIPTION" Language="ja_JP">
+			<Text>有効な最大の同盟のレベルごとに、ターンごとの [ICON_GreatSovereigns] 大統治者ポイント+20% (最大+60%)。</Text>
+		</Replace>
+		
+		<Replace Tag="LOC_POLICY_6T_FASCIST_NAME" Language="ja_JP">
+			<Text>ロッタ</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_FASCIST_DESCRIPTION" Language="ja_JP">
+			<Text>戦争中、ターンごとの [ICON_GreatSovereigns] 大統治者ポイント+100%。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_6T_COMMUNIST_NAME" Language="ja_JP">
+			<Text>セレクトクラシー</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_COMMUNIST_DESCRIPTION" Language="ja_JP">
+			<Text>隣接ボーナスが+4/+10以上のキャンパスおよび工業地帯区域から、ターンごとの [ICON_GreatSovereigns] 大統治者ポイント+2/+3。</Text>
+		</Replace>
+		
+		<Replace Tag="LOC_POLICY_6T_DEMOCRAT_NAME" Language="ja_JP">
+			<Text>社会的包摂</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_6T_DEMOCRAT_DESCRIPTION" Language="ja_JP">
+			<Text>都市の [ICON_CITIZEN] 人口が20以上の場合、ターンごとの [ICON_GreatSovereigns] 大統治者ポイント+6。</Text>
+		</Replace>
+		
+		<!-- Abilities -->
+		<Replace Tag="LOC_ABILITY_GURKHAS_BONUS_NAME" Language="ja_JP">
+			<Text>ロイヤルクマリ</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_GURKHAS_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_Strength] 戦闘力+5。</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SEPOYS_BONUS_NAME" Language="ja_JP">
+			<Text>グルカ兵</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SEPOYS_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>自国の [ICON_CAPITAL] 首都のない大陸での戦闘では [ICON_Strength] 戦闘力+3。</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_GURKHAS_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_Strength] 戦闘力+5。(ロイヤルクマリ)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SEPOYS_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>自国の [ICON_CAPITAL] 首都のない大陸での戦闘では [ICON_Strength] 戦闘力+3。(グルカ兵の規律)</Text>
+		</Replace>
+
+		<!-- RES -->
+		<Replace tag="LOC_RESOURCE_COWRIE_NAME" Language="ja_JP">
+			<Text>タカラガイ</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

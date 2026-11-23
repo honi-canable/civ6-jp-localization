@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="e624b2a3-027f-4351-846f-0badeba629c1">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>14</LoadOrder></Properties>
+			<File>RECIV_Bavaria_Text.sql</File>
+			<File>RECIV_Bavaria_Text_STUU.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>14</LoadOrder></Properties>
+			<File>RECIV_Bavaria_Text.sql</File>
+			<File>RECIV_Bavaria_Text_Names.sql</File>
+			<File>RECIV_Bavaria_Text_STUU.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

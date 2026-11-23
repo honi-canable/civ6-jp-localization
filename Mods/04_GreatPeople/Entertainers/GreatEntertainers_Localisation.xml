@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- Core -->
+		<Replace tag="LOC_UNIT_GREAT_GreatEntertainers_NAME" Language="ja_JP">
+			<Text>大芸能人</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_CLASS_GreatEntertainers_NAME" Language="ja_JP">
+			<Text>大芸能人</Text>
+		</Replace>
+		<Replace tag="LOC_UNIT_GREAT_GreatEntertainers_DESCRIPTION" Language="ja_JP">
+			<Text>偉大なる芸能人とは、歴史を通じて娯楽や大衆文化の発展に貢献し、人々に喜びをもたらしてきた特別な存在である。彼らは、純粋芸術に焦点を当てた大芸術家とは異なり、大衆向けの身近な娯楽を生み出し、誰もが楽しめる空間や体験を提供してきた。時には、気取った貴族たちにも——彼らにもたまには楽しみが必要なのだから。古代ギリシャのアスリートであるクロトンのミロンや、演劇の基礎を築いたイカリアのテスピスのような人物は、スポーツや劇場を壮大な公衆娯楽へと発展させた。また、ルネサンス期のヴェネツィアで機知と美貌を武器に人々を魅了した高級娼婦ヴェロニカ・フランコのように、芸術と社交を通じて文化に影響を与えた者もいる。彼らの才能と作品は大衆の心をつかみ、娯楽を社会に不可欠なものへと昇華させたのである。</Text>
+		</Replace>
+
+		<!-- People -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_FIRST_NAME" Language="ja_JP">
+			<Text>ヒュー・ヘフナー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ENT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_RESOURCE_PLAYBOY] 男性誌+3。男性誌は特別に生産される高級資源で、 [ICON_Amenities] 快適性+5をもたらす。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_FIRST_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>ヒュー・ヘフナー (1926年～2017年) はアメリカの雑誌出版者であり、『プレイボーイ』誌の創設者として最もよく知られている。1953年に創刊された『プレイボーイ』の第1号は、表紙にマリリン・モンローを起用し、センシュアルな要素と高品質なジャーナリズム、インタビュー、ライフスタイル特集を融合させることで、男性誌の新たな基準を打ち立てた。ヘフナー自身も“究極のプレイボーイ”としての公的イメージを確立し、豪華な邸宅に住み、美しい女性たちに囲まれながら、性的解放と表現の自由を提唱し続けた。やがて彼は、そのブランドをテレビ番組、クラブ、その他の事業へと拡大させ、『プレイボーイ』を社会規範の限界を押し広げる文化的アイコンへと昇華させた。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_FIRST_CHAPTER_HISTORY_PARA_2" Language="ja_JP">
+			<Text>ヘフナーのエンターテインメント業界における遺産は、多面的である。彼は、1950年代の保守的な価値観に挑戦し、性の描かれ方を主流メディアで革新するとともに、1960年代の性的革命を推進する一因となった。しかし、『プレイボーイ』は単なるセンシュアルなイメージの提供にとどまらず、カート・ヴォネガット、レイ・ブラッドベリ、ノーマン・メイラーといった著名な作家の文学作品を掲載し、マーティン・ルーサー・キング・ジュニアやマルコムXといった歴史的影響力を持つ人物へのインタビューも行うなど、知的な一面をも併せ持っていた。また、『The Girls Next Door』のような番組を通じてリアリティ番組の隆盛にも寄与し、そのブランドはファッションやナイトライフ、ポップカルチャーに長年にわたって影響を与え続けた。女性の客体化に関する議論や批判もあったものの、ヘフナーの築いた帝国は、アダルト・エンターテインメント業界のみならず、性や自由に関する文化的な議論にも大きな足跡を残した。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_MILO_NAME" Language="ja_JP">
+			<Text>クロトンのミロン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_MILO_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。アリーナにより [ICON_Production] 生産力+1、[ICON_Faith] 信仰力+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_THESPIS_NAME" Language="ja_JP">
+			<Text>イカリアのテスピス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_THESPIS_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。[ICON_Culture] 文化力+20。[ICON_GLORY_GOLDEN_AGE] 黄金時代であれば、現在の産出量の2倍に等しい [ICON_Culture] 文化力を獲得する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_WILLIAM_NAME" Language="ja_JP">
+			<Text>ウィリアム・マーシャル</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_WILLIAM_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。[ICON_Governor] 総督の称号を1つ獲得するか、新たな [ICON_Governor] 総督を1名採用する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_PASQUA_NAME" Language="ja_JP">
+			<Text>パスカ・ロゼ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PASQUA_ACTIVE" Language="ja_JP">
+			<Text>総合娯楽施設に [ICON_TEXTICON_COFFEE_HOUSE] コーヒーハウスを建設できるようになる。この都市に即座に建設される。コーヒーハウスのある都市は「興奮している」状態になると [ICON_Culture] 文化力+5%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_CLAIRON_NAME" Language="ja_JP">
+			<Text>ラ・クレロン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_CLAIRON_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。[ICON_GLORY_GOLDEN_AGE] 黄金時代であれば、ランダムに選ばれた社会制度を無料で得られる。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_HOTELIER_NAME" Language="ja_JP">
+			<Text>セザール・リッツ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_HOTELIER_ACTIVE" Language="ja_JP">
+			<Text>総合娯楽施設に [ICON_TEXTICON_HOTEL] ラグジュアリーホテルを建設できるようになる。この都市に即座に建設される。ラグジュアリーホテルは [ICON_GreatWork_Landscape] 傑作 (芸術) を1つ所蔵でき、[ICON_GLORY_GOLDEN_AGE] 黄金時代の間は [ICON_Favor] 外交的支持+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ZIRYAB_NAME" Language="ja_JP">
+			<Text>ジルヤーブ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ZIRYAB_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。[ICON_Capital] 首都で発動すると、宮殿が [ICON_GreatWork_Music] 傑作 (音楽) スロットと [ICON_GreatWork_Writing] 傑作 (書物) スロットを得る。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_CHAPLIN_NAME" Language="ja_JP">
+			<Text>チャールズ・チャップリン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_CHAPLIN_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。「外交による勝利」ポイント+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_BARNUM_NAME" Language="ja_JP">
+			<Text>P.T.バーナム</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BARNUM_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。総合娯楽施設とウォーターパークは、隣接するキャンプと牧草地から [ICON_Gold] ゴールド+1、[ICON_Culture] 文化力+2を得る。</Text>
+		</Replace>
+		<Replace tag="LOC_DISTRICT_PLATI_BARNUM_CULTURE" Language="ja_JP">
+			<Text>隣接するキャンプにより [ICON_Culture] 文化力+1。(P.T.バーナム)</Text>
+		</Replace>
+		<Replace tag="LOC_DISTRICT_PLATI_BARNUM_GOLD" Language="ja_JP">
+			<Text>隣接するキャンプにより [ICON_Gold] ゴールド+1。(P.T.バーナム)</Text>
+		</Replace>
+		<Replace tag="LOC_DISTRICT_PLATI_BARNUM_F_CULTURE" Language="ja_JP">
+			<Text>隣接する牧草地により [ICON_Culture] 文化力+1。(P.T.バーナム)</Text>
+		</Replace>
+		<Replace tag="LOC_DISTRICT_PLATI_BARNUM_F_GOLD" Language="ja_JP">
+			<Text>隣接する牧草地により [ICON_Gold] ゴールド+1。(P.T.バーナム)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_PETRONIUS_NAME" Language="ja_JP">
+			<Text>ペトロニウス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PETRONIUS_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。余剰の高級資源1つにつき [ICON_Culture] 文化力+20 ([ICON_GLORY_DARK_AGE] 暗黒時代であれば2倍。)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_ESTHER_NAME" Language="ja_JP">
+			<Text>エスター・ウィリアムズ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ESTHER_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+2。ウォーターパーク区域により [ICON_Tourism] 観光力+8。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_PELE_NAME" Language="ja_JP">
+			<Text>ペレ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PELE_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+2。この都市にスタジアムがあれば、この都市の [ICON_Tourism] 観光力+50%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_SANDOW_NAME" Language="ja_JP">
+			<Text>ユージン・サンドウ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SANDOW_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+1。この都市が所有するタイルにアピール+1 ([ICON_GLORY_GOLDEN_AGE] 黄金時代であれば2倍。)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_SARAH_NAME" Language="ja_JP">
+			<Text>サラ・ベルナール</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SARAH_ACTIVE" Language="ja_JP">
+			<Text>この都市の高級資源1種類につき [ICON_Amenities] 快適性+1。余剰の高級資源1つにつき [ICON_Tourism] 観光力+20。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_MONROE_NAME" Language="ja_JP">
+			<Text>マリリン・モンロー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_MONROE_ACTIVE" Language="ja_JP">
+			<Text>現在の [ICON_Gold] ゴールド収入に等しい [ICON_Culture] 文化力を獲得する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_DISNEY_NAME" Language="ja_JP">
+			<Text>ウォルト・ディズニー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_DISNEY_ACTIVE" Language="ja_JP">
+			<Text>総合娯楽施設は、隣接する区域から [ICON_Culture] 文化力+1を得る。さらに、総合娯楽施設の [ICON_CULTURE] 文化力が [ICON_TOURISM] 観光力をもたらす。</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_DISNEY_ADJ_KULT" Language="ja_JP">
+			<Text>隣接する区域により [ICON_Culture] 文化力+2。(ウォルト・ディズニー)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_RUDOLPH_NAME" Language="ja_JP">
+			<Text>ルドルフ・ヌレエフ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RUDOLPH_ACTIVE" Language="ja_JP">
+			<Text>この都市の [ICON_GreatWork_Music] 傑作 (音楽) 1つにつき [ICON_Culture] 文化力+200。劇場広場と総合娯楽施設がある都市の各 [ICON_Citizen] 市民が毎ターン及ぼす忠誠心への圧力+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_RUNRUN_NAME" Language="ja_JP">
+			<Text>邵逸夫</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RUNRUN_ACTIVE" Language="ja_JP">
+			<Text>この都市に [ICON_Amenities] 快適性+2。[ICON_GLORY_GOLDEN_AGE] 黄金時代の間、この都市の隣接ボーナスによる [ICON_Gold] ゴールドが [ICON_TOURISM] 観光力をもたらす。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_PERIGNON_NAME" Language="ja_JP">
+			<Text>ドン・ペリニヨン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PERIGNON_ACTIVE" Language="ja_JP">
+			<Text>[ICON_RESOURCE_PLATI_CHAMPAGNE] シャンパン+2。シャンパンは特別に生産される高級資源で、 [ICON_Amenities] 快適性+4をもたらす。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_GENESIUS_NAME" Language="ja_JP">
+			<Text>ローマのジェネシウス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_GENESIUS_ACTIVE" Language="ja_JP">
+			<Text>総合娯楽施設が隣接ボーナスとして [ICON_Gold] ゴールドだけでなく [ICON_Faith] 信仰力ももたらす。[ICON_GLORY_DARK_AGE] 暗黒時代の間、「興奮している」状態の都市の [ICON_Faith] 信仰力+20%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ENTERTAINER_RAEGAN_NAME" Language="ja_JP">
+			<Text>ロナルド・レーガン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RAEGAN_ACTIVE" Language="ja_JP">
+			<Text>[ICON_GLORY_GOLDEN_AGE] 黄金時代の間、経済政策スロット+1。戦争中、この経済政策スロットはワイルドカードスロットに変化する。</Text>
+		</Replace>
+
+		<!-- POLICIES -->
+		<Replace Tag="LOC_POLICY_ENTERTAINERS_NAME" Language="ja_JP">
+			<Text>娯楽を愛せし民</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_ENTERTAINERS_DESCRIPTION" Language="ja_JP">
+			<Text>ターンごとに [ICON_GreatEntertainers] 大芸能人ポイント+2。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_ENTERTAINERS_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>「Plebs amator ludorum (庶民は娯楽を愛する)」というラテン語の表現は、ローマ共和国末期から帝政期にかけての社会の重要な側面を捉えている。ローマが広大な帝国へと成長するにつれ、都市は混雑し、政治指導者たちは庶民の関心を引きつけるために、剣闘士の試合や戦車競争、演劇といった壮大な娯楽を積極的に利用するようになった。庶民 (プレブス) はこれらの華やかなイベントに熱狂し、しばしば裕福な政治家たちが人気取りのためにその開催を支援した。この表現は、ローマの統治者が娯楽を政治の安定装置として活用し、市民の不満を逸らそうとする傾向を反映している。こうした「パンとサーカス」によって、人々の関心は政治的・経済的な不平等の問題からそらされ、社会秩序が維持されていたのである。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_POLICY_ENTERTAINERS_LATE_ERA_NAME" Language="ja_JP">
+			<Text>ショータイム！</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_POLICY_ENTERTAINERS_LATE_ERA_DESCRIPTION" Language="ja_JP">
+			<Text>ターンごとに [ICON_GreatEntertainers] 大芸能人ポイント+4。スタジアムまたは水泳施設1つにつきターンごとの [ICON_GreatEntertainers] 大芸能人ポイント+2。</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_ENTERTAINERS_LATE_ERA_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>19世紀から20世紀にかけて、娯楽産業は産業化、都市化、そしてマスメディアの発展によって急速に成長した。政府もまた、スポーツや娯楽を大衆に普及させるための政策を推進した。イギリスでは、1871年の教育法によって義務教育が導入され、体育が重視されたことでスポーツが制度化された。アメリカでは、1930年代のニューディール政策の一環として、公園や劇場、スポーツ施設の整備が進められ、経済刺激と公共の娯楽促進が図られた。ヨーロッパ諸国も、映画や演劇への助成を通じて国家の文化的アイデンティティを強化しようとした。さらに、オリンピックのような国際的なスポーツイベントも国家の支援を受けて拡大し、スポーツ文化の世界的な普及に寄与した。こうした政策の積み重ねにより、娯楽とスポーツは現代社会に不可欠な要素となっていったのである。</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_POLICY_ENTERTAINERS_LATE_ERA_JNR_DESCRIPTION" Language="ja_JP">
+			<Text>ターンごとに [ICON_GreatEntertainers] 大芸能人ポイント+4。スタジアム、{LOC_BUILDING_JNR_CONVENTION_NAME}、{LOC_BUILDING_JNR_CRUISE_TERMINAL_NAME}、水泳施設1つにつきターンごとの [ICON_GreatEntertainers] 大芸能人ポイント+2。</Text>
+		</Replace>
+
+		<!-- Resources -->
+		<Replace tag="LOC_RESOURCE_PLAYBOY_NAME" Language="ja_JP">
+			<Text>男性誌</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_PLAYBOY_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>1953年、ヒュー・ヘフナーによって創刊された『プレイボーイ』誌は、出版業界のみならず大衆文化においても画期的な存在となった。創刊号にはマリリン・モンローが表紙を飾り、5万部以上を売り上げる大ヒットとなった。『プレイボーイ』はヌード写真とともに、インタビュー、小説、ジャーナリズムなどを掲載し、洗練されたライフスタイルと性的解放を象徴するブランドとしての地位を確立した。特に1960〜70年代には、性の革命を象徴する存在となる一方で、女性の描かれ方についての批判も受けた。時代が進むにつれ、文化的価値観の変化、インターネットポルノの普及、競争の激化により影響力は衰え、2020年には定期刊行を終了するに至った。</Text>
+		</Replace>
+		<Replace tag="LOC_RESOURCE_PLATI_CHAMPAGNE_NAME" Language="ja_JP">
+			<Text>シャンパン</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_PLATI_CHAMPAGNE_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>お酒は楽しい、泡は楽しい。泡立つお酒はもっと楽しい。フランスのシャンパーニュ地方で生まれたスパークリングワイン「シャンパン」は、長い年月をかけて祝宴と贅沢の象徴となった。その歴史は17世紀のベネディクト会修道士、ドン・ペリニヨンにまで遡る。彼はしばしば「シャンパンの発明者」として語られるが、実際には炭酸のない白ワインを目指していた。しかし、当初は欠陥と見なされていた泡が、ガラス瓶とコルク栓の技術革新によって制御可能となり、やがて洗練された特徴として受け入れられるようになった。19世紀にはフランス貴族たちの嗜好と巧みなマーケティング戦略によって、シャンパンは特別な瞬間を彩る飲み物としての地位を確立した。</Text>
+		</Replace>
+
+		<!-- Buildings -->
+		<Replace tag="LOC_BUILDING_PLATI_COFFEE_HOUSE_NAME" Language="ja_JP">
+			<Text>コーヒーハウス</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_PLATI_COFFEE_HOUSE_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_GreatEntertainers] 大芸能人「パスカ・ロゼ」固有の建造物。この都市が「興奮している」状態になると [ICON_Culture] 文化力+5%。ほかの建造物を置換せず、総合娯楽施設に建設できる。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_PLATI_COFFEE_HOUSE_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>啓蒙時代と産業革命の時代、ヨーロッパ各地、特にイギリス、フランス、オーストリアでは、コーヒーハウスが知的・商業的活動の中心地として重要な役割を果たした。17世紀に登場したこれらの店は、学者、商人、作家、政治家といった多様な階層の人々が集まり、議論を交わす革新的な公共空間となった。その手軽な入場料から「ペニー・ユニバーシティ (1ペニーの大学)」とも呼ばれ、哲学、科学、政治、経済といった分野の議論が活発に行われ、啓蒙思想の普及を後押しした。産業革命が進むにつれ、コーヒーハウスは商取引や株式売買、ニュースの流通拠点ともなり、商人や投資家たちの非公式なオフィスとして機能した。こうした知的・経済的な交流の場としての役割により、コーヒーハウスは時代の変革を支え、民主的な意見交換を促す場として歴史に刻まれた。</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_PLATI_HOTEL_NAME" Language="ja_JP">
+			<Text>ラグジュアリーホテル</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_PLATI_HOTEL_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_GreatEntertainers] 大芸能人「セザール・リッツ」固有の高級な建造物。[ICON_Amenities] 快適性+1。傑作 (芸術) を1つ所蔵できる。[ICON_GLORY_GOLDEN_AGE] 黄金時代の間は毎ターン [ICON_Favor] 外交的支持+1。ほかの建造物を置換せず、総合娯楽施設に建設できる。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_PLATI_HOTEL_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>リッツ・ホテルの影響と成功は、ラグジュアリーホスピタリティの概念を革新し、世界基準を塗り替えたことにある。セザール・リッツが築き上げたホテルは、洗練された雰囲気、細部へのこだわり、卓越したサービスで知られ、王侯貴族や著名人を魅了した。その名は単なる宿泊施設を超え、文化、グルメ、社交の場としての象徴となったのである。彼はスイートルームの専用バスルーム、客室に飾る生花、完璧に統制されたサービスといった革新を導入し、これらは後の高級ホテル業界の基準となった。リッツの理念は、現在のリッツ・カールトンの名声にも息づいており、「優雅さ、洗練、比類なきサービス」という創業当初の哲学が、今もなお世界の高級ホテルの象徴として輝き続けている。</Text>
+		</Replace>
+
+		<!-- REPLACER -->
+		<Replace Tag="LOC_PROJECT_BREAD_AND_CIRCUSES_DESCRIPTION" Language="ja_JP">
+			<Text>市民がこの都市と付近の都市に及ぼす忠誠心への圧力を高める都市プロジェクト。[NEWLINE][NEWLINE]プロジェクトの期間中、この都市の各 [ICON_Citizen] 市民が毎ターン及ぼす忠誠心への圧力+0.5。この圧力は9タイル以内の都市にも影響を与えるが、1タイル離れるごとに効果は10%減少する。プロジェクトが完了すると、この都市の忠誠心が即座に+20され、[ICON_GreatEntertainers] 大芸能人ポイントが得られる。[NEWLINE][NEWLINE]条件: 総合娯楽施設区域。</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_BREAD_AND_CIRCUSES_DESCRIPTION_ALT" Language="ja_JP">
+			<Text>市民がこの都市と付近の都市に及ぼす忠誠心への圧力を高める都市プロジェクト。[NEWLINE][NEWLINE]プロジェクトの期間中、この都市の各 [ICON_Citizen] 市民が毎ターン及ぼす忠誠心への圧力+1。この圧力は9タイル以内の都市にも影響を与えるが、1タイル離れるごとに効果は10%減少する。プロジェクトが完了すると、この都市の忠誠心が即座に+20され、[ICON_GreatEntertainers] 大芸能人ポイントが得られる。[NEWLINE][NEWLINE]条件: ウォーターパーク区域。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

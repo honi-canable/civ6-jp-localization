@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="72d77fd9-7d34-4539-97d9-f5c23de67814">
+	<ActionCriteria>
+		<Criteria id="UC">
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_GatheringStorm">
+			<ModInUse inverse="1">1B394FE9-23DC-4868-8F0A-5220CB8FB427</ModInUse>
+			<!-- Ethiopia DLC -->
+			<ModInUse inverse="1">4af91b6e-fc1a-4789-9c22-d939baadec5d</ModInUse>
+			<!-- ReCiv CSB -->
+			<ModInUse inverse="1">7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_CSB">
+			<ModInUse inverse="1">1B394FE9-23DC-4868-8F0A-5220CB8FB427</ModInUse>
+			<!-- Ethiopia DLC -->
+			<ModInUse>4af91b6e-fc1a-4789-9c22-d939baadec5d</ModInUse>
+			<!-- ReCiv CSB -->
+			<ModInUse inverse="1">7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_Ethiopia">
+			<ModInUse>1B394FE9-23DC-4868-8F0A-5220CB8FB427</ModInUse>
+			<!-- Ethiopia DLC -->
+			<ModInUse inverse="1">7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_CSE">
+			<ModInUse>7d0b57ba-6a5c-4de0-ac10-e1e464ac82f6</ModInUse>
+			<!-- CIVITAS CSE -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="CS_CSE_Ethiopia">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>CSE_ETHIOPIA_OPTION</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_CX">
+			<ModInUse>644fa20f-0686-4195-b71a-68ff3392daa7</ModInUse>
+			<!-- Civilizations Expanded -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_PPC">
+			<ModInUse>d3bf6f00-6eab-4737-8d93-fa30c9cad29e</ModInUse>
+			<!-- Progressive Power Consumption -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_MMSS">
+			<ModInUse>58ecce8a-d3df-430a-b135-280908153662</ModInUse>
+			<!-- More Maritime: Seaside Sectors -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_NO_MMSS">
+			<ModInUse inverse="1">58ecce8a-d3df-430a-b135-280908153662</ModInUse>
+			<!-- More Maritime: Seaside Sectors -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_UC_COM_NO_MMSS">
+			<ModInUse>52c17bf1-d630-42c8-a2d6-f20d8e019993</ModInUse>
+			<!-- District Expansion: Commerce -->
+			<ModInUse inverse="1">58ecce8a-d3df-430a-b135-280908153662</ModInUse>
+			<!-- More Maritime: Seaside Sectors -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_WE">
+			<ModInUse>38a49494-5ec4-46ac-b01b-9629d96950f3</ModInUse>
+			<!-- Warfare Expanded -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+	</ActionCriteria>
+	<FrontEndActions>
+		<DoNothing id="JP_DE_Military_FrontEndActions_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_ConfigText" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextModSupport_CX_Config" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextModSupport_CXL_Config" />
+		</DoNothing>
+		<UpdateText id="JP_DE_Military_FrontEndActions_ConfigText">
+			<Properties>
+				<LoadOrder>210</LoadOrder>
+			</Properties>
+			<File>UC_MIL_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_FrontEndActions_TextModSupport_CX_Config">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_MIL_Text_CX.sql</File>
+		</UpdateText>
+	</FrontEndActions>
+	<InGameActions>
+		<DoNothing id="JP_DE_Military_InGameActions_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextBase" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextCS" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextCS_Ethiopia" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextModSupport_CSB" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextModSupport_CSE" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextModSupport_CSE_Ethiopia" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextModSupport_CX" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextModSupport_MMSS" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Mil_TextModSupport_WE" />
+		</DoNothing>
+		<UpdateText id="JP_DE_Military_InGameActions_TextBase" criteria="UC">
+			<Properties>
+				<LoadOrder>210</LoadOrder>
+			</Properties>
+			<File>UC_MIL_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextCS" criteria="CS_GatheringStorm">
+			<Properties>
+				<LoadOrder>212</LoadOrder>
+			</Properties>
+			<File>UC_MIL_Text_CS_GS.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextCS_Ethiopia" criteria="CS_Ethiopia">
+			<Properties>
+				<LoadOrder>212</LoadOrder>
+			</Properties>
+			<File>UC_MIL_Text_CS_Ethiopia.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextModSupport_CSB" criteria="CS_CSB">
+			<Properties>
+				<LoadOrder>212</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_MIL_Text_CS_CSB.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextModSupport_CSE" criteria="CS_CSE">
+			<Properties>
+				<LoadOrder>212</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_MIL_Text_CS_CSE_Default.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextModSupport_CSE_Ethiopia" criteria="CS_CSE_Ethiopia">
+			<Properties>
+				<LoadOrder>213</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_MIL_Text_CS_CSE_Ethiopia.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextModSupport_CX" criteria="MOD_CX">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_MIL_Text_CX.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextModSupport_WE" criteria="MOD_WE">
+			<Properties>
+				<LoadOrder>500</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_MIL_Text_WarfareExpanded.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextModSupport_MMSS" criteria="MOD_MMSS">
+			<Properties>
+				<LoadOrder>510</LoadOrder>
+			</Properties>
+			<File>ModSupport/UC_MIL_Text_ARS.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Military_InGameActions_TextNavalBase" criteria="MOD_NO_MMSS">
+			<Properties>
+				<LoadOrder>1210</LoadOrder>
+			</Properties>
+			<File>UC_MIL_Text_Naval_Base.sql</File>
+		</UpdateText>
+	</InGameActions>
+</Mod>

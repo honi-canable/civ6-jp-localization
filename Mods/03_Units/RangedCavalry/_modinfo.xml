@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="f701afe5-8f76-40b8-b29a-274ee039fc28">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<!-- Ranged Cavalry Expansion -->
+		<UpdateText id="Units_Text">
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>RangedCavalry.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- Ranged Cavalry Expansion -->
+		<UpdateText id="Units_Text">
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>RangedCavalry.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

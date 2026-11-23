@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="25b096b6-3f4f-432a-be25-5680ae03b193">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>6T_GE_Text_Base.sql</File>
+			<File>6T_GE_Text_Great_People.sql</File>
+			<File>6T_GE_Text_Policies.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

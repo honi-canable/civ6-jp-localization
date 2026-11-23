@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- ADJACENCIES -->
+
+		<Replace Tag="LOC_RurComA_Prod_1_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する農村コミュニティの {1_Num : plural 1?区域; other?区域;} から [ICON_Production] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITY_OPPIDIUM" Language="ja_JP">
+			<Text>隣接するオッピドゥムの {1_Num : plural 1?区域; other?区域;} から [ICON_Production] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_GAUL_DESCRIPTION" Language="ja_JP">
+			<Text>鉱山はすべての区域に小の隣接ボーナスを提供し、所有者不在の領土に文化爆弾を発動させ、[ICON_CULTURE] 文化+1を受け取る。農村コミュニティは専門区域に対する通常のマイナスの標準隣接ペナルティを提供しない。専門区域は別の区域に隣接していることによる小の隣接ボーナスを受け取らず、これらの区域は都心に隣接して建設できない。都市区区域は別の区域に隣接していることによる [ICON_Production] 生産力の隣接ボーナスを受け取らない。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_OPPIDUM_DESCRIPTION" Language="ja_JP">
+			<Text>ガリア固有の、置き換える産業地帯区域よりもコストが低く、より早期に利用可能な区域。オッピドゥム区域は遠隔攻撃による防衛が可能。最初のオッピドゥムが建設された際、徒弟制の技術がアンロックされる。[NEWLINE][NEWLINE]石切り場の改善または戦略資源に隣接している場合、[ICON_Production] 生産力ボーナス+2。隣接する農村コミュニティ区域ごとに [ICON_Production] 生産力+2。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

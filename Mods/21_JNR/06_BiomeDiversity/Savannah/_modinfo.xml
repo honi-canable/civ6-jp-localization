@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="1ec10c1f-677c-4af8-be22-e7df2f4de858">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+      	<!-- JP Translation Disabler -->
+		<DoNothing id="BD_JP_Translation_Config_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="a14e86d8-0b5d-46cd-863f-86d1d92c207c" action_id="Savannah_Config_Text"/>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="Savannah_Config_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>20001</LoadOrder></Properties>
+			<File>Savannah_Text_Updates.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+      	<!-- JP Translation Disabler -->
+		<DoNothing id="BD_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="a14e86d8-0b5d-46cd-863f-86d1d92c207c" action_id="Savannah_Text"/>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="Savannah_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>3</LoadOrder></Properties>
+			<File>Savannah_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>20001</LoadOrder></Properties>
+			<File>Savannah_Text_Updates.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

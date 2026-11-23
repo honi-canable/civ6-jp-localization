@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+		<Criteria id="6T_UE_Infantry_Criteria">
+			<ModInUse>f572cc3a-e9a8-4af5-b3ee-d5e2cfb64ca8</ModInUse>
+		</Criteria>
+		<Criteria id="6T_UE_Cavalry_Criteria">
+			<ModInUse>1f3a2faa-24e0-4a9b-80b3-3c8e5fb8478c</ModInUse>
+		</Criteria>
+		<Criteria id="6T_UE_Artillery_Criteria">
+			<ModInUse>9f552781-65a1-474a-9575-749f1717280e</ModInUse>
+		</Criteria>
+		<Criteria id="6T_UE_Naval_Criteria">
+			<ModInUse>c82bb934-e4c5-4669-a11c-610934cc2f0c</ModInUse>
+		</Criteria>
+		<Criteria id="6T_UE_Aircraft_Criteria">
+			<ModInUse>32823673-0ef1-4465-9c37-76b64c6bf54b</ModInUse>
+		</Criteria>
+		<Criteria id="6T_UE_Future_Criteria">
+			<ModInUse>4928cdff-5202-4242-8c56-f10396f67868</ModInUse>
+		</Criteria>
+	</ActionCriteria>
+
+	<FrontEndActions>
+		<UpdateText id="Infantry_UpdateText">
+			<Criteria>6T_UE_Infantry_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Infantry_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Cavalry_UpdateText">
+			<Criteria>6T_UE_Cavalry_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Cavalry_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Artillery_UpdateText">
+			<Criteria>6T_UE_Artillery_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Artillery_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Naval_UpdateText">
+			<Criteria>6T_UE_Naval_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Naval_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Aircraft_UpdateText">
+			<Criteria>6T_UE_Aircraft_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Air_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Future_UpdateText">
+			<Criteria>6T_UE_Future_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Future_Text.sql</File>
+		</UpdateText>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Infantry_UpdateText">
+			<Criteria>6T_UE_Infantry_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Infantry_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Cavalry_UpdateText">
+			<Criteria>6T_UE_Cavalry_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Cavalry_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Artillery_UpdateText">
+			<Criteria>6T_UE_Artillery_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Artillery_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Naval_UpdateText">
+			<Criteria>6T_UE_Naval_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Naval_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Aircraft_UpdateText">
+			<Criteria>6T_UE_Aircraft_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Air_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="Future_UpdateText">
+			<Criteria>6T_UE_Future_Criteria</Criteria>
+			<Properties><LoadOrder>17001</LoadOrder></Properties>
+			<File>6TUE_Future_Text.sql</File>
+		</UpdateText>
+			
+	</InGameActions>
+</Mod>

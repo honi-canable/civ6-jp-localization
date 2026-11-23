@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="5a18be19-df93-4322-a2d2-22c5b5087b36">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>PLATI_GREAT_PIRATES_Localisation.xml</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

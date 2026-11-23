@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+
+		<!-- Unique Reworked: Carnival (Brazil) -->
+		<Criteria id="JNR_Brazil_Criteria">
+			<ModInUse>938bd04f-99b5-4283-873d-264f106ad18f</ModInUse>
+		</Criteria>
+		<Criteria id="JNR_Brazil_FrontEndCriteria">
+			<ModIsEnabled>938bd04f-99b5-4283-873d-264f106ad18f</ModIsEnabled>
+		</Criteria>
+			
+		<!-- Unique Improvement: Castrum (Rome) -->
+		<Criteria id="JNR_Rome_Criteria">
+			<ModInUse>6bdbd506-bec5-432e-a9a7-c4fa6330b323</ModInUse>
+		</Criteria>
+		<Criteria id="JNR_Rome_FrontEndCriteria">
+			<ModIsEnabled>6bdbd506-bec5-432e-a9a7-c4fa6330b323</ModIsEnabled>
+		</Criteria>
+			
+		<!-- Unique Reworked: Qhapaq Ñan (Inca) -->
+		<Criteria id="JNR_Inca_Criteria">
+			<ModInUse>b60b5827-2eed-4850-9afe-c8646cc533e5</ModInUse>
+		</Criteria>
+		<Criteria id="JNR_Inca_FrontEndCriteria">
+			<ModIsEnabled>b60b5827-2eed-4850-9afe-c8646cc533e5</ModIsEnabled>
+		</Criteria>
+			
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- JP Translation Disabler -->
+		<DoNothing id="RC_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="b5490bde-22aa-4d04-8c5e-b8a5fb6a41d2" action_id="RomanFort_Config_Text"/>
+			<Exclude mod_id="81f5fe53-adf4-4404-a49b-0c80b13fe686" action_id="Eanna_Option_Text"/>
+			<Exclude mod_id="81f5fe53-adf4-4404-a49b-0c80b13fe686" action_id="Levittown_Config_Text"/>
+			<Exclude mod_id="38221c79-2c9c-487f-95bd-3655e9ae687d" action_id="Scythia_Config_Text"/>
+			<Exclude mod_id="38221c79-2c9c-487f-95bd-3655e9ae687d" action_id="China_Config_Text"/>
+		</DoNothing>
+
+		<UpdateText id="Any_UpdateText">
+			<Properties><LoadOrder>500</LoadOrder></Properties>
+			<File>RECIV_Any_Text.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Brazil_Text">
+			<Properties><LoadOrder>501</LoadOrder></Properties>
+			<Criteria>JNR_Brazil_FrontEndCriteria</Criteria>
+			<File>RECIV_Carnival_Text.sql</File>
+		</UpdateText>
+		
+		<UpdateText id="Rome_Text">
+			<Properties><LoadOrder>501</LoadOrder></Properties>
+			<Criteria>JNR_Rome_FrontEndCriteria</Criteria>
+			<File>RECIV_Castrum_Text.sql</File>
+		</UpdateText>
+		
+		<UpdateText id="Inca_Text">
+			<Properties><LoadOrder>501</LoadOrder></Properties>
+			<Criteria>JNR_Inca_FrontEndCriteria</Criteria>
+			<File>RECIV_QhapaqNan_Text.sql</File>
+		</UpdateText>
+		
+	</FrontEndActions>
+
+	<InGameActions>
+
+      	<!-- JP Translation Disabler -->
+        <DoNothing id="RC_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="b5490bde-22aa-4d04-8c5e-b8a5fb6a41d2" action_id="RomanFort_Text"/>
+			<Exclude mod_id="81f5fe53-adf4-4404-a49b-0c80b13fe686" action_id="Eanna_Text"/>
+			<Exclude mod_id="81f5fe53-adf4-4404-a49b-0c80b13fe686" action_id="Levittown_Text"/>
+			<Exclude mod_id="38221c79-2c9c-487f-95bd-3655e9ae687d" action_id="Scythia_Text"/>
+			<Exclude mod_id="38221c79-2c9c-487f-95bd-3655e9ae687d" action_id="China_Text"/>
+        </DoNothing>
+		
+        <UpdateText id="Any_UpdateText">
+			<Properties><LoadOrder>500</LoadOrder></Properties>
+			<File>RECIV_Any_Text.sql</File>
+        </UpdateText>
+		
+        <UpdateText id="Brazil_UpdateText">
+          <Criteria>JNR_Brazil_Criteria</Criteria>
+          <Properties><LoadOrder>501</LoadOrder></Properties>
+          <File>RECIV_Carnival_Text.sql</File>
+        </UpdateText>
+		
+        <UpdateText id="Rome_UpdateText">
+          <Properties><LoadOrder>501</LoadOrder></Properties>
+          <Criteria>JNR_Rome_Criteria</Criteria>
+          <File>RECIV_Castrum_Text.sql</File>
+        </UpdateText>
+		
+        <UpdateText id="Inca_UpdateText">
+          <Properties><LoadOrder>501</LoadOrder></Properties>
+          <Criteria>JNR_Inca_Criteria</Criteria>
+          <File>RECIV_QhapaqNan_Text.sql</File>
+        </UpdateText>
+		
+	</InGameActions>
+</Mod>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4922ba47-61e1-4b15-9281-db996b14522d">
+	<ActionCriteria>	
+
+		<Criteria id="Suk_Oceans_Mode">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>GAMEMODE_SUK_OCEANS</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+		<Criteria id="Monopolies_Mode">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>GAMEMODE_MONOPOLIES</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="UpdateText">
+			<File>Suk_Oceans_Localisation.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>5</LoadOrder></Properties>
+			<Criteria>Suk_Oceans_Mode</Criteria>
+			<File>Suk_Oceans_Localisation.sql</File>
+		</UpdateText>
+
+		<UpdateText id="AltEconLocalisation">
+			<Properties><LoadOrder>6</LoadOrder></Properties>
+			<Criteria>Monopolies_Mode</Criteria>
+			<Criteria>Suk_Oceans_Mode</Criteria>
+			<File>Suk_AltEcon_Localisation.sql</File>
+		</UpdateText>
+			
+	</InGameActions>
+</Mod>

@@ -1,0 +1,257 @@
+-- Statecraft_Text_Alternatives
+-- Original Author: JNR
+--------------------------------------------------------------
+
+-- Japanese
+--------------------------------------------------------------
+
+
+ 
+-- America
+
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,																Text)
+VALUES	('ja_JP',	'LOC_POLICY_JNR_SOCIAL_01_CORVEE_NAME_AMERICA',	'ボランティア'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_02_CASTES_NAME_AMERICA',	'人種隔離'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_03_SERFDOM_NAME_AMERICA',	'分益小作制'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_04_NATIONHOOD_NAME_AMERICA',	'愛国主義'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_01_EMPORIUMS_NAME_AMERICA',	'先住民との交易'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_02_THALASSOCRACY_NAME_AMERICA',	'輝く海'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_03_GUILDS_NAME_AMERICA',	'米国第一主義'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_04_PROTECTIONISM_NAME_AMERICA',	'フォーディズム'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_07_SUSTAINABILITY_NAME_AMERICA',	'スーパーファンド'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_08_FUTURE_NAME_AMERICA',	'シリコンバレー'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_01_CONFEDERATION_NAME_AMERICA',	'相互安全保障'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_02_COLONIZATION_NAME_AMERICA',	'明白な天命'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_03_BILATERALISM_NAME_AMERICA',	'条約'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_04_IMPERIALISM_NAME_AMERICA',	'モンロー主義'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_05_INTERNATIONALISM_NAME_AMERICA',	'ウィルソン主義'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_01_SURVEY_NAME_AMERICA',	'開拓兵団'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_02_CONSCRIPTION_NAME_AMERICA',	'徴兵制'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_04_PROFESSIONAL_ARMY_NAME_AMERICA',	'志願兵制'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_07_PACIFISM_NAME_AMERICA',	'不干渉主義'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_08_FUTURE_NAME_AMERICA',	'相互確証破壊'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_GPP_09_DARK_A_SCHOLASTICISM_NAME_AMERICA',	'アイビーリーグ'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_09_DARK_A_MYSTERIES_NAME_AMERICA',	'文化遺産'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_09_DARK_A_CONSOLIDATION_NAME_AMERICA',	'ニューディール政策'),
+		('ja_JP',	'LOC_POLICY_INQUISITION_NAME_AMERICA',	'魔女裁判'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_09_DARK_B_MEDIATIZATION_NAME_AMERICA',	'再建'),
+		('ja_JP',	'LOC_POLICY_TWILIGHT_VALOR_NAME_AMERICA',	'ヘルファイターズ'),
+		('ja_JP',	'LOC_POLICY_PROPAGANDA_NAME_AMERICA',	'アーネスト・ボイス'),
+		('ja_JP',	'LOC_POLICY_ROGUE_STATE_NAME_AMERICA',	'例外主義'),
+																						
+		('ja_JP',	'LOC_POLICY_ELITE_FORCES_NAME_AMERICA',	'海兵隊'),
+		('ja_JP',	'LOC_POLICY_DECENTRALIZATION_NAME_AMERICA',	'州の権利'),
+		('ja_JP',	'LOC_GOVERNMENT_AUTOCRACY_NAME_AMERICA',	'再建'),
+		('ja_JP',	'LOC_POLICY_SOFT_TARGETS_NAME_AMERICA',	'衝撃と畏怖'),
+		('ja_JP',	'LOC_POLICY_DESPOTIC_PATERNALISM_NAME_AMERICA',	'法律戦'),
+		('ja_JP',	'LOC_POLICY_AUTOMATED_WORKFORCE_NAME_AMERICA',	'AIエージェント'),
+		('ja_JP',	'LOC_POLICY_FREE_ENQUIRY_NAME_AMERICA',	'後援会'),
+		('ja_JP',	'LOC_POLICY_MONUMENTALITY_NAME_AMERICA',	'空へのレース'),
+		('ja_JP',	'LOC_POLICY_EXODUS_OF_THE_EVANGELISTS_NAME_AMERICA',	'開拓者の旅'),
+		('ja_JP',	'LOC_POLICY_VETERANCY_NAME_AMERICA',	'シークレットサービス'),
+		('ja_JP',	'LOC_POLICY_REFORM_THE_COINAGE_NAME_AMERICA',	'連邦準備制度'),
+		('ja_JP',	'LOC_POLICY_HEARTBEAT_OF_STEAM_NAME_AMERICA',	'金ぴか時代'),
+		('ja_JP',	'LOC_POLICY_TO_ARMS_NAME_AMERICA',	'愛国的義務'),
+		('ja_JP',	'LOC_POLICY_SKY_AND_STARS_NAME_AMERICA',	'NASA'),
+		('ja_JP',	'LOC_POLICY_WISH_YOU_WERE_HERE_NAME_AMERICA',	'国定記念物'),
+		('ja_JP',	'LOC_POLICY_POPULAR_FRONT_NAME_AMERICA',	'封じ込め政策');
+
+
+-- Canada
+
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,																Text)
+VALUES	('ja_JP',	'LOC_POLICY_JNR_SOCIAL_03_SERFDOM_NAME_CANADA',						'Servage'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_04_NATIONHOOD_NAME_CANADA',					'Nationalisme'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_06_COLLECTIVIZATION_NAME_CANADA',			'Collectivisation'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_07_MOBILITY_NAME_CANADA',					'Mobilité'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_08_FUTURE_NAME_CANADA',						'Réalisation de soi'),
+		                                                                        
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_01_EMPORIUMS_NAME_CANADA',					'Emporions'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_02_THALASSOCRACY_NAME_CANADA',				'Thalassocratie'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_03_GUILDS_NAME_CANADA',					'Protectionnisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_04_PROTECTIONISM_NAME_CANADA',				'Bullionisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_05_FREE_TRADE_NAME_CANADA',				'Libre-échange'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_06_CENTRAL_PLANNING_NAME_CANADA',			'Dirigisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_07_SUSTAINABILITY_NAME_CANADA',			'Durabilité'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_08_FUTURE_NAME_CANADA',					'Plateformes'),
+		                                                                        
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_01_CONFEDERATION_NAME_CANADA',			'Confédération'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_02_COLONIZATION_NAME_CANADA',			'Colonisation'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_03_BILATERALISM_NAME_CANADA',			'Bilatéralisme'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_04_IMPERIALISM_NAME_CANADA',				'Impérialisme'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_05_INTERNATIONALISM_NAME_CANADA',		'Internationalisme'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_06_REALPOLITIK_NAME_CANADA',				'Raison d''état'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_07_NATION_BRANDING_NAME_CANADA',			'Marketing pays'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_08_FUTURE_NAME_CANADA',					'Frontière fermée'),
+		                                                                        
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_01_STATE_RELIGION_NAME_CANADA',			'Religion d''état'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_02_THEOCRACY_NAME_CANADA',				'Théocratie'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_03_TOLERANCE_NAME_CANADA',				'Tolérance'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_04_SECULARISM_NAME_CANADA',				'Laïcité'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_05_RESACRALIZATION_NAME_CANADA',			'Resacralisation'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_06_STATE_ATHEISM_NAME_CANADA',			'Athéisme d''État'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_07_AWAKENING_NAME_CANADA',				'Réveil'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_08_FUTURE_NAME_CANADA',					'Transhumanisme'),
+		                                                                        
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_01_SURVEY_NAME_CANADA',				'Éclaireurs'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_03_FORTRESSES_NAME_CANADA',			'Forteresses'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_04_PROFESSIONAL_ARMY_NAME_CANADA',		'Armée de métier'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_05_MARAUDERS_NAME_CANADA',				'Maraudeurs'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_06_TOTAL_WAR_NAME_CANADA',				'Guerre totale'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_07_PACIFISM_NAME_CANADA',				'Pacifisme'),
+		
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_01_CHIEFDOM_GOD_KING_NAME_CANADA',			'Culte impérial'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_02_CHIEFDOM_MONARCHY_NAME_CANADA',			'Règne dynastique'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_02_AUTOCRACY_MONARCHY_NAME_CANADA',			'Monarchie'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_03_CHIEFDOM_REPUBLIC_NAME_CANADA',			'Lignées'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_03_OLIGARCHY_REPUBLIC_NAME_CANADA',			'République'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_AUTOCRACY_VASSALAGE_NAME_CANADA',			'Vassalité'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_OLIGARCHY_COMMONWEALTH_NAME_CANADA',		'Aristocratie'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_CORPORATISM_NAME_CANADA',					'Corporatisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_COMMUNISM_SYNDICALISM_NAME_CANADA',		'Syndicalisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_AUTOCRACY_BUREAUCRACY_NAME_CANADA',		'Bureaucratie'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_OLIGARCHY_SORTITION_NAME_CANADA',			'Tirage au sort'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_POLICE_STATE_NAME_CANADA',					'État policier'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_DEMOCRACY_FEDERALISM_NAME_CANADA',			'Fédéralisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_AUTOCRACY_ABSOLUTISM_NAME_CANADA',			'Absolutisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_OLIGARCHY_ASSEMBLY_NAME_CANADA',			'Parlement'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_PLURALISM_NAME_CANADA',					'Pluralisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_FASCISM_FUNDAMENTALISM_NAME_CANADA',		'Fondamentalisme'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_07_MARTIAL_LAW_NAME_CANADA',					'Loi martiale'),		
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_08_COMMUNISM_FUTURE_NAME_CANADA',				'Crédit social'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_08_DEMOCRACY_FUTURE_NAME_CANADA',				'Démocratie liquide'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_08_FASCISM_FUTURE_NAME_CANADA',				'Accélérationnisme'),
+		
+		('ja_JP',	'LOC_POLICY_JNR_GPP_01_WONDER_NAME_CANADA',							'Splendeur'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_02_GENERAL_NAME_CANADA',						'Héroïsme'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_03_ADMIRAL_NAME_CANADA',						'Ténacité'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_04_MERCHANT_NAME_CANADA',						'Perspicacité'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_07_GWAM_NAME_CANADA',							'Esthétique'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_08_GREAT_NAME_CANADA',							'Primauté'),
+
+		('ja_JP',	'LOC_POLICY_JNR_GPP_09_DARK_A_SCHOLASTICISM_NAME_CANADA',			'Scolastique'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_09_DARK_A_MYSTERIES_NAME_CANADA',				'Culte à mystères'),
+		('ja_JP',	'LOC_POLICY_LETTERS_OF_MARQUE_NAME_CANADA',							'Lettres de marque'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_09_DARK_B_MEDIATIZATION_NAME_CANADA',			'Sécularisation'),
+		('ja_JP',	'LOC_POLICY_ROBBER_BARONS_NAME_CANADA',								'Barons voleurs'),
+		('ja_JP',	'LOC_POLICY_TWILIGHT_VALOR_NAME_CANADA',							'Courage'),
+		('ja_JP',	'LOC_POLICY_FLOWER_POWER_NAME_CANADA',								'Révolution tranquille'),
+		('ja_JP',	'LOC_POLICY_PROPAGANDA_NAME_CANADA',								'Inquisition'),
+		('ja_JP',	'LOC_POLICY_ROGUE_STATE_NAME_CANADA',								'État voyou'),
+		('ja_JP',	'LOC_POLICY_CYBER_WARFARE_NAME_CANADA',								'Cyberguerre');
+
+		
+-- Germany                                                                              
+																						
+INSERT OR REPLACE INTO LocalizedText                                                    
+		(Language,	Tag,																Text)
+VALUES	('ja_JP',	'LOC_POLICY_JNR_SOCIAL_03_CASTES_NAME_GERMANY',	'身分制'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_07_MOBILITY_NAME_GERMANY',	'アウトバーン'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_01_EMPORIUMS_NAME_GERMANY',	'見本市'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_02_THALASSOCRACY_NAME_GERMANY',	'ハンザ同盟'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_03_GUILDS_NAME_GERMANY',	'ツンフト'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_04_PROTECTIONISM_NAME_GERMANY',	'官房学'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_01_CONFEDERATION_NAME_GERMANY',	'都市同盟'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_02_COLONIZATION_NAME_GERMANY',	'領邦開発'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_05_INTERNATIONALISM_NAME_GERMANY',	'多国間主義'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_01_STATE_RELIGION_NAME_GERMANY',	'叙任権'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_02_THEOCRACY_NAME_GERMANY',	'ドイツ騎士団'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_05_RESACRALIZATION_NAME_GERMANY',	'人智学'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_06_STATE_ATHEISM_NAME_GERMANY',	'教会闘争'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_01_CHIEFDOM_GOD_KING_NAME_GERMANY',	'民会'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_CORPORATISM_NAME_GERMANY',	'身分制国家'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_COMMUNISM_SYNDICALISM_NAME_GERMANY',	'評議会共和国'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_DEMOCRACY_FEDERALISM_NAME_GERMANY',	'連邦共和国'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_OLIGARCHY_ASSEMBLY_NAME_GERMANY',	'帝国議会'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_FASCISM_FUNDAMENTALISM_NAME_GERMANY',	'民族主義運動');
+
+																						
+-- Greece                                                                               
+																						
+INSERT OR REPLACE INTO LocalizedText                                                    
+		(Language,	Tag,																Text)
+VALUES	('ja_JP',	'LOC_POLICY_JNR_SOCIAL_01_CORVEE_NAME_GREECE',						'レイトゥルギア'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_02_GREECE_METICS_NAME',						'メトイコイ'),				-- Unique Policy
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_03_SERFDOM_NAME_GREECE',						'ヘロティズム'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_01_GREECE_EMPORIA_NAME',					'エンポリア'),				-- Unique Policy
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_03_GUILDS_NAME_GREECE',					'ヘタイレイア'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_01_GREECE_SYMMACHIA_NAME',				'シンマキア'),				-- Unique Policy
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_02_COLONIZATION_NAME_GREECE',			'アポイキア'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_03_BILATERALISM_NAME_GREECE',			'コイノン'),
+																						
+		('en_US',	'LOC_POLICY_JNR_RELIGIOUS_01_GREECE_HELLENISM_NAME',				'ヘレニズム'),			-- Unique Policy
+
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_01_GREECE_HEMERODROMOI_NAME',			'ヘメロドロモイ'),				-- Unique Policy
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_02_CONSCRIPTION_NAME_GREECE',			'ストラティオタイ'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_03_FORTRESSES_NAME_GREECE',			'キュクロプスの城壁'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_04_PROFESSIONAL_ARMY_NAME_GREECE',		'アゴーゲー'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_05_MARAUDERS_NAME_GREECE',				'トロパイア'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_01_GREECE_WANAX_NAME',						'ワナックス'),				-- Unique Policy
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_02_CHIEFDOM_MONARCHY_NAME_GREECE',			'アルコン'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_02_AUTOCRACY_MONARCHY_NAME_GREECE',			'バシレイア'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_03_CHIEFDOM_REPUBLIC_NAME_GREECE',			'エウパトリダイ'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_03_OLIGARCHY_REPUBLIC_NAME_GREECE',			'ポリテイア'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_OLIGARCHY_COMMONWEALTH_NAME_GREECE',		'アリストクラティア'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_AUTOCRACY_BUREAUCRACY_NAME_GREECE',		'ドキマシア'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_OLIGARCHY_SORTITION_NAME_GREECE',			'クレロテリア'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_AUTOCRACY_ABSOLUTISM_NAME_GREECE',			'テュランニス'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_OLIGARCHY_ASSEMBLY_NAME_GREECE',			'エクレシア'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_GPP_01_WONDER_NAME_GREECE',							'メガロプレペイア'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_02_GENERAL_NAME_GREECE',						'クレオス'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_03_ADMIRAL_NAME_GREECE',						'アンドレイア'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_04_MERCHANT_NAME_GREECE',						'クセニア'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_05_ENGINEER_NAME_GREECE',						'メティス'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_06_SCIENTIST_NAME_GREECE',						'ソフィア'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_07_GWAM_NAME_GREECE',							'カロカガティア'),
+		('ja_JP',	'LOC_POLICY_JNR_GPP_08_GREAT_NAME_GREECE',							'アレテー');
+
+																						
+-- Poland                                                                               
+																						
+INSERT OR REPLACE INTO LocalizedText                                                    
+		(Language,	Tag,																Text)
+VALUES	('ja_JP',	'LOC_POLICY_JNR_SOCIAL_02_CASTES_NAME_POLAND',	'カハル'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_03_SERFDOM_NAME_POLAND',	'フォルヴァルク'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_04_NATIONHOOD_NAME_POLAND',	'国内軍'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_05_EMANCIPATION_NAME_POLAND',	'有機的労働'),
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_07_MOBILITY_NAME_POLAND',	'連帯'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_06_CENTRAL_PLANNING_NAME_POLAND',	'商業戦争'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_01_CONFEDERATION_NAME_POLAND',	'サルマティズム'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_02_COLONIZATION_NAME_POLAND',	'シネスゲ'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_03_BILATERALISM_NAME_POLAND',	'ジェチュポスポリタ'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_04_IMPERIALISM_NAME_POLAND',	'ポーランド化'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_03_FORTRESSES_NAME_POLAND',	'バービカン'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_04_PROFESSIONAL_ARMY_NAME_POLAND',	'ドルジナ'),
+																						
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_01_CHIEFDOM_GOD_KING_NAME_POLAND',	'クニャージ'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_02_CHIEFDOM_MONARCHY_NAME_POLAND',	'公国'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_02_AUTOCRACY_MONARCHY_NAME_POLAND',	'選挙王政'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_03_CHIEFDOM_REPUBLIC_NAME_POLAND',	'ヴィエツ'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_03_OLIGARCHY_REPUBLIC_NAME_POLAND',	'選挙王政'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_AUTOCRACY_VASSALAGE_NAME_POLAND',	'シュラフタ'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_OLIGARCHY_COMMONWEALTH_NAME_POLAND',	'シュラフタ'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_04_CORPORATISM_NAME_POLAND',	'サナツィア'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_AUTOCRACY_BUREAUCRACY_NAME_POLAND',	'スタロスタ'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_05_OLIGARCHY_SORTITION_NAME_POLAND',	'スタロスタ'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_AUTOCRACY_ABSOLUTISM_NAME_POLAND',	'ロコシュ'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_06_OLIGARCHY_ASSEMBLY_NAME_POLAND',	'ロコシュ');
+
+
+--------------------------------------------------------------

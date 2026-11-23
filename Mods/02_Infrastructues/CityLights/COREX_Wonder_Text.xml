@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- WONDERS -->
+
+			<!-- STONEHENDGE -->
+
+				<Replace Tag="LOC_BUILDING_STONEHENGE_DESCRIPTION" Language="ja_JP">
+					<Text>[ICON_GreatProphet] 大預言者を1体無料で獲得する。[ICON_GreatProphet] 大預言者は聖地区域の代わりにストーンヘンジで宗教を創始できる。この都市のすべての農村コミュニティ区域に [ICON_FAITH] 信仰力+2。石材 [ICON_RESOURCE_STONE] に隣接した平坦な土地に建設しなければならない。</Text>
+				</Replace>
+
+			<!-- BROADWAY -->
+
+				<Replace Tag="LOC_BUILDING_BROADWAY_DESCRIPTION" Language="ja_JP">
+					<Text>この都市の [ICON_Culture] 文化+20%。原子力の時代のランダムな社会制度のひらめきを1つ無料で獲得する。この都市の都市区区域は [ICON_TOURISM] 観光+15を提供する。劇場広場区域に隣接する平坦な土地に建設しなければならない。</Text>
+				</Replace>
+
+			<!-- MACHU PICCHU -->
+
+				<Replace Tag="LOC_BUILDING_MACHU_PICCHU_DESCRIPTION" Language="ja_JP">
+					<Text>山岳タイルが商業ハブ、劇場広場、産業地帯区域に標準の隣接ボーナスを提供し、またすべての都市の古典期の都市区に大の [ICON_FOOD] 食料および [ICON_PRODUCTION] 生産力の隣接ボーナスを提供する。[NEWLINE][NEWLINE]火山ではない山岳タイルに建設しなければならない。</Text>
+				</Replace>
+
+			<!-- KOTOKU -->
+
+				<Replace Tag="LOC_BUILDING_KOTOKU_IN_DESCRIPTION" Language="ja_JP">
+					<Text>この都市の [ICON_Faith] 信仰力+20%。農村コミュニティ区域は、その [ICON_FAITH] 信仰力隣接ボーナスに等しい [ICON_CULTURE] 文化を獲得する。武僧を4体提供する。[NEWLINE][NEWLINE]神殿がある聖地区域に隣接して建設しなければならない。武僧は、プレイヤーが宗教を創始しているか、そのプレイヤーまたは都市で主流の宗教が存在する場合にのみ受け取ることができる。</Text>
+				</Replace>
+
+	</LocalizedText>
+</GameData>

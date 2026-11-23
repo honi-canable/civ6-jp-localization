@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="5b24d366-7522-4a6b-806a-b5869ef2377b">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+        <UpdateText id="UpdateText">
+          <Properties><LoadOrder>10131</LoadOrder></Properties>
+          <File>UC_SAT_Text.sql</File>
+        </UpdateText>
+
+	</InGameActions>
+</Mod>

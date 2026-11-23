@@ -1,0 +1,44 @@
+-- 偵察
+UPDATE LocalizedText
+SET Text = Text || "原住民の集落の調査や自然遺産の発見からも経験値を獲得できる。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_EXPLORER_DESCRIPTION');
+
+-- 近接戦闘
+UPDATE LocalizedText
+SET Text = Text || "対騎兵ユニットに対して [ICON_Strength] 戦闘力+5。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_LONGSWORDSMAN_DESCRIPTION', 'LOC_UNIT_RIFLEMAN_DESCRIPTION');
+
+-- 対騎兵
+UPDATE LocalizedText
+SET Text = REPLACE (Text, "騎兵ユニットに対して [ICON_Strength] 戦闘力+10。", "軽騎兵ユニットに対して [ICON_Strength] 戦闘力+15、重騎兵ユニットに対して [ICON_Strength] 戦闘力+20。")
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_SPEARMAN_DESCRIPTION', 'LOC_UNIT_PIKEMAN_DESCRIPTION', 'LOC_UNIT_AT_CREW_DESCRIPTION', 'LOC_UNIT_MODERN_AT_DESCRIPTION', 'LOC_UNIT_PIKE_AND_SHOT_DESCRIPTION');
+
+-- 長距離戦闘
+UPDATE LocalizedText
+SET Text = Text || "区域と海洋ユニットに対して [ICON_Ranged] 長距離戦闘力-17。支配領域を行使しない。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_MORTAR_DESCRIPTION', 'LOC_UNIT_ROCKET_ARTILLERY_DESCRIPTION');
+
+-- 自動銃
+UPDATE LocalizedText
+SET Text = Text || "区域と海洋ユニットに対して [ICON_Ranged] 長距離戦闘力-17。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_GATLING_GUN_DESCRIPTION', 'LOC_UNIT_MACHINE_GUN_DESCRIPTION');
+
+-- 騎兵、海洋強襲
+UPDATE LocalizedText
+SET Text = Text || "敵支配領域の影響を受けない。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_DLV_CUIRASSIER_DESCRIPTION');
+
+-- 攻囲
+UPDATE LocalizedText
+SET Text = Text || "陸上ユニットに対して [ICON_Bombard] 砲撃戦闘力-17。支配領域を行使しない。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_TREBUCHET_DESCRIPTION', 'LOC_UNIT_SELF_PROPELLED_ARTILLERY_DESCRIPTION');
+
+-- 騎兵
+UPDATE LocalizedText
+SET Text = Text || "区域に対して [ICON_Strength] 戦闘力-6。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_HORSEMAN_DESCRIPTION', 'LOC_UNIT_CAVALRY_DESCRIPTION', 'LOC_UNIT_HELICOPTER_DESCRIPTION', 'LOC_UNIT_HEAVY_CHARIOT_DESCRIPTION', 'LOC_UNIT_KNIGHT_DESCRIPTION', 'LOC_UNIT_MODERN_ARMOR_DESCRIPTION', 'LOC_UNIT_TANK_DESCRIPTION', 'LOC_UNIT_COURSER_DESCRIPTION', 'LOC_UNIT_CUIRASSIER_DESCRIPTION', 'LOC_UNIT_DLV_CUIRASSIER_DESCRIPTION');
+
+-- 重騎兵
+UPDATE LocalizedText
+SET Text = Text || "「火薬」より前の近接戦闘ユニットに対して [ICON_Strength] 戦闘力+6。"
+WHERE Language = 'ja_JP' And Tag IN ('LOC_UNIT_DLV_CUIRASSIER_DESCRIPTION', 'LOC_UNIT_HEAVY_CHARIOT_DESCRIPTION', 'LOC_UNIT_KNIGHT_DESCRIPTION', 'LOC_UNIT_MODERN_ARMOR_DESCRIPTION', 'LOC_UNIT_TANK_DESCRIPTION', 'LOC_UNIT_CUIRASSIER_DESCRIPTION');

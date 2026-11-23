@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>	
+	<Replace tag="LOC_GAME_ALHAMBRA_REWORK_NAME" Language="ja_JP">
+		<Text>Great Sovereigns: アルハンブラ宮殿の修正</Text>
+	</Replace>
+	<Replace tag="LOC_GAME_ALHAMBRA_REWORK_DESC" Language="ja_JP">
+		<Text>{LOC_WONDER_NAME}「アルハンブラ宮殿」の固有能力と配置条件を置き換える。アルハンブラ宮殿は無償の大統治者を与え、労働者が施設「アルカサル宮殿」を建設可能になる。兵営ではなく、政府複合施設に隣接する丘陵タイルに建設しなければならない。</Text>
+	</Replace>
+  </LocalizedText>
+</GameData>

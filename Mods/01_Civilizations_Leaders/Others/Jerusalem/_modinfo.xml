@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="71d6dfbe-d130-4df3-82c4-f3d7c5c3600d">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="TCS_Jerusalem_Text">
+			<Properties><LoadOrder>51</LoadOrder></Properties>
+			<File>TCS_Jerusalem_Text.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+	
+		<UpdateText id="TCS_Jerusalem_Text">
+			<Properties><LoadOrder>51</LoadOrder></Properties>
+			<File>TCS_Jerusalem_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

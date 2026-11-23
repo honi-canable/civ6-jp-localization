@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="05707977-abbf-49dd-8b27-a16a8103c2a1">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="MG_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="19c22c90-af6f-4970-8a61-389e70bf0d20" action_id="Gov_Env_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1373</LoadOrder></Properties>
+			<File>PP_Environment_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

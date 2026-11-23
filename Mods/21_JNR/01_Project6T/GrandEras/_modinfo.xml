@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="3ec8a6fb-2a3f-425f-bff5-b00146b7d5b0">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+		
+		<!-- JP Translation Disabler -->
+			<DoNothing id="6T_JP_Translation_Config_Disabler">
+				<Properties><LoadOrder>-1</LoadOrder></Properties>
+				<Exclude mod_id="4f58ac8d-be64-4fe2-98de-b6829671ab1a" action_id="NewAction"/>  <!-- Phantagonist's -->
+			</DoNothing>
+		<!-- end -->
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>900</LoadOrder></Properties>
+			<File>6T_Text_Config.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+		<!-- CQUI Disabler -->
+			<DoNothing id="CQUI_Disabler">
+				<Criteria>6T_GrandEras_Criteria</Criteria>
+				<Properties>
+					<LoadOrder>-1</LoadOrder>
+				</Properties>
+				<Exclude mod_id="1d44b5e7-753e-405b-af24-5ee634ec8a01" action_id="CQUI_IMPORT_FILES_TECHCIVICSTREE"/>
+				<Exclude mod_id="1d44b5e7-753e-405b-af24-5ee634ec8a01" action_id="CQUI_CivicsTree"/>
+				<Exclude mod_id="1d44b5e7-753e-405b-af24-5ee634ec8a01" action_id="CQUI_CivicsTree_EXP2"/>
+				<Exclude mod_id="1d44b5e7-753e-405b-af24-5ee634ec8a01" action_id="CQUI_TechTree"/>
+				<Exclude mod_id="1d44b5e7-753e-405b-af24-5ee634ec8a01" action_id="CQUI_TechTree_EXP1"/>
+				<Exclude mod_id="1d44b5e7-753e-405b-af24-5ee634ec8a01" action_id="CQUI_TechTree_EXP2"/>
+				<Exclude mod_id="20c0bddb-67bf-6e15-8328-60c977b3031e" action_id="CQUI_IMPORT_FILES_TECHCIVICSTREE"/>
+				<Exclude mod_id="20c0bddb-67bf-6e15-8328-60c977b3031e" action_id="CQUI_CivicsTree"/>
+				<Exclude mod_id="20c0bddb-67bf-6e15-8328-60c977b3031e" action_id="CQUI_CivicsTree_EXP2"/>
+				<Exclude mod_id="20c0bddb-67bf-6e15-8328-60c977b3031e" action_id="CQUI_TechTree"/>
+				<Exclude mod_id="20c0bddb-67bf-6e15-8328-60c977b3031e" action_id="CQUI_TechTree_EXP1"/>
+				<Exclude mod_id="20c0bddb-67bf-6e15-8328-60c977b3031e" action_id="CQUI_TechTree_EXP2"/>
+			</DoNothing>
+		<!-- end -->
+
+		<!-- JP Translation Disabler -->
+			<DoNothing id="6T_JP_Translation_Config_Disabler">
+				<Properties><LoadOrder>-1</LoadOrder></Properties>
+				<Exclude mod_id="4f58ac8d-be64-4fe2-98de-b6829671ab1a" action_id="NewAction"/>  <!-- Phantagonist's -->
+				<Exclude mod_id="4f58ac8d-be64-4fe2-98de-b6829671ab1a" action_id="UnitsAndTextFix_Database"/>  <!-- Phantagonist's -->
+				<Exclude mod_id="4f58ac8d-be64-4fe2-98de-b6829671ab1a" action_id="UnitsAndTextFix_Text"/>  <!-- Phantagonist's -->
+			</DoNothing>
+		<!-- end -->
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>17000</LoadOrder></Properties>
+			<File>6T_Text_Boosts.sql</File>
+			<File>6T_Text_Config.sql</File>
+			<File>6T_Text_Names.sql</File>
+			<File>6T_Text_Misc.sql</File>
+			<File>6T_Text_UnlockablesUI.xml</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

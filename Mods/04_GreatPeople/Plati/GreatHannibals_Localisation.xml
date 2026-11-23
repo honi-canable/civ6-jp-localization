@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<!-- Core -->
+		<Replace tag="LOC_UNIT_GREAT_GreatHannibals_NAME" Language="ja_JP">
+			<Text>ハンニバル</Text>
+		</Replace>
+		<Replace tag="LOC_TRAIT_PLATI_HANNIBAL_UNIT_NAME" Language="ja_JP">
+			<Text>ハンニバル</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_CLASS_GreatHannibals_NAME" Language="ja_JP">
+			<Text>ハンニバル</Text>
+		</Replace>
+		<Replace tag="LOC_TRAIT_PLATI_HANNIBAL_UNIT_DESCRIPTION" Language="ja_JP">
+			<Text>ディードー固有の特別な大将軍。[ICON_GreatHannibals] ハンニバルは3つの異なるパーソナリティを持ち、それぞれが固有のボーナスを提供する。[NEWLINE][NEWLINE][ICON_GreatHannibals]ハンニバルのパーソナリティはランダムで選ばれ、古典時代へ到達した時に一度だけ付与される。</Text>
+		</Replace>
+		<Replace tag="LOC_UNIT_GREAT_GreatHannibals_DESCRIPTION" Language="ja_JP">
+			<Text>ディードー固有の特別な大将軍。[ICON_GreatHannibals] ハンニバルは3つの異なるパーソナリティを持ち、それぞれが固有のボーナスを提供する。[NEWLINE][NEWLINE][ICON_GreatHannibals]ハンニバルのパーソナリティはランダムで選ばれ、古典時代へ到達した時に一度だけ付与される。</Text>
+		</Replace>
+
+		<Replace tag="LOC_PEDIA_UNITS_PAGE_UNIT_GREAT_GreatHannibals_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>{LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_HANNIBAL_BARCA_CHAPTER_HISTORY_PARA_1}</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_UNITS_PAGE_UNIT_GREAT_GreatHannibals_CHAPTER_HISTORY_PARA_2" Language="ja_JP">
+			<Text>{LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_HANNIBAL_BARCA_CHAPTER_HISTORY_PARA_2}</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_UNITS_PAGE_UNIT_GREAT_GreatHannibals_CHAPTER_HISTORY_PARA_3" Language="ja_JP">
+			<Text>{LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_HANNIBAL_BARCA_CHAPTER_HISTORY_PARA_3}</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_UNITS_PAGE_UNIT_GREAT_GreatHannibals_CHAPTER_HISTORY_PARA_4" Language="ja_JP">
+			<Text>{LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_HANNIBAL_BARCA_CHAPTER_HISTORY_PARA_4}</Text>
+		</Replace>
+
+		<Replace tag="LOC_PLATI_HANNIBAL_SHARED_AOE_DESC" Language="ja_JP">
+			<Text>2タイル以内にいる古典時代および中世の陸上ユニットは地形による [ICON_Movement] 移動力のペナルティを無視でき、 [ICON_Strength] 戦闘力+3。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HANNIBAL_BONUS_NAME" Language="ja_JP">
+			<Text>ハンニバル</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HANNIBAL_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>地形による [ICON_Movement] 移動力のペナルティを無視でき、 [ICON_Strength] 戦闘力+3 (ハンニバル)。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HANNIBAL_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>戦闘力+3 (ハンニバル)</Text>
+		</Replace>
+		<!-- Hannibals --><Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_HANNIBAL_FIRST_NAME" Language="ja_JP">
+			<Text>戦略家</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_HANNIBAL_FIRST_ACTIVE" Language="ja_JP">
+			<Text>「軍事学」に対して [ICON_TechBoosted] ひらめきを発動する。ターン毎の [ICON_GreatGeneral] 大将軍ポイント+1。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_HANNIBAL_SOVEREIGN_ACTIVE" Language="ja_JP">
+			<Text>「軍事学」に対して [ICON_TechBoosted] ひらめきを発動する。ターン毎の [ICON_GreatSovereigns] 大統治者ポイント+1。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_HANNIBAL_FIRST_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>紀元前218年の大胆なアルプス越えと、第二次ポエニ戦争中のローマに対する一連の輝かしい勝利により、ハンニバルは軍事史に不朽の名を残した。彼の戦術は、待ち伏せや側面攻撃、地形を活かした運用など独創的かつ柔軟であり、数や力に勝る敵を知略で打ち破る手本となった。特にカンネの戦いでは、数で勝るローマ軍を包囲殲滅し、後世の戦術の教科書となった。ナポレオン・ボナパルトやジョージ・S・パットンといった名将たちも彼を称賛し、彼の逆境に打ち勝つ才能に学んだ。さらに、カルタゴ人、ヌミディア人、ガリア人、イベリア人といった多民族を率い、忠誠を集めた指導力も注目に値する。ハンニバルの戦いは古代の歴史を形作っただけでなく、現代に至るまで戦略思考の模範であり続けている。</Text>
+		</Replace>
+		<!-- 000 --><Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_HANNIBAL_NEGOTIATOR_NAME" Language="ja_JP">
+			<Text>交渉者</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_HANNIBAL_NEGOTIATOR_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Envoy] 代表団を2つ得る。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_HANNIBAL_NEGOTIATOR_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>ハンニバルは優れた交渉術でも知られており、複雑な同盟関係を巧みに操ってローマの連合を切り崩そうとした。イタリア遠征中には、ローマに不満を抱く諸部族と繊細な外交を行い、特にカプアのような重要都市を味方に引き入れた。マケドニア王ピリッポス5世やセレウコス朝のアンティオコス3世との交渉でも抜け目のない策士ぶりを発揮し、相互支援を謳ってローマへの圧力をかけようとした。亡命中も外交活動を続け、アンティオコス3世やアルメニア王アルタクシアス1世に助言を行うなど、地中海全域の政治情勢に影響を与えた。その交渉術は人間の心理と国家間の駆け引きの本質を理解したものであり、ハンニバルが単なる軍人ではなく多面的な指導者であったことを示している。</Text>
+		</Replace>
+		<!-- 000 --><Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_HANNIBAL_STATESMAN_NAME" Language="ja_JP">
+			<Text>政治家</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_HANNIBAL_STATESMAN_ACTIVE" Language="ja_JP">
+			<Text>この都市に即座に [ICON_PRODUCTION] 生産力+100。</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_PLATI_HANNIBAL_STATESMAN_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>ハンニバルは戦場の指揮官にとどまらず、カルタゴの繁栄と独立を真に願った政治家でもあった。第二次ポエニ戦争後、ローマの厳しい講和条件によって衰退したカルタゴの立て直しに取り組んだ。執政官（スフェテ）の地位に就いた彼は、支配階級の汚職を抑え、財政改革を実施してローマから課された賠償金の負担を軽減しようとした。彼の政策は貿易を活性化させ、市民の信頼を回復させたが、同時に既得権益層の反発を招いた。ハンニバルの目標は単なる生き残りではなく、経済的・外交的にローマと張り合えるカルタゴの再興だった。しかし、政敵とローマの圧力により亡命を余儀なくされた。亡命後も彼の国家運営のビジョンは失われることなく、古代世界における勢力均衡の模索を続けた。</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

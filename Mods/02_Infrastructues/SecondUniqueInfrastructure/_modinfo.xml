@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="a33a0981-1d8d-407c-b238-a32a6d2c6fe1">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="SUI_Text">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>SUI_Localisation.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="SUI_Text">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>SUI_Localisation.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

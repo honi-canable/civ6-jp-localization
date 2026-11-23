@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<Replace Tag="LOC_IMPROVEMENT_KAMPUNG_DESCRIPTION" Language="ja_JP">
+			<Text>労働者がインドネシア固有の改善であるカンプンを建設できるようになる。[NEWLINE][NEWLINE][ICON_PRODUCTION] 生産力+1、[ICON_Housing] 住宅+1。隣接する漁船ごとに [ICON_FOOD] 食料+1、隣接する漁村ごとに [ICON_PRODUCTION] 生産力+1。技術・社会制度ツリーを進めるにつれて、追加の [ICON_PRODUCTION] 生産力、[ICON_Housing] 住宅、[ICON_TOURISM] 観光を提供する。海洋資源に隣接する海岸または湖タイルに配置しなければならない。</Text>
+		</Replace>		
+
+	</LocalizedText>
+</GameData>

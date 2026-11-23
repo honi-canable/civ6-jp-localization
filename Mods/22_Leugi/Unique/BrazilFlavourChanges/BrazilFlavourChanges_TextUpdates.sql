@@ -1,0 +1,50 @@
+UPDATE LocalizedText
+SET Text = "熱帯の帝国"
+WHERE Tag = "LOC_TRAIT_CIVILIZATION_AMAZON_NAME" AND Language = "ja_JP";
+
+UPDATE LocalizedText
+SET Text = REPLACE(Text, "ストリートカーニバル", "サンボードロモ")
+WHERE Tag IN ("LOC_DISTRICT_STREET_CARNIVAL_NAME", "LOC_TRAIT_CIVILIZATION_STREET_CARNIVAL_NAME", "LOC_DISTRICT_WATER_STREET_CARNIVAL_DESCRIPTION", "LOC_DISTRICT_WATER_STREET_CARNIVAL_EXPANSION2_DESCRIPTION", "LOC_DISTRICT_STREET_CARNIVAL_CULTURE")
+AND Language = "ja_JP";
+
+UPDATE LocalizedText
+SET Text = REPLACE(Text, "コパカバーナ", "カルサダン")
+WHERE Tag IN ("LOC_DISTRICT_WATER_STREET_CARNIVAL_NAME", "LOC_DISTRICT_WATER_STREET_CARNIVAL_EXPANSION2_NAME", "LOC_DISTRICT_STREET_CARNIVAL_DESCRIPTION", "LOC_DISTRICT_STREET_CARNIVAL_EXPANSION1_DESCRIPTION", "LOC_DISTRICT_STREET_CARNIVAL_EXPANSION2_DESCRIPTION", "LOC_DISTRICT_COPACABANA_CULTURE")
+AND Language = "ja_JP";
+
+UPDATE LocalizedText
+SET Text = "サルヴァドール"
+WHERE Tag = "LOC_CITY_NAME_SALVADOR" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "オリンダ"
+WHERE Tag = "LOC_CITY_NAME_GUARULHOS" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "ヴィトーリア"
+WHERE Tag = "LOC_CITY_NAME_VICTORIA" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "オウロ・プレット"
+WHERE Tag = "LOC_CITY_NAME_DUQUE_DE_CAXIAS" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "カンピーナス"
+WHERE Tag = "LOC_CITY_NAME_PARNAIBA" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "サン・ジョアン・デル・レイ"
+WHERE Tag = "LOC_CITY_NAME_NOVA_IGUACU" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "ソロカーバ"
+WHERE Tag = "LOC_CITY_NAME_OSASCO" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "サントス"
+WHERE Tag = "LOC_CITY_NAME_CONTAGEM" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "リベイラン・プレト"
+WHERE Tag = "LOC_CITY_NAME_JUIZ_DE_FORA" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "ニテロイ"
+WHERE Tag = "LOC_CITY_NAME_JOINVILLE" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "ペトロポリス"
+WHERE Tag = "LOC_CITY_NAME_MACAPA" AND Language = "ja_JP";
+UPDATE LocalizedText
+SET Text = "サン・ヴィセンテ"
+WHERE Tag = "LOC_CITY_NAME_JUNDIAI" AND Language = "ja_JP";

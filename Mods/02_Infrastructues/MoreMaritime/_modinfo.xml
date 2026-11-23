@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="58ecce8a-d3df-430a-b135-280908153662">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="MMSS_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="5aefe89d-9c65-4778-b742-189a22b0aecf" action_id="MMSS_Text"/>
+			<Exclude mod_id="81f5fe53-adf4-4404-a49b-0c80b13fe686" action_id="MMSS_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>100</LoadOrder></Properties>
+			<File>Waterfront_EXP_Text.xml</File>
+			<File>Waterfront_EXP_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

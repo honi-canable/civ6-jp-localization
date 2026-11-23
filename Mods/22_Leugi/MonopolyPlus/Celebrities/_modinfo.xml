@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="66cfee5f-879a-4eb4-8789-0070470b2b0e">
+	<ActionCriteria>
+		<Criteria id="Monopolies_Mode">
+			<ConfigurationValueMatches>
+				<ConfigurationId>GAMEMODE_MONOPOLIES</ConfigurationId>
+				<Group>Game</Group>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>	
+		<Criteria id="DE_Theater_Criteria">
+			<ModInUse>72d77fd9-7d34-4539-97d9-f5c23de67814</ModInUse>
+		</Criteria>
+		<Criteria id="Greenery_Garden_Criteria">
+			<ModInUse>1bd6e042-25c3-4584-9bc3-66f1ce3bd249</ModInUse>
+		</Criteria>
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="Mn_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="MnCeleb_Text"/>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="MnCeleb_Corp_Text"/>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="MnCeleb_JNRCompatibilityTexts"/>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="MnCeleb_GardenCompatibilityTexts"/>
+		</DoNothing>
+
+		<UpdateText id="MnCeleb_Text">
+			<Properties>
+				<LoadOrder>501</LoadOrder>
+			</Properties>
+			<File>RockBandTextAdjustments.sql</File>
+			<File>RockBand_GreatPeopleText.sql</File>
+			<File>RockBand_PediaAdjustments.sql</File>
+		</UpdateText>
+		<UpdateText id="MnCeleb_CorporationText">
+			<Properties>
+				<LoadOrder>1001</LoadOrder>
+			</Properties>
+			<Criteria>Monopolies_Mode</Criteria>
+			<File>RockBandCorporationsTextAdjustments.sql</File>
+		</UpdateText>
+		<UpdateText id="MnCeleb_JNRCompatibilityTexts">
+			<Properties>
+				<LoadOrder>1001</LoadOrder>
+			</Properties>
+			<Criteria>DE_Theater_Criteria</Criteria>
+			<File>RockBand_JNRCompatibilityTexts.sql</File>
+		</UpdateText>
+		<UpdateText id="MnCeleb_GardenCompatibilityTexts">
+			<Properties>
+				<LoadOrder>6001</LoadOrder>
+			</Properties>
+			<Criteria>Greenery_Garden_Criteria</Criteria>
+			<File>RockBandGardenPreservesTextAdjustments.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

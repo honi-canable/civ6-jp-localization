@@ -5,16 +5,9 @@ from pathlib import Path, PurePosixPath
 import re
 import xml.etree.ElementTree as ET
 
-ROOT = Path(__file__).resolve().parent
-TEXTS_DIR = ROOT / "Texts"
-PROPERTIES_FILE = ROOT / "Properties.xml"
-OUTPUT_FILE = ROOT / "Civ6_JP_Localization.modinfo"
+from build_modinfo_config import ROOT, PROPERTIES_FILE, OUTPUT_FILE, MOD_ID, MOD_VERSION
 
-MOD_ID = "d8920739-5ce8-439a-a41c-3d405bdf291e"
-MOD_VERSION = "1"
-MOD_AUTHOR = "Civ6 JP modding community"
-
-SAFE_NAME = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
+UNSAFE_ID_CHAR = re.compile(r"[^A-Za-z0-9_]")
 
 
 def parse_xml(path: Path) -> ET.ElementTree:
@@ -50,31 +43,26 @@ def rewrite_file_path(
     used_files: set[str],
     action: ET.Element,
 ) -> None:
-    source = mod_folder / "modinfo.xml"
-    file_value = file_element.text or ""
-    details = (
-        f"  設定ファイル: {source}\n"
-        f"  Action: {action.tag} id={action.get('id')!r}\n"
-        f"  <File> の値: {file_value!r}"
-    )
+    if not file_element.text or not file_element.text.strip():
+        raise RuntimeError(f"<File> が空です: {mod_folder / '_modinfo.xml'}")
 
-    if not file_value.strip():
-        raise RuntimeError(f"<File> が空です:\n{details}")
-
-    raw = file_value.strip().replace("\\", "/")
+    raw = file_element.text.strip().replace("\\", "/")
     relative = PurePosixPath(raw)
 
     if relative.is_absolute() or ".." in relative.parts:
         raise RuntimeError(
-            f"親MODフォルダ外を参照する<File>は使用できません:\n{details}"
+            f"親MODフォルダ外を参照する<File>は使用できません: {raw}\n"
+            f"発生元: {mod_folder / '_modinfo.xml'}"
         )
 
     actual_file = mod_folder.joinpath(*relative.parts)
 
     if not actual_file.is_file():
         raise RuntimeError(
-            f"<File> で指定されたファイルが見つかりません:\n"
-            f"{details}\n"
+            "<File> で指定されたファイルが見つかりません:\n"
+            f"  設定ファイル: {mod_folder / '_modinfo.xml'}\n"
+            f"  Action: {action.tag} id={action.get('id')!r}\n"
+            f"  <File> の値: {raw!r}\n"
             f"  探索先: {str(actual_file)!r}"
         )
 
@@ -85,7 +73,7 @@ def rewrite_file_path(
 
 def namespace_fragment_criteria(
     fragment_root: ET.Element,
-    folder_name: str,
+    folder_id: str,
     final_action_criteria: ET.Element,
     used_criteria_ids: set[str],
     source: Path,
@@ -101,7 +89,7 @@ def namespace_fragment_criteria(
         if not old_id:
             raise RuntimeError(f"idのない<Criteria>があります: {source}")
 
-        new_id = f"{folder_name}_{old_id}"
+        new_id = f"{folder_id}_{old_id}"
         add_unique_id(used_criteria_ids, new_id, source)
 
         copied = deepcopy(criterion)
@@ -176,37 +164,47 @@ def copy_actions(
     return count
 
 
-def collect_automatic_files(mod_folder: Path) -> list[str]:
-    return sorted(
-        path.relative_to(ROOT).as_posix()
-        for path in mod_folder.rglob("*")
-        if path.is_file() and path.suffix.lower() in {".xml", ".sql"}
-    )
+def collect_fragments() -> list[tuple[Path, str]]:
+    fragment_paths = sorted(ROOT.rglob("_modinfo.xml"))
+    if not fragment_paths:
+        raise RuntimeError(f"_modinfo.xml が見つかりません: {ROOT}")
 
+    folders = {path.parent for path in fragment_paths}
+    folder_ids: dict[str, Path] = {}
+    fragments: list[tuple[Path, str]] = []
 
-def add_automatic_actions(
-    folder_name: str,
-    files: list[str],
-    frontend_section: ET.Element,
-    ingame_section: ET.Element,
-    used_files: set[str],
-) -> None:
-    for section in (frontend_section, ingame_section):
-        action = ET.SubElement(section, "UpdateText", {"id": folder_name})
-        for file_path in files:
-            ET.SubElement(action, "File").text = file_path
+    for path in fragment_paths:
+        mod_folder = path.parent
+        for ancestor in mod_folder.parents:
+            if ancestor in folders:
+                raise RuntimeError(
+                    "親子のフォルダに _modinfo.xml があります:\n"
+                    f"  {ancestor / '_modinfo.xml'}\n"
+                    f"  {path}"
+                )
 
-    used_files.update(files)
+        relative = mod_folder.relative_to(ROOT)
+        parts = relative.parts if relative.parts else ("ROOT",)
+        folder_id = "F_" + "__".join(UNSAFE_ID_CHAR.sub("_", part) for part in parts)
+
+        if folder_id in folder_ids:
+            raise RuntimeError(
+                f"生成するIDが重複しました: {folder_id}\n"
+                f"  {folder_ids[folder_id] / '_modinfo.xml'}\n"
+                f"  {path}"
+            )
+
+        folder_ids[folder_id] = mod_folder
+        fragments.append((path, folder_id))
+
+    return fragments
 
 
 def main() -> None:
     if not PROPERTIES_FILE.is_file():
         raise RuntimeError(f"Properties.xml がありません: {PROPERTIES_FILE}")
 
-    if not TEXTS_DIR.is_dir():
-        raise RuntimeError(f"Texts フォルダがありません: {TEXTS_DIR}")
-
-    properties_elements = parse_properties(PROPERTIES_FILE)
+    property_elements = parse_properties(PROPERTIES_FILE)
 
     final_root = ET.Element(
         "Mod",
@@ -216,12 +214,7 @@ def main() -> None:
         },
     )
 
-    for source_element in properties_elements:
-        element = deepcopy(source_element)
-        if element.tag == "Properties":
-            for author in element.findall("Authors"):
-                element.remove(author)
-            ET.SubElement(element, "Authors").text = MOD_AUTHOR
+    for element in property_elements:
         final_root.append(element)
 
     final_action_criteria = ET.SubElement(final_root, "ActionCriteria")
@@ -232,42 +225,12 @@ def main() -> None:
     used_files: set[str] = set()
     used_criteria_ids: set[str] = set()
 
-    mod_folders = sorted(path for path in TEXTS_DIR.iterdir() if path.is_dir())
-
-    if not mod_folders:
-        raise RuntimeError(f"親MODフォルダが見つかりません: {TEXTS_DIR}")
+    fragments = collect_fragments()
 
     processed_count = 0
 
-    for mod_folder in mod_folders:
-        fragment_path = mod_folder / "modinfo.xml"
-
-        automatic_files = None
-        if not fragment_path.is_file():
-            automatic_files = collect_automatic_files(mod_folder)
-            if not automatic_files:
-                continue
-
-        folder_name = mod_folder.name
-
-        if not SAFE_NAME.fullmatch(folder_name):
-            raise RuntimeError(
-                "親MODフォルダ名に使用できない文字があります:\n"
-                f"  {folder_name}\n"
-                "使用可能: 英数字と _ ／ 先頭は数字不可"
-            )
-
-        if not fragment_path.is_file():
-            add_automatic_actions(
-                folder_name,
-                automatic_files,
-                final_frontend_actions,
-                final_ingame_actions,
-                used_files,
-            )
-            processed_count += 1
-            continue
-
+    for fragment_path, folder_id in fragments:
+        mod_folder = fragment_path.parent
         processed_count += 1
         fragment_tree = parse_xml(fragment_path)
         fragment_root = fragment_tree.getroot()
@@ -282,7 +245,7 @@ def main() -> None:
 
         criteria_mapping = namespace_fragment_criteria(
             fragment_root,
-            folder_name,
+            folder_id,
             final_action_criteria,
             used_criteria_ids,
             fragment_path,
@@ -295,9 +258,11 @@ def main() -> None:
         ingame_actions = list(ingame_source) if ingame_source is not None else []
 
         if frontend_actions:
-            frontend_criterion_id = None
-            if parent_mod_id:
-                frontend_criterion_id = f"{folder_name}_FrontEndCriteria"
+            frontend_criterion_id = (
+                f"{folder_id}_FrontEndCriteria" if parent_mod_id else None
+            )
+
+            if frontend_criterion_id is not None:
                 make_parent_criterion(
                     frontend_criterion_id,
                     "ModIsEnabled",
@@ -317,9 +282,11 @@ def main() -> None:
             )
 
         if ingame_actions:
-            ingame_criterion_id = None
-            if parent_mod_id:
-                ingame_criterion_id = f"{folder_name}_InGameCriteria"
+            ingame_criterion_id = (
+                f"{folder_id}_InGameCriteria" if parent_mod_id else None
+            )
+
+            if ingame_criterion_id is not None:
                 make_parent_criterion(
                     ingame_criterion_id,
                     "ModInUse",
@@ -353,7 +320,6 @@ def main() -> None:
 
     print(f"生成完了: {OUTPUT_FILE}")
     print(f"親MOD数: {processed_count}")
-    print(f"Authors: {MOD_AUTHOR}")
     print(f"Files: {len(used_files)}")
 
 

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="2eda3f21-eac5-2e5b-bf31-a14a3f2fdaaf">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- JP Translation Disabler -->
+		<DoNothing id="GP_JP_Translation_Config_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="4e8c0662-65d2-4f26-b7e3-275a3cd9e5dc" action_id="Plati_Config_Text"/> <!-- Plati's City States -->
+		</DoNothing>
+			
+		<UpdateText id="UpdateText">
+			<File>PLATI_Text.xml</File>
+			<File>PLATI_CivilopediaText.xml</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="GP_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="4e8c0662-65d2-4f26-b7e3-275a3cd9e5dc" action_id="Plati_Text"/> <!-- Plati's City States -->
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<File>PLATI_Text.xml</File>
+			<File>PLATI_CivilopediaText.xml</File>
+		</UpdateText>
+			
+	</InGameActions>
+</Mod>

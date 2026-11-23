@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="87d7a272-36b8-4339-a1f1-42334559808d">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="Suk_Ramkhamhaeng_Text">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>Suk_SiamRamkhamhaeng_ConfigText.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Suk_Ramkhamhaeng_Text">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>Suk_SiamRamkhamhaeng_ConfigText.sql</File>
+			<File>Suk_SiamRamkhamhaeng_InGameText.sql</File>
+			<File>Suk_SiamRamkhamhaeng_LeaderText.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

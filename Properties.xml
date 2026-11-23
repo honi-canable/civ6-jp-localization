@@ -1,8 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Properties>
-	<Name>[JP] Civ6日本語化MOD</Name>
-	<Description>Description</Description>
-	<Teaser>Teaser</Teaser>
+	<Name>LOC_CIV6_JP_LOCALIZATION_NAME</Name>
+	<Description>LOC_CIV6_JP_LOCALIZATION_TEASER</Description>
+	<Teaser>LOC_CIV6_JP_LOCALIZATION_TEASER</Teaser>
+	<Authors>Canable</Authors>
 	<AffectsSavedGames>0</AffectsSavedGames>
 	<CompatibleVersions>1.2,2.0</CompatibleVersions>
 </Properties>
+<LocalizedText>
+	<Text id="LOC_CIV6_JP_LOCALIZATION_NAME">
+		<ja_JP>[JP] Civ6日本語化MOD</ja_JP>
+		<en_US>[JP] Civ6 Japanese Localization mod</en_US>
+	</Text>
+	<Text id="LOC_CIV6_JP_LOCALIZATION_TEASER">
+		<ja_JP>ベースゲームのテキストの修正およびさまざまなmodの日本語化を行います。詳細はGitHubでご確認ください。本modのテキストは自由に改変・再配布して構いません。翻訳協力いただける方はDiscord等からご連絡ください。</ja_JP>
+		<en_US>Japanese localization of base game and various mods.</en_US>
+	</Text>
+</LocalizedText>
+<Blocks>
+	<Mod id="bf3f4642-c042-4be9-9194-41a241c4f827" title="JP Translation: BaseGame Better Expression" />
+	<Mod id="ba34cec0-f8eb-49c8-a1d9-54873cb0b171" title="JP Translation: Various Mods" />
+	<Mod id="8350cde0-6347-4aab-ada9-b5fd75f413c3" title="JP Translation: JNR's Mods" />
+	<Mod id="8ef7c84d-d13f-4659-9906-8e831f062be2" title="JP Translation: Leugi's Mods" />
+</Blocks>

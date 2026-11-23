@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="e0bf945f-a413-4336-8533-1e919e21ef9e">
+	<ActionCriteria>
+		<Criteria id="HistoricalVictoryMode">
+			<ConfigurationValueMatches>
+			<ConfigurationId>GAMEMODE_TESTOFTIME</ConfigurationId>
+			<Group>Game</Group>
+			<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+		<Criteria id="VictoryProjectsDVP">
+			<ConfigurationValueMatches>
+			<ConfigurationId>LEU_VICTORY_PROJECTS_DVP</ConfigurationId>
+			<Group>Game</Group>
+			<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<DoNothing id="Vic_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="ToT_Config_Text"/>
+		</DoNothing>
+
+		<UpdateText id="Vic_JP_Translation_ConfigTexts">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>HistoricalVictory_ConfigTexts.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<DoNothing id="Vic_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="ToT_Text"/>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="ToT_VictoryText"/>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="ToT_VictoryDVPTexts"/>
+		</DoNothing>
+		
+		<UpdateText id="Vic_JP_Translation_Texts">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>VictoryProjects_Texts.sql</File>
+		</UpdateText>
+		<UpdateText id="Vic_JP_Translation_HistoricalVictoryText">
+			<Properties><LoadOrder>15001</LoadOrder></Properties>
+			<Criteria>HistoricalVictoryMode</Criteria>
+			<File>HistoricalVictory_Texts.sql</File>
+		</UpdateText>
+		<UpdateText id="Vic_JP_Translation_HistoricalVictoryDVPTexts">
+			<Properties><LoadOrder>16001</LoadOrder></Properties>
+			<Criteria>HistoricalVictoryMode</Criteria>
+			<Criteria>VictoryProjectsDVP</Criteria>
+			<File>VictoryProjects_DVP_Texts.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

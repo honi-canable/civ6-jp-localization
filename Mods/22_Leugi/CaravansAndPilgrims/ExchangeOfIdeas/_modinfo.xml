@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="27b6c633-3f32-4cc4-9575-e8c586b9fa7a">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- JP Translation Disabler -->
+		<DoNothing id="CP_JP_Translation_Config_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Exchange_Ideas_CPSetupText"/>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Exchange_Ideas_PeterRework"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>CaravansAndPilgrims_ConfigurationTexts.sql</File>
+		</UpdateText>
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>51001</LoadOrder></Properties>
+			<File>PeterRework_Texts.sql</File>
+			<File>TradePolicies_Texts.sql</File>
+		</UpdateText>
+		
+	</FrontEndActions>
+
+	<InGameActions>
+		<!-- JP Translation Disabler -->
+		<DoNothing id="CP_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Exchange_Ideas_PeterRework"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>51001</LoadOrder></Properties>
+			<File>PeterRework_Texts.sql</File>
+			<File>TradePolicies_Texts.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4c4a883e-21a5-46af-99b3-ae018d7e0a3e">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<!-- Chinese Dynasty Uniques -->
+		<UpdateText id="ChineseDynastyUniques_Text">
+			<Properties><LoadOrder>100001</LoadOrder></Properties>
+			<File>ChineseDynastyUniques_Text.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- Chinese Dynasty Uniques -->
+		<UpdateText id="ChineseDynastyUniques_Text">
+			<Properties><LoadOrder>100000001</LoadOrder></Properties>
+			<File>ChineseDynastyUniques_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

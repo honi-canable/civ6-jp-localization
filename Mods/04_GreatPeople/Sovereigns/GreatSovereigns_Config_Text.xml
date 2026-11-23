@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<Replace tag="LOC_GAME_SOVEREIGN_RECLASSIFY_NAME" Language="ja_JP">
+			<Text>Great Sovereigns: 大将軍の再分類</Text>
+		</Replace>
+		<Replace tag="LOC_GAME_SOVEREIGN_RECLASSIFY_DESC" Language="ja_JP">
+			<Text>大将軍のナポレオン・ボナパルトとグスタフ・アドルフを大統治者に変更する。大将軍と同様の戦闘力ボーナスは維持して、新たな退職能力を持つ。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

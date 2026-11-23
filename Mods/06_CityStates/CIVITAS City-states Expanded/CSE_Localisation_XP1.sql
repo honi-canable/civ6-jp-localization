@@ -1,0 +1,35 @@
+
+INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text)
+VALUES
+
+-----------------------------------------------
+-- Agrarian
+-----------------------------------------------
+
+	("ja_JP",	"LOC_CSE_AGRICULTURAL_TRAIT_LARGEST_INFLUENCE_BONUS",	"すべての食料市場とショッピングモールの [ICON_FOOD] 食料+2。"	),
+
+-----------------------------------------------
+-- Consular
+-----------------------------------------------
+
+	--("ja_JP",	"LOC_CITY_STATES_TYPE_CSE_CONSULAR",					"Consular"	),
+	
+	("ja_JP",	"LOC_CSE_CONSULAR_TRAIT_SMALL_INFLUENCE_BONUS",			"[ICON_CAPITAL] 首都の忠誠心による圧力+2。"	),
+	("ja_JP",	"LOC_CSE_CONSULAR_TRAIT_MEDIUM_INFLUENCE_BONUS",		"すべての都市の忠誠心+2。"		),
+	("ja_JP",	"LOC_CSE_CONSULAR_TRAIT_LARGE_INFLUENCE_BONUS",			"すべての都市の忠誠心による圧力+2。"	),
+	("ja_JP",	"LOC_CSE_CONSULAR_TRAIT_LARGEST_INFLUENCE_BONUS",		"[ICON_GOVERNOR] 総督が着任している都市の忠誠心による圧力+2。"	),
+/*
+	("ja_JP",	"LOC_CSE_CONSULAR_TRAIT_NAME",							"{LOC_CITY_STATES_TYPE_CSE_CONSULAR} City-State"	),
+	("ja_JP",	"LOC_CSE_CONSULAR_TRAIT_DESCRIPTION",					"{LOC_MINOR_CIV_SMALL_INFLUENCE_ENVOYS} {LOC_CSE_CONSULAR_TRAIT_SMALL_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_MEDIUM_INFLUENCE_ENVOYS} {LOC_CSE_CONSULAR_TRAIT_MEDIUM_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_LARGE_INFLUENCE_ENVOYS} {LOC_CSE_CONSULAR_TRAIT_LARGE_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_LARGEST_INFLUENCE_ENVOYS} {LOC_CSE_CONSULAR_TRAIT_LARGEST_INFLUENCE_BONUS}"	),
+
+	("ja_JP",	"LOC_PEDIA_CITYSTATES_PAGEGROUP_CSE_CONSULAR_NAME",		"{LOC_CITY_STATES_TYPE_CSE_CONSULAR}"	),
+*/
+-----------------------------------------------
+-- Entertainment
+-----------------------------------------------
+
+	("ja_JP",	"LOC_CSE_ENTERTAINMENT_TRAIT_SMALL_INFLUENCE_BONUS",		"[ICON_CAPITAL] 首都の [ICON_AMENITIES] 快適性+1。"	),
+	("ja_JP",	"LOC_CSE_ENTERTAINMENT_TRAIT_MEDIUM_INFLUENCE_BONUS",		"すべてのアリーナとフェリス式観覧車の [ICON_AMENITIES] 快適性+1。"		),
+	("ja_JP",	"LOC_CSE_ENTERTAINMENT_TRAIT_LARGE_INFLUENCE_BONUS",		"すべての動物園と水族館の [ICON_AMENITIES] 快適性+1。"	),
+	("ja_JP",	"LOC_CSE_ENTERTAINMENT_TRAIT_LARGEST_INFLUENCE_BONUS",		"すべてのスタジアムと水泳施設の [ICON_AMENITIES] 快適性+1。"	);
+	

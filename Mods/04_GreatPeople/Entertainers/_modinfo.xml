@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="b820e109-c152-5112-b44f-1635a8bedbe5">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>20000</LoadOrder></Properties>
+			<File>GreatEntertainers_Localisation.xml</File>
+			<File>GreatEntertainers_Estado.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

@@ -1,0 +1,69 @@
+-- Statecraft_Text_Uniques
+-- Original Author: JNR
+--------------------------------------------------------------
+
+-- Japanese
+--------------------------------------------------------------
+
+-- America
+
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,																		Text)
+VALUES	('ja_JP',	'LOC_TRAIT_CIVILIZATION_FOUNDING_FATHERS_DESCRIPTION_JNR_STATECRAFT',		'各総督が初めて都市に着任したとき、 [ICON_GOVERNOR] 総督の称号を1つ得る。');
+
+-- Georgia
+
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,		Text)
+SELECT	Language,	Tag,		'黄金時代の間、暗黒時代の政策も採用でき、傑作スロットがある建造物を築くたびに時代スコア+1。防御施設の [ICON_Production] 生産力+50%。'
+FROM	LocalizedText
+WHERE	Tag IN ('LOC_TRAIT_CIVILIZATION_GOLDEN_AGE_QUESTS_DESCRIPTION', 'LOC_TRAIT_CIVILIZATION_DRAMATIC_AGE_QUESTS_DESCRIPTION') 
+AND Language='ja_JP';
+
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,																		Text)
+SELECT	Language,	'LOC_BUILDING_TSIKHE_DESCRIPTION_JNR_STATECRAFT',							REPLACE(Text, '外郭の防御力はより高い。', '外郭の防御力はより高い。 [ICON_GreatWork_RELIC] 遺物スロットを1つ持つ。')
+FROM	LocalizedText
+WHERE	Tag='LOC_BUILDING_TSIKHE_DESCRIPTION_XP2' and Language='ja_JP';
+
+-- Greece
+
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,																		Text)
+VALUES	('ja_JP',	'LOC_TRAIT_CIVILIZATION_PLATOS_REPUBLIC_DESCRIPTION_JNR_STATECRAFT',		'すべての政府が最初から解禁され、6つの固有政策が利用可能。[NEWLINE][ICON_Bullet]{LOC_POLICY_JNR_ADMIN_01_GREECE_WANAX_NAME} ({LOC_SLOT_ADMIN_NAME}: 「{LOC_POLICY_JNR_ADMIN_01_CHIEFDOM_GOD_KING_NAME}」の代替)[NEWLINE][ICON_Bullet]{LOC_POLICY_JNR_SOCIAL_02_GREECE_METICS_NAME} ({LOC_SLOT_LABOR_NAME}: 「{LOC_POLICY_JNR_SOCIAL_02_CASTES_NAME}」の代替)[NEWLINE][ICON_Bullet]{LOC_POLICY_JNR_ECONOMIC_01_GREECE_EMPORIA_NAME} ({LOC_SLOT_ECONOMIC_NAME}: 「{LOC_POLICY_JNR_ECONOMIC_01_EMPORIUMS_NAME}」の代替)[NEWLINE][ICON_Bullet]{LOC_POLICY_JNR_DIPLOMATIC_01_GREECE_SYMMACHIA_NAME} ({LOC_SLOT_DIPLOMATIC_NAME}: 「{LOC_POLICY_JNR_DIPLOMATIC_01_CONFEDERATION_NAME}」の代替)[NEWLINE][ICON_Bullet]{LOC_POLICY_JNR_RELIGIOUS_01_GREECE_HELLENISM_NAME} ({LOC_SLOT_RELIGIOUS_NAME}: 「{LOC_POLICY_JNR_RELIGIOUS_01_STATE_RELIGION_NAME}」の代替)[NEWLINE][ICON_Bullet]{LOC_POLICY_JNR_MILITARISTIC_01_GREECE_HEMERODROMOI_NAME} ({LOC_SLOT_MILITARY_NAME}: 「{LOC_POLICY_JNR_MILITARISTIC_01_SURVEY_NAME}」の代替)'),
+		('ja_JP',	'LOC_TRAIT_LEADER_THERMOPYLAE_DESCRIPTION_JNR_STATECRAFT',					'陸上および海洋戦闘ユニットは、政府の段階1つにつき [ICON_Strength] 戦闘力+1。軍団、艦隊および大軍団、大艦隊ではこの効果が2倍になる。'),
+
+		('ja_JP',	'LOC_ABILITY_JNR_THERMOPHYLAE_TIER_1_DESCRIPTION',	'政府の段階により [ICON_Strength] 戦闘力+1 ({LOC_TRAIT_LEADER_THERMOPYLAE_NAME})'),
+		('ja_JP',	'LOC_ABILITY_JNR_THERMOPHYLAE_TIER_2_DESCRIPTION',	'政府の段階により [ICON_Strength] 戦闘力+2 ({LOC_TRAIT_LEADER_THERMOPYLAE_NAME})'),
+		('ja_JP',	'LOC_ABILITY_JNR_THERMOPHYLAE_TIER_3_DESCRIPTION',	'政府の段階により [ICON_Strength] 戦闘力+3 ({LOC_TRAIT_LEADER_THERMOPYLAE_NAME})'),
+		('ja_JP',	'LOC_TRAIT_THERMOPHYLAE_COMBAT_BONUS_TIER_1_DESCRIPTION_JNR_STATECRAFT',	'政府の段階により [ICON_Strength] 戦闘力+1。軍団、艦隊および大軍団、大艦隊ではこの効果が2倍になる。'),
+		('ja_JP',	'LOC_TRAIT_THERMOPHYLAE_COMBAT_BONUS_TIER_2_DESCRIPTION_JNR_STATECRAFT',	'政府の段階により [ICON_Strength] 戦闘力+2。軍団、艦隊および大軍団、大艦隊ではこの効果が2倍になる。'),
+		('ja_JP',	'LOC_TRAIT_THERMOPHYLAE_COMBAT_BONUS_TIER_3_DESCRIPTION_JNR_STATECRAFT',	'政府の段階により [ICON_Strength] 戦闘力+3。軍団、艦隊および大軍団、大艦隊ではこの効果が2倍になる。'),
+
+		('ja_JP',	'LOC_POLICY_JNR_SOCIAL_02_GREECE_METICS_DESCRIPTION',						'{LOC_CIVILIZATION_GREECE_NAME}固有の政策。[NEWLINE]宗主国となっている都市国家1つにつき、首都の [ICON_FOOD] 食料+1。専門区域1つにつき [ICON_Housing] 住宅+1。'),
+		('ja_JP',	'LOC_POLICY_JNR_ECONOMIC_01_GREECE_EMPORIA_DESCRIPTION',					'{LOC_CIVILIZATION_GREECE_NAME}固有の政策。[NEWLINE]都市国家を目的地とする [ICON_TradeRoute] 交易路の [ICON_GOLD] ゴールド+3。目的地とする都市国家の宗主国であれば、さらに [ICON_Science] 科学力+1。'),
+		('ja_JP',	'LOC_POLICY_JNR_DIPLOMATIC_01_GREECE_SYMMACHIA_DESCRIPTION',				'{LOC_CIVILIZATION_GREECE_NAME}固有の政策。[NEWLINE]ターンごとの影響力ポイント+3。外交街区域とその建造物1つにつき、ターンごとの影響力ポイント+1。'),
+		('ja_JP',	'LOC_POLICY_JNR_RELIGIOUS_01_GREECE_HELLENISM_DESCRIPTION',					'{LOC_CIVILIZATION_GREECE_NAME}固有の政策。[NEWLINE][ICON_GreatWork_WRITING] 傑作 (書物) から得られる [ICON_Faith] 信仰力+2。{LOC_POLICY_SCRIPTURE_DESCRIPTION}'),
+		('ja_JP',	'LOC_POLICY_JNR_MILITARISTIC_01_GREECE_HEMERODROMOI_DESCRIPTION',			'{LOC_CIVILIZATION_GREECE_NAME}固有の政策。[NEWLINE]偵察ユニットと工兵の [ICON_Movement] 移動力+1。'),
+		('ja_JP',	'LOC_ABILITY_JNR_HEMERODROMOI_MOVEMENT_DESCRIPTION',						'[ICON_Movement] 移動力+1 ({LOC_POLICY_JNR_MILITARISTIC_01_GREECE_HEMERODROMOI_NAME})'),
+		('ja_JP',	'LOC_POLICY_JNR_ADMIN_01_GREECE_WANAX_DESCRIPTION',							'{LOC_CIVILIZATION_GREECE_NAME}固有の政策。[NEWLINE][ICON_Capital] 首都およびすべてのモニュメントから [ICON_Culture] 文化力+1、 [ICON_Faith] 信仰力+1、 [ICON_Gold] ゴールド+1。');
+
+-- Germany
+
+-- 置換処理なので句点なしで正しい
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,																		Text)
+VALUES	('ja_JP',	'LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION_JNR_STATECRAFT_NEW',		'征服した都市国家1つにつき、すべての都市のターンごとの忠誠心+1 (最大+5)');
+
+-- Kublai Khan
+
+-- 置換処理なので句点なしで正しい
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,																		Text)
+VALUES	('ja_JP',	'LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION_JNR_STATECRAFT_NEW',					'自文明の時代進行1つにつき、国際 [ICON_TradeRoute] 交易路の [ICON_Gold] ゴールド+1');
+
+-- Poland
+
+INSERT OR REPLACE INTO LocalizedText
+		(Language,	Tag,																		Text)
+VALUES	('ja_JP',	'LOC_TRAIT_CIVILIZATION_GOLDEN_LIBERTY_DESCRIPTION_JNR_STATECRAFT_NEW',		'{LOC_GOVERNMENT_AUTOCRACY_NAME_JNR}と{LOC_GOVERNMENT_OLIGARCHY_NAME_JNR}のいずれかの政府を採用している場合、行政政策から、もう一方の政府における対応する行政政策のボーナスも得られる。');

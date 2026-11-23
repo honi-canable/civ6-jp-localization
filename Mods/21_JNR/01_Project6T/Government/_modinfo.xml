@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="c6c62855-e22a-47b2-9c36-be0a8c09519e">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>17000</LoadOrder></Properties>
+			<File>Gov_Tier5_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

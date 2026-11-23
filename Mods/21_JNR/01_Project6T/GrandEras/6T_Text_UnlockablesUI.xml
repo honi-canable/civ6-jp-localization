@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+<GameData>
+
+	<LocalizedText>
+
+		<Replace Tag="LOC_BTT_CAPACITY" Language="ja_JP">
+			<Text>雇用上限。</Text>
+		</Replace>
+
+		<!-- Custom unlock item descriptions -->
+		
+		<Replace Tag="LOC_BTT_URBAN_DEFENSES" Language="ja_JP">
+			<Text>都市防衛を解除し、すべての都市に自動的に防衛力400と長距離攻撃能力をもたらす。これまでの防壁施設はすべて廃れ、攻城支援ユニットは有効性を失う。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_FORMATIONS" Language="ja_JP">
+			<Text>すべての戦闘ユニットが側面攻撃と支援攻撃のボーナスを得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_DIPLO_VISIBILITY" Language="ja_JP">
+			<Text>他の文明に対して1レベル高い外交的視野を得る。 </Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_EXTRA_AGENDA" Language="ja_JP">
+			<Text>もう1つの隠されたアジェンダの効果を発揮する。 </Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_CARBON_UNITS_REDUCTION" Language="ja_JP">
+			<Text>ユニットのCO2排出量が50%削減される。</Text>
+		</Replace>
+		<!-- Embark and Naval Movement -->
+		<Replace Tag="LOC_BTT_EMBARK_ALL_UNITS" Language="ja_JP">
+			<Text>すべての陸上ユニットが乗船可能になる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_EMBARKED_MOVEMENT" Language="ja_JP">
+			<Text>乗船したユニットの [ICON_Movement] 移動力+{1_Num}。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_ALL_NAVAL_UNITS_MOVEMENT" Language="ja_JP">
+			<Text>すべての海洋ユニットの [ICON_Movement] 移動力+{1_Num}。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_VALID_OCEAN" Language="ja_JP">
+			<Text>すべての海洋ユニットと乗船したユニットが外洋タイルを航海できるようになる。</Text>
+		</Replace>
+		<!-- Improvements -->
+		<Replace Tag="LOC_BTT_FARM_ADJACENCY_BASE" Language="ja_JP">
+			<Text>ほかの農場と隣接している農場に、 [ICON_Food] 食料+1の隣接ボーナス。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_FARM_ADJACENCY_FLOOD_FARM" Language="ja_JP">
+			<Text>ほかの農場や{LOC_IMPROVEMENT_JNR_FLOOD_FARM_NAME}と隣接している農場に、 [ICON_Food] 食料+1の隣接ボーナス。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_FARM_ADJACENCY_WET_FARM" Language="ja_JP">
+			<Text>ほかの農場や{LOC_IMPROVEMENT_JNR_WET_FARM_NAME}と隣接している農場に、 [ICON_Food] 食料+1の隣接ボーナス。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_FARM_ADJACENCY_ALL" Language="ja_JP">
+			<Text>ほかの農場、{LOC_IMPROVEMENT_JNR_FLOOD_FARM_NAME}、{LOC_IMPROVEMENT_JNR_WET_FARM_NAME}と隣接している農場に、 [ICON_Food] 食料+1の隣接ボーナス。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_FLOOD_FARM_ADJACENCY_BASE" Language="ja_JP">
+			<Text>ほかの{LOC_IMPROVEMENT_JNR_FLOOD_FARM_NAME}や農場と隣接している{LOC_IMPROVEMENT_JNR_FLOOD_FARM_NAME}に、 [ICON_Food] 食料+1の隣接ボーナス。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_FLOOD_FARM_ADJACENCY_ALL" Language="ja_JP">
+			<Text>ほかの{LOC_IMPROVEMENT_JNR_FLOOD_FARM_NAME}、農場、{LOC_IMPROVEMENT_JNR_WET_FARM_NAME}と隣接している{LOC_IMPROVEMENT_JNR_FLOOD_FARM_NAME}に、 [ICON_Food] 食料+1の隣接ボーナス。</Text>
+		</Replace>	
+		<Replace Tag="LOC_BTT_WET_FARM_ADJACENCY_BASE" Language="ja_JP">
+			<Text>ほかの{LOC_IMPROVEMENT_JNR_WET_FARM_NAME}や農場と隣接している{LOC_IMPROVEMENT_JNR_WET_FARM_NAME}に、 [ICON_Food] 食料+1の隣接ボーナス。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_WET_FARM_ADJACENCY_ALL" Language="ja_JP">
+			<Text>ほかの{LOC_IMPROVEMENT_JNR_WET_FARM_NAME}、農場、{LOC_IMPROVEMENT_JNR_FLOOD_FARM_NAME}と隣接している{LOC_IMPROVEMENT_JNR_WET_FARM_NAME}に、 [ICON_Food] 食料+1の隣接ボーナス。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_PLANT_FOREST" Language="ja_JP">
+			<Text>労働者による植林 (再生林) が可能になる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TRADE_ROUTE" Language="ja_JP">
+			<Text>[ICON_TradeRoute] 交易路を築けるようになる。[ICON_TradeRoute] 交易路の容量+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_HILL_FARMS" Language="ja_JP">
+			<Text>草原の丘陵と平原の丘陵に農場を建設できるようになる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_JUNGLE_LUMBER_MILL" Language="ja_JP">
+			<Text>製材所を熱帯雨林に建設できる。</Text>
+		</Replace>
+		<Replace Tag="LOC_JNR_CLOTHIER_LATE_GAME_BONUS" Language="ja_JP">
+			<Text>{LOC_IMPROVEMENT_JNR_CLOTHIER_NAME}のある都市では牧草地の [ICON_Gold] ゴールド+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_JNR_BREWERY_LATE_GAME_BONUS" Language="ja_JP">
+			<Text>{LOC_IMPROVEMENT_JNR_BREWERY_NAME}のある都市では何らかの資源を扱う農場の [ICON_Gold] ゴールド+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_JNR_DISTILLERY_LATE_GAME_BONUS" Language="ja_JP">
+			<Text>{LOC_IMPROVEMENT_JNR_BREWERY_NAME}のある都市では何らかの資源を扱う農場の [ICON_Gold] ゴールド+1。</Text>
+		</Replace>
+		<!-- Victory -->
+		<Replace Tag="LOC_BTT_DIPLO_VP" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_SCORE" Language="ja_JP">
+			<Text>複数回完了できる。スコアによる勝利のポイントが加算される。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_PROJECT_PRODUCTION_BONUS" Language="ja_JP">
+			<Text>完了するたびに全都市のプロジェクトに対する [ICON_Production] 生産力+5%。</Text>
+		</Replace>
+		<!-- Giant Death Robot upgrades --> 
+		<Replace Tag="LOC_BTT_GDR_ARMOR" Language="ja_JP">
+			<Text>巨大戦闘ロボットのアップグレード「強化アーマープレート」が解除される[NEWLINE]陸上/海洋ユニットからの攻撃を防御する際の [ICON_Strength] 戦闘力+10。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_GDR_SIEGE_LASER" Language="ja_JP">
+			<Text>巨大戦闘ロボットのアップグレード「粒子ビーム攻囲砲」が解除され、[NEWLINE]都市と兵営に対する長距離攻撃が100%の効果を発揮する。 [ICON_Ranged] 長距離戦闘力+30。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_GDR_AA_DEFENSE" Language="ja_JP">
+			<Text>巨大戦闘ロボットのアップグレード「防空ドローン」が解除される[NEWLINE][ICON_AntiAir_Large] 対空攻撃力+100。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_GDR_MOVEMENT" Language="ja_JP">
+			<Text>巨大戦闘ロボットのアップグレード「機動力強化」が解除される[NEWLINE][ICON_Movement] 移動力+3。山岳を飛び越えて移動できる。</Text>
+		</Replace>
+		<!-- Tourism --> 
+		<Replace Tag="LOC_BTT_TOURISM_WRITING" Language="ja_JP">
+			<Text>[ICON_GreatWork_Writing] 傑作 (書物) によって生み出される [ICON_Tourism] 観光力が2倍になる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_IMPROVEMENTS" Language="ja_JP">
+			<Text>[ICON_Culture] 文化力を供給するすべての施設から [ICON_Tourism] 観光力ボーナスを得る。得られる [ICON_Tourism] 観光力は、施設が供給する [ICON_Culture] 文化力に等しい。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_100" Language="ja_JP">
+			<Text>自国全体の [ICON_Tourism] 観光力+100%。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_25" Language="ja_JP">
+			<Text>自国全体の [ICON_Tourism] 観光力+25%。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_RELIGIOUS" Language="ja_JP">
+			<Text>自分の文明に対する宗教的 [ICON_Tourism] 観光力の影響が半減する。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_WALLS" Language="ja_JP">
+			<Text>防壁から [ICON_Tourism] 観光力を得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_ARENA" Language="ja_JP">
+			<Text>アリーナから [ICON_TOURISM] 観光力を得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_IMPROVEMENTS_KURGAN" Language="ja_JP">
+			<Text>クルガンの [ICON_Faith] 信仰力から [ICON_Tourism] 観光力を得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_IMPROVEMENTS_KAMPUNG" Language="ja_JP">
+			<Text>カンプンの [ICON_Food] 食料から [ICON_Tourism] 観光力を得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_IMPROVEMENTS_ROCK_HEWN_CHURCH" Language="ja_JP">
+			<Text>岩窟教会の [ICON_Faith] 信仰力から [ICON_Tourism] 観光力を得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_BUILDING_PRASAT" Language="ja_JP">
+			<Text>プラサートのある都市の [ICON_Citizen] 人口が10以上なら [ICON_Tourism] 観光力+10、 [ICON_Citizen] 人口が20以上なら [ICON_Tourism] 観光力+20。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_BUILDING_MARAE" Language="ja_JP">
+			<Text>マラエのある都市の特徴タイルおよび自然遺産から [ICON_Tourism] 観光力+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_DISTRICT_THANH" Language="ja_JP">
+			<Text>タインの [ICON_Culture] 文化力から [ICON_Tourism] 観光力を得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_LEADER_TOKUGAWA" Language="ja_JP">
+			<Text>徳川家康の [ICON_Capital] 首都から6タイル以内にある都市の区域ごとに [ICON_Tourism] 観光力+1を受け取る。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TOURISM_LEADER_LUDWIG" Language="ja_JP">
+			<Text>ルートヴィヒ2世の劇場広場や{LOC_WONDER_NAME}の隣接ボーナスによる [ICON_CULTURE] 文化力が [ICON_TOURISM] 観光力をもたらす。</Text>
+		</Replace>
+		<!-- Monopolies Mode -->
+		<Replace Tag="LOC_BTT_RESOURCE_REPORT" Language="ja_JP">
+			<Text>世界に存在する資源の数量がすべてわかるようになる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_CORPORATION_REQ" Language="ja_JP">
+			<Text>大企業の設立</Text>
+		</Replace>
+		<!-- UnitOperations --> 
+		<Replace Tag="LOC_BTT_CORPS_FLEET" Language="ja_JP">
+			<Text>2個の同種のユニットで軍団または艦隊を編成できるようになる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_ARMY_ARMADA" Language="ja_JP">
+			<Text>3個の同種のユニットで大軍団または大艦隊を編成できるようになる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_AIRLIFT" Language="ja_JP">
+			<Text>空港が存在する飛行場区域同士の間で陸上ユニットを空輸できるようになる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TREASURE_FLEET_NAVAL_CORPS_EARLY" Language="ja_JP">
+			<Text>スペインが2体の同種の海洋ユニットで艦隊を編成できるようになる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_TREASURE_FLEET_NAVAL_ARMIES_EARLY" Language="ja_JP">
+			<Text>スペインが3体の同種の海洋ユニットで大艦隊を編成できるようになる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_AMABUTHO_LAND_CORPS_EARLY" Language="ja_JP">
+			<Text>ズールーが2体の同種の陸上ユニットで軍団を編成できるようになる。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_AMABUTHO_LAND_ARMIES_EARLY" Language="ja_JP">
+			<Text>ズールーが3体の同種の陸上ユニットで大軍団を編成できるようになる。</Text>
+		</Replace>
+		<!-- Casus Belli -->
+		<Replace Tag="LOC_BTT_ARTHASHASTRA_TERRITORIAL_WAR_PREREQ" Language="ja_JP">
+			<Text>{LOC_DIPLOACTION_DECLARE_TERRITORIAL_WAR_NAME} ({LOC_TRAIT_LEADER_ARTHASHASTRA_NAME})[NEWLINE][NEWLINE]{LOC_DIPLOACTION_DECLARE_TERRITORIAL_WAR_DESCRIPTION}</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_BANNOCKBURN_LIBERATION_WAR_PREREQ" Language="ja_JP">
+			<Text>{LOC_DIPLOACTION_DECLARE_LIBERATION_WAR_NAME} ({LOC_TRAIT_LEADER_BANNOCKBURN_NAME})[NEWLINE][NEWLINE]{LOC_DIPLOACTION_DECLARE_LIBERATION_WAR_DESCRIPTION}</Text>
+		</Replace>
+		<!-- Misc Uniques -->
+		<Replace Tag="LOC_BTT_BUILDING_ELECTRONICS_FACTORY" Language="ja_JP">
+			<Text>エレクトロニクス工場の [ICON_Culture] 文化力+4。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_FLYING_SQUADRON_FREE_SPY" Language="ja_JP">
+			<Text>カトリーヌ・ド・メディシス (黒妃) は無料でスパイ1体を獲得し、スパイの容量+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_GOLD_CAPTURED" Language="ja_JP">
+			<Text>ユリウス・カエサルが都市を征服または蛮族の前哨地を破壊したときに得られる [ICON_Gold] ゴールドが500に増加する (標準のスピードで)。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_WU_ZETIAN_FREE_SPY" Language="ja_JP">
+			<Text>武則天は無料でスパイ1体を獲得し、スパイの容量+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_SATRAPIES_TRADE_ROUTE" Language="ja_JP">
+			<Text>ペルシアは [ICON_TradeRoute] 交易路の容量+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_CREE_TRADE_ROUTE" Language="ja_JP">
+			<Text>クリーは交易商を1体獲得し、 [ICON_TradeRoute] 交易路の容量+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_PORTUGAL_TRADE_EMBARK" Language="ja_JP">
+			<Text>{LOC_UNITOPERATION_EMBARK_DESCRIPTION}: {LOC_UNIT_TRADER_NAME}</Text>
+		</Replace>
+		<!-- Maori Mana -->
+		<Replace Tag="LOC_BTT_MANA_WOODS_MERCANTILISM" Language="ja_JP">
+			<Text>マオリは未開発の森の [ICON_Production] 生産力+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_RAINFOREST_MERCANTILISM" Language="ja_JP">
+			<Text>マオリは未開発の熱帯雨林の [ICON_Production] 生産力+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_JNR_SAVANNAH_MERCANTILISM" Language="ja_JP">
+			<Text>マオリは未開発のサバンナの [ICON_Production] 生産力+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_MERCANTILISM" Language="ja_JP">
+			<Text>マオリは未開発の森と熱帯雨林の [ICON_Production] 生産力+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_MERCANTILISM_SAVANNAH" Language="ja_JP">
+			<Text>マオリは未開発の森、熱帯雨林、サバンナの [ICON_Production] 生産力+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_WOODS_CONSERVATION" Language="ja_JP">
+			<Text>マオリは未開発の森の [ICON_Production] 生産力+2。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_RAINFOREST_CONSERVATION" Language="ja_JP">
+			<Text>マオリは未開発の熱帯雨林の [ICON_Production] 生産力+2。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_JNR_SAVANNAH_CONSERVATION" Language="ja_JP">
+			<Text>マオリは未開発のサバンナの [ICON_Production] 生産力+2。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_CONSERVATION" Language="ja_JP">
+			<Text>マオリは未開発の森と熱帯雨林の [ICON_Production] 生産力+2。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_MANA_CONSERVATION_SAVANNAH" Language="ja_JP">
+			<Text>マオリは未開発の森、熱帯雨林、サバンナの [ICON_Production] 生産力+2。</Text>
+		</Replace>
+		<!-- MOD: Commerce District Expansion -->
+		<Replace Tag="LOC_JNR_FISHING_DOCK_LATE_GAME_BONUS" Language="ja_JP">
+			<Text>{LOC_BUILDING_JNR_WHARF_FISHING_NAME}か{LOC_BUILDING_JNR_LIGHTHOUSE_FISHING_NAME}を持つ都市の外洋タイルに [ICON_FOOD] 食料+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_JNR_HAVEN_LATE_GAME_BONUS" Language="ja_JP">
+			<Text>{LOC_BUILDING_JNR_FISH_MARKET_NAME}を持つ都市の外洋タイルに [ICON_Gold] ゴールド+1。自国の [ICON_Capital] 首都と異なる大陸にある都市では、上記のボーナスが2倍になる。</Text>
+		</Replace>
+		<!-- MOD: Power Progression -->
+		<Replace Tag="LOC_PPC_TECH_ITEM_CC_1" Language="ja_JP">
+			<Text>都市が1 [ICON_Power] 電力を必要とする。</Text>
+		</Replace>
+		<Replace Tag="LOC_PPC_TECH_ITEM_CC_2" Language="ja_JP">
+			<Text>都市がさらに1 [ICON_Power] 電力を必要とする。区域で2番目に高段階の建造物の電力消費とそれに伴う産出を解除する。</Text>
+		</Replace>
+		<Replace Tag="LOC_PPC_TECH_ITEM_AQ" Language="ja_JP">
+			<Text>用水路と近郊部が1 [ICON_Power] 電力を必要とする。電力供給により [ICON_Production] 生産力+3。</Text>
+		</Replace>
+		<!-- MOD: Silk & Spice: Trade Route Rework -->
+		<Replace Tag="LOC_BTT_SILK_TRADE_ROUTE_RANGE_4" Language="ja_JP">
+			<Text>[Icon_SEARANGE] 水域交易路の距離+4タイル。</Text>
+		</Replace>
+		<Replace Tag="LOC_BTT_SILK_TRADE_ROUTE_RANGE_6" Language="ja_JP">
+			<Text>[Icon_SEARANGE] 水域交易路の距離+6タイル。</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

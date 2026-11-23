@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="5688faa0-891d-4c04-b751-19aeef718e16">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="Leugi_Brazil_Text">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>BrazilFlavourChanges_TextUpdates.sql</File>
+		</UpdateText>
+	
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>101</LoadOrder></Properties>
+			<File>BrazilFlavourChanges_TextUpdates.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

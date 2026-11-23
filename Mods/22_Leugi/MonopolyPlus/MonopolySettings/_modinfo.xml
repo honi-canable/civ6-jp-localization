@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="574fca1b-39ae-4f9d-810e-67554a750182">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- JP Translation Disabler -->
+		<DoNothing id="Mn_JP_Translation_Config_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="439ee083-b2c3-4e55-9c35-ceb7f63fb9ab" action_id="MnSetting_Config_Text"/>
+		</DoNothing>
+	
+		<UpdateText id="MnSetting_Config_Text">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>MonopolySettingTexts.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+				
+	</InGameActions>
+</Mod>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="f3d34bbb-b123-4177-8bf0-f5f48171cd62">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+      	<!-- JP Translation Disabler -->
+		<DoNothing id="MG_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="19c22c90-af6f-4970-8a61-389e70bf0d20" action_id="Gov_MM_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1374</LoadOrder></Properties>
+			<File>PP_Maritime_Text.sql</File>
+		</UpdateText>
+		<UpdateDatabase id="UpdateDatabase">
+			<Properties><LoadOrder>1374</LoadOrder></Properties>
+			<File>PP_Maritime_Gameplay.sql</File>
+		</UpdateDatabase>
+
+	</InGameActions>
+</Mod>

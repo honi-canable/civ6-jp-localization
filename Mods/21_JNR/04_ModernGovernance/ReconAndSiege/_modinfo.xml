@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="e3c00161-91de-42b3-9561-e6926d35fd4a">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>21374</LoadOrder></Properties>
+			<File>PP_ReconSiege_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

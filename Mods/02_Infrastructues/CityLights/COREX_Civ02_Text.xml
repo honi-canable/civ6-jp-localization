@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<Replace Tag="LOC_TRAIT_LEADER_LAST_BEST_WEST_DESCRIPTION" Language="ja_JP">
+			<Text>ツンドラ地形に農地を建設できるようになる。土木工学をアンロックした後は、ツンドラの丘にも農地を建設できるようになる。雪原、ツンドラ、雪原の丘、ツンドラの丘において、すべての鉱山は [ICON_PRODUCTION] 生産力+2、製材所は [ICON_PRODUCTION] 生産力+1、キャンプは [ICON_FOOD] 食料+2、農地は [ICON_FOOD] 食料+1を提供し、戦略資源の蓄積速度が+100%になる。これらの地形タイプのタイル購入コストを50%削減する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_DESCRIPTION" Language="ja_JP">
+			<Text>労働者がスコットランド固有の改善であるゴルフコースを建設できるようになる。[NEWLINE][NEWLINE]快適性 [ICON_AMENITIES] +2、[ICON_GOLD] ゴールド+2。隣接する都心および都市区区域ごとに [ICON_CULTURE] 文化+1。また、娯楽施設区域に隣接している場合は [ICON_CULTURE] 文化+1。社会制度・技術ツリーを進めるにつれて、追加の [ICON_TOURISM] 観光と [ICON_Housing] 住宅を提供する。砂漠または砂漠の丘には配置できない。1つの都市につき1つまで。ゴルフコースがあるタイルは入れ替えられない。アピール+1。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_IMPROVEMENT_STEPWELL_EXPANSION2_DESCRIPTION" Language="ja_JP">
+			<Text>労働者がインド固有の改善である階段井戸を建設できるようになる。[NEWLINE][NEWLINE][ICON_Food] 食料+1、[ICON_Housing] 住宅+1。聖地区域に隣接している場合は [ICON_Faith] 信仰力+1。農地に隣接している場合は [ICON_Food] 食料+1。都市区区域に隣接している場合は快適性 [ICON_Amenities] +1。技術・社会制度ツリーを進めるにつれて、追加の [ICON_Housing] 住宅、[ICON_Faith] 信仰力、[ICON_Food] 食料を提供する。旱魃時の [ICON_Food] 食料の損失を防ぐ。丘陵または別の階段井戸に隣接して建設することはできない。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_MAORI_MANA_DESCRIPTION" Language="ja_JP">
+			<Text>帆走と造船の技術がアンロックされ、海洋タイルに入れる状態でゲームを開始する。乗船したユニットは [ICON_Movement] 移動力+2を獲得する。未改善の森と熱帯雨林は [ICON_PRODUCTION] 生産力+1。重商主義から追加の [ICON_PRODUCTION] 生産力+1、自然保護から [ICON_PRODUCTION] 生産力+2。漁船は [ICON_FOOD] 食料+1を提供し、隣接するタイルに文化爆弾を発動する。資源は収穫できない。[ICON_GreatWriter] 大文筆家は獲得できない。ルネサンス期または現代の都市区は建設できない。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_AGE_QUESTS_DESCRIPTION" Language="ja_JP">
+			<Text>黄金時代または英雄時代の開始時に公約を行う際、他のボーナスに加えて、時代スコアを増加させる通常時代のボーナスも受け取る。防衛用建造物に対する [ICON_Production] 生産力+50%。すべてのユニットはチヘ区域を占有している場合に [ICON_Strength] 戦闘力+5。このボーナスは黄金時代の間は2倍になる。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_CIV_GEORGIA_UNIT_DEFENSE_NAME" Language="ja_JP">
+			<Text>団結は力</Text>
+		</Replace>		
+
+		<Replace Tag="LOC_CIV_GEORGIA_UNIT_DEFENSE_DESCRIPTION" Language="ja_JP">
+			<Text>チヘ区域を占有している場合に [ICON_Strength] 戦闘力+5。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_CIV_GEORGIA_UNIT_DEFENSE_GOLDEN_NAME" Language="ja_JP">
+			<Text>世界の栄光</Text>
+		</Replace>	
+
+		<Replace Tag="LOC_CIV_GEORGIA_UNIT_DEFENSE_GOLDEN_DESCRIPTION" Language="ja_JP">
+			<Text>チヘ区域を占有している場合に [ICON_Strength] 戦闘力+5（黄金時代ボーナス）。</Text>
+		</Replace>	
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_DHARMA_EXPANSION2_DESCRIPTION" Language="ja_JP">
+			<Text>都市区区域の建造物を [ICON_Faith] 信仰力で購入できる。少なくとも1人の信者がいる各宗教から、都市において信仰の証の信者ボーナスを受け取る。都市は少なくとも1人の信者がいる宗教ごとに快適性 [ICON_Amenities] 1を獲得する。伝道師の布教回数+2。自身の [ICON_TradeRoute] 交易ルートからの宗教的圧力+100%。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="ja_JP">
+			<Text>労働者がペルシア固有の改善であるパイリダエザを建設できるようになる。[NEWLINE][NEWLINE][ICON_CULTURE] 文化+1、[ICON_GOLD] ゴールド+2。アピール+1。隣接する聖地および劇場広場ごとに [ICON_CULTURE] 文化+1。隣接する商業ハブ、都心、都市区ごとに [ICON_GOLD] ゴールド+1。技術・社会制度ツリーを進めるにつれて、追加の [ICON_Culture] 文化と [ICON_Tourism] 観光を提供する。雪原、ツンドラ、雪原の丘、ツンドラの丘、または別のパイリダエザに隣接して建設することはできない。</Text>
+		</Replace>	
+
+<!--		<Replace Tag="LOC_TRAIT_CIVILIZATION_MAYAB_DESCRIPTION" Language="ja_JP">
+			<Text>淡水および海岸に隣接して都市を建設しても追加の [ICON_HOUSING] 住宅は提供されず、代わりに各農地が追加の [ICON_HOUSING] 住宅+1、隣接する観測所または都市区区域ごとに [ICON_PRODuction] 生産力+1、および [ICON_GOLD] ゴールド+1を提供する。農地は都市区区域のデバフの影響を受けない。都心に隣接する高級資源ごとに快適性 [ICON_AMENITIES] +1。</Text>
+		</Replace>		-->		
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_INDONESIA_NUSANTARA_DESCRIPTION" Language="ja_JP">
+			<Text>海岸および湖タイルは、聖地、キャンパス、産業地帯、劇場広場区域に小の隣接ボーナスを提供する。漁村は専門区域にマイナスの隣接ボーナスを提供しない。海岸または湖タイルに隣接する各娯楽施設に、娯楽による快適性 [ICON_AMENITIES] +1。</Text>
+		</Replace>				
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_FIRST_CIVILIZATION_CLANS_MODE_DESCRIPTION" Language="ja_JP">
+			<Text>蛮族のキャンプを壊滅させた際、通常の経験値に加えて部族の集落の報酬を受け取る。都市国家の軍隊を徴兵するための通常のコストが半分になる。古典期の都市区に対する [ICON_PRODUCTION] 生産力+40%。</Text>
+		</Replace>	
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_FIRST_CIVILIZATION_DESCRIPTION" Language="ja_JP">
+			<Text>蛮族のキャンプを占領した際、通常のゴールド [ICON_Gold] に加えて部族の集落の報酬を受け取る。都市国家の軍隊を徴兵するための通常のコストが半分になる。古典期の都市区に対する [ICON_PRODUCTION] 生産力+40%。</Text>
+		</Replace>			
+
+		<!-- 
+
+		<Replace Tag="LOC_TRAIT_LEADER_DIVINE_WIND_EXPANSION2_DESCRIPTION" Language="ja_JP">
+			<Text>陸上ユニットは海岸に隣接する陸地タイルで [ICON_Strength] 戦闘力+5を獲得し、海洋ユニットは浅瀬タイルで [ICON_Strength] 戦闘力+5を獲得する。軍事広場および聖地区域を半分の時間で建設する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_ADJACENT_DISTRICTS_DESCRIPTION" Language="ja_JP">
+			<Text>すべての区域は、別の区域に隣接していることによる追加の標準の隣接ボーナスを獲得する。現代の都市区に対する [ICON_Production] 生産力+15%。</Text>
+		</Replace>	
+				
+		<Replace Tag="LOC_DISTRICT_MBANZA_DESCRIPTION" Language="ja_JP">
+			<Text>コンゴ固有の、熱帯雨林または森にのみ建設できる区域。近隣住区区域を置き換えるが、より早期に利用可能で建設コストが低い。アピールに関係なく、 [ICON_Housing] 住宅+3と [ICON_Gold] ゴールド+4を提供する。隣接する森および熱帯雨林の地形特徴ごとに [ICON_Food] 食料+1を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_NKISI_DESCRIPTION" Language="ja_JP">
+			<Text>すべての区域を森およびジャングルに建設できる。通常の [ICON_Culture] 文化に加えて、各遺物 [ICON_GreatWork_Relic]、考古学資料 [ICON_GreatWork_Artifact]、彫刻の大傑作 [ICON_GreatWork_Sculpture] から [ICON_Food] 食料+2、[ICON_Production] 生産力+2、[ICON_Faith] 信仰力+1、および [ICON_Gold] ゴールド+4を獲得する。大芸術家、大音楽家、大商人のポイントを50%多く獲得する。宮殿に5つの大傑作スロットを持つ。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREEX_Mbanza_FOOD_JUNGLE" Language="ja_JP">
+			<Text>隣接する熱帯雨林の {1_Num : plural 1?タイル; other?タイル;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREEX_Mbanza_FOOD_FOREST" Language="ja_JP">
+			<Text>隣接する森の {1_Num : plural 1?タイル; other?タイル;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREEX_Mbanza_FOOD_NEG_DIS" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?区域; other?区域;} から [ICON_FOOD] 食料 {1_num}。</Text>
+		</Replace>
+		 -->
+
+	</LocalizedText>
+</GameData>

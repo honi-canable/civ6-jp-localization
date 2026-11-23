@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="97568b34-46ee-48a0-be4f-020ea3b662c4">
+	<ActionCriteria>	
+		<Criteria id="Suk_UrbanIdentities_Expansion2">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>GAMEMODE_SUK_URBANIDENTITIES</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+			<RuleSetInUse>RULESET_EXPANSION_2</RuleSetInUse>
+		</Criteria>
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="text">
+			<Properties>
+				<LoadOrder>201</LoadOrder>
+			</Properties>
+			<Criteria>Suk_UrbanIdentities_Expansion2</Criteria>
+			<File>ML_UrbanIdentities_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

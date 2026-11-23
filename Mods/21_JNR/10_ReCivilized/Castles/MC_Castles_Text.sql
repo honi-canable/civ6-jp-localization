@@ -1,0 +1,15 @@
+
+--------------------------------------------------------------
+INSERT OR REPLACE INTO LocalizedText
+		(Tag,														Text, Language)
+VALUES	('LOC_IMPROVEMENT_FORT_DESCRIPTION_JNR_MC',					'工兵が要塞を建設できるようになる。[NEWLINE][NEWLINE][ICON_Production] 生産力+1、[ICON_Housing] 住宅+0.5。このタイルに陸上戦闘ユニットが駐留している場合、[ICON_Culture] 文化力+1。支援ユニットが駐留している場合、[ICON_Production] 生産力+1。[NEWLINE][NEWLINE]要塞の中にいるユニットは [ICON_Strength] 防御力+4となり、自動的に守りを固めた状態となる (2ターン)。', 'ja_JP'),
+		('LOC_IMPROVEMENT_ROMAN_FORT_DESCRIPTION_JNR_MC',			'レギオンがローマ固有の施設であるカストラを建設できるようになる。[NEWLINE][NEWLINE][ICON_Production] 生産力+1、[ICON_Housing] 住宅+1。このタイルに陸上戦闘ユニットが駐留している場合、[ICON_Culture] 文化力+1。支援ユニットが駐留している場合、[ICON_Production] 生産力+1。[NEWLINE][NEWLINE]カストラの中にいるユニットは [ICON_Strength] 防御力+4となり、自動的に守りを固めた状態となる (2ターン)。', 'ja_JP'),
+		('LOC_IMPROVEMENT_MAORI_PA_DESCRIPTION_JNR_MC',				'トアがマオリ固有の施設であるパーを建設できるようになる。[NEWLINE][NEWLINE][ICON_FOOD] 食料+1、[ICON_Housing] 住宅+1。このタイルに陸上戦闘ユニットが駐留している場合、[ICON_Culture] 文化力+1。支援ユニットが駐留している場合、[ICON_Production] 生産力+1。[NEWLINE][NEWLINE]パーの中にいるユニットは [ICON_Strength] 防御力+4となり、自動的に守りを固めた状態となる (2ターン)。パーの中にいるマオリのユニットは、移動や攻撃の直後であっても回復する。丘陵タイルにのみ建設可能。', 'ja_JP'),
+		('LOC_IMPROVEMENT_CHATEAU_DESCRIPTION_JNR_MC',				'労働者がフランス固有の施設であるシャトーを建設できるようになる。[NEWLINE][NEWLINE][ICON_Culture] 文化力+2、 [ICON_Gold] ゴールド+1、[ICON_Housing] 住宅+1、アピール+1。{LOC_WONDER_NAME}に隣接している場合は [ICON_Culture] 文化力+1 (「航空技術」の研究後は+2)。川岸を含むタイル1つにつき [ICON_GOLD] ゴールド+2。「航空技術」の研究後は [ICON_CULTURE] 文化力が [ICON_TOURISM] 観光力をもたらす。高級資源に隣接した場所にのみ建設可能。別のシャトーと隣接させることはできない。[NEWLINE][NEWLINE]シャトーの中にいるユニットは [ICON_Strength] 防御力+2となり、自動的に守りを固めた状態となる (1ターン)。', 'ja_JP'),
+		('LOC_IMPROVEMENT_CHATEAU_EXPANSION2_DESCRIPTION_JNR_MC',	'労働者がフランス固有の施設であるシャトーを建設できるようになる。[NEWLINE][NEWLINE][ICON_Culture] 文化力+2、 [ICON_Gold] ゴールド+1、[ICON_Housing] 住宅+1、アピール+1。{LOC_WONDER_NAME}に隣接している場合は [ICON_Culture] 文化力+1 (「航空技術」の研究後は+2)。川岸を含むタイル1つにつき [ICON_GOLD] ゴールド+2。「航空技術」の研究後は [ICON_CULTURE] 文化力が [ICON_TOURISM] 観光力をもたらす。高級資源に隣接した場所にのみ建設可能。別のシャトーと隣接させることはできない。[NEWLINE][NEWLINE]シャトーの中にいるユニットは [ICON_Strength] 防御力+2となり、自動的に守りを固めた状態となる (1ターン)。', 'ja_JP'),
+		('LOC_IMPROVEMENT_ALCAZAR_DESCRIPTION_JNR_MC',				'労働者がアルカサル宮殿を建設できるようになる。[NEWLINE][NEWLINE][ICON_Culture] 文化力+1、[ICON_Science] 科学力+1、[ICON_Food] 食料+1、[ICON_Housing] 住宅+1。隣接するタイルのアピール+1。建設されたタイルのアピールの25%に等しい [ICON_Culture] 文化力を得る。このタイルに陸上戦闘ユニットが駐留している場合、[ICON_Culture] 文化力+1。支援ユニットが駐留している場合、[ICON_Production] 生産力+1。「航空技術」の研究後は [ICON_CULTURE] 文化力が [ICON_TOURISM] 観光力をもたらす。都市に総督が配属されていれば [ICON_Amenities] 快適性+1。[NEWLINE][NEWLINE]アルカサル宮殿の中にいるユニットは [ICON_Strength] 防御力+4となり、自動的に守りを固めた状態となる (2ターン)。別のアルカサル宮殿の隣に築くことはできない。1都市につき1つしか建設できない。', 'ja_JP'),
+		('LOC_LEADER_TRAIT_GRANADA_DESCRIPTION',				'{LOC_IMPROVEMENT_ALCAZAR_DESCRIPTION_JNR_MC}', 'ja_JP'),
+		('LOC_LEADER_TRAIT_GRANADA_EXPANSION2_DESCRIPTION',				'{LOC_IMPROVEMENT_ALCAZAR_DESCRIPTION_JNR_MC}', 'ja_JP'),
+		('LOC_ABILITY_JNR_FORT_GARRISON_CULTURE_NAME',				'要塞守備隊による文化力ボーナス', 'ja_JP'),
+		('LOC_ABILITY_JNR_FORT_GARRISON_PRODUCTION_NAME',				'要塞守備隊による生産力ボーナス', 'ja_JP');
+--------------------------------------------------------------

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="6904f91b-c535-4756-a6bf-157946561483">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- JP Translation Disabler -->
+		<DoNothing id="CP_JP_Translation_Config_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Naval_Trade_CPSetupText"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>CaravansAndPilgrims_ConfigurationTexts.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="CP_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Naval_Trade_NavalText"/>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Naval_Trade_ReynaText"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10001</LoadOrder></Properties>
+			<File>NavalAbilities_Texts.sql</File>
+			<File>ColossusRework_Texts.sql</File>
+			<File>GreatLighthouseRework_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>51001</LoadOrder></Properties>
+			<File>ReynaRework_Texts.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

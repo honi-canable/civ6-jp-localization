@@ -1,0 +1,1290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- NAMES -->
+
+		<!-- DISTRICT NAMES -->
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_NAME" Language="ja_JP">
+			<Text>古典時代の行政区</Text>
+		</Replace>	
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_NAME" Language="ja_JP">
+			<Text>ルネサンス時代の行政区</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_NAME" Language="ja_JP">
+			<Text>近代の行政区</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYA_NAME" Language="ja_JP">
+			<Text>農業集落</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYB_NAME" Language="ja_JP">
+			<Text>採掘集落</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYC_NAME" Language="ja_JP">
+			<Text>漁業集落</Text>
+		</Replace>
+
+		<!-- BUILDING NAMES -->
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_SCI_NAME" Language="ja_JP">
+			<Text>長老の教師</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_NAME" Language="ja_JP">
+			<Text>歴史書記</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_GOL_NAME" Language="ja_JP">
+			<Text>記録保管人</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_SCI_NAME" Language="ja_JP">
+			<Text>職人ギルド</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_CUL_NAME" Language="ja_JP">
+			<Text>芸術家ギルド</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_GOL_NAME" Language="ja_JP">
+			<Text>商人ギルド</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_SCI_NAME" Language="ja_JP">
+			<Text>科学アカデミー</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_CUL_NAME" Language="ja_JP">
+			<Text>書籍出版業者</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_GOL_NAME" Language="ja_JP">
+			<Text>外国貿易会社</Text>
+		</Replace>
+
+		<!-- PROJECT BUILDING NAMES -->
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_SCI_1_NAME" Language="ja_JP">
+			<Text>長老の知識の記録</Text>
+		</Replace>
+			<Replace Tag="LOC_BUILDING_COREXA_TIER1_SCI_4_NAME" Language="ja_JP">
+				<Text>長老の知識</Text>
+			</Replace>					
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_1_NAME" Language="ja_JP">
+			<Text>歴史叙事詩の記録</Text>
+		</Replace>
+			<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_4_NAME" Language="ja_JP">
+				<Text>歴史叙事詩</Text>
+			</Replace>		
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_1A_NAME" Language="ja_JP">
+			<Text>歴史叙事詩の記念碑</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_GOL_1_NAME" Language="ja_JP">
+			<Text>商業台帳の記録</Text>
+		</Replace>
+			<Replace Tag="LOC_BUILDING_COREXA_TIER1_GOL_4_NAME" Language="ja_JP">
+				<Text>商業台帳</Text>
+			</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_SCI_1_NAME" Language="ja_JP">
+			<Text>学術会議の開催</Text>
+		</Replace>
+			<Replace Tag="LOC_BUILDING_COREXB_TIER1_SCI_4_NAME" Language="ja_JP">
+				<Text>学術会議</Text>
+			</Replace>
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_CUL_1_NAME" Language="ja_JP">
+			<Text>大傑作の出版</Text>
+		</Replace>
+			<Replace Tag="LOC_BUILDING_COREXB_TIER1_CUL_4_NAME" Language="ja_JP">
+				<Text>出版された作品</Text>
+			</Replace>
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_GOL_1_NAME" Language="ja_JP">
+			<Text>交易ルートの開拓</Text>
+		</Replace>
+			<Replace Tag="LOC_BUILDING_COREXB_TIER1_GOL_4_NAME" Language="ja_JP">
+				<Text>交易ルート</Text>
+			</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_SCI_1_NAME" Language="ja_JP">
+			<Text>研究の実施</Text>
+		</Replace>
+			<Replace Tag="LOC_BUILDING_COREXC_TIER1_SCI_4_NAME" Language="ja_JP">
+				<Text>研究助成金</Text>
+			</Replace>
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_CUL_1_NAME" Language="ja_JP">
+			<Text>観光キャンペーンの実施</Text>
+		</Replace>
+			<Replace Tag="LOC_BUILDING_COREXC_TIER1_CUL_4_NAME" Language="ja_JP">
+				<Text>観光キャンペーン</Text>
+			</Replace>
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_GOL_1_NAME" Language="ja_JP">
+			<Text>新規公開株への資金提供</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_GOL_4_NAME" Language="ja_JP">
+			<Text>新規公開株</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_CUL_NAME" Language="ja_JP">
+			<Text>都市計画家</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_SCI_NAME" Language="ja_JP">
+			<Text>実業家</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_GOL_NAME" Language="ja_JP">
+			<Text>物流産業</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_SCI_NAME" Language="ja_JP">
+			<Text>研究財団</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_CUL_NAME" Language="ja_JP">
+			<Text>観光マーケター</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_GOL_NAME" Language="ja_JP">
+			<Text>公開トレーダー</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_SCI_NAME" Language="ja_JP">
+			<Text>技術者</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_CUL_NAME" Language="ja_JP">
+			<Text>起業家</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_GOL_NAME" Language="ja_JP">
+			<Text>土地開発業者</Text>
+		</Replace>
+
+		<!-- RURAL COMMUNITY BUILDING NAMES -->
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER1_BUILDA_NAME" Language="ja_JP">
+			<Text>ファーマーズマーケット</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER1_BUILDB_NAME" Language="ja_JP">
+			<Text>鍛冶屋</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER1_BUILDC_NAME" Language="ja_JP">
+			<Text>ハンティングロッジ</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER2_BUILDA_NAME" Language="ja_JP">
+			<Text>家内工業</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER2_BUILDB_NAME" Language="ja_JP">
+			<Text>鉱業</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER2_BUILDC_NAME" Language="ja_JP">
+			<Text>海運業</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDA_NAME" Language="ja_JP">
+			<Text>農業委員会</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDB_NAME" Language="ja_JP">
+			<Text>野外研究グループ</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDC_NAME" Language="ja_JP">
+			<Text>海洋保護活動家</Text>
+		</Replace>
+
+		<!-- RURAL COMMUNITY BUILDING DECRIPTIONS -->
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER1_BUILDA_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]{LOC_DISTRICT_RURALCOMMUNITYA_NAME}に隣接する農場に [ICON_Faith] 信仰力+1。資源を扱う農場はさらに [ICON_Faith] 信仰力+1。[NEWLINE][NEWLINE]この都市に灯台または市場がない場合、 [ICON_TradeRoute] 交易路の容量+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER1_BUILDB_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]すべての軍事ユニットに対する [ICON_PRODUCTION] 生産力+20%。[NEWLINE][NEWLINE]この都市に灯台または市場がない場合、 [ICON_TradeRoute] 交易路の容量+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER1_BUILDC_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]隣接関係に関わらず、この都市のすべてのキャンプに{LOC_DISTRICT_RURALCOMMUNITYC_NAME}のゴールドボーナスを与える。[NEWLINE][NEWLINE]この都市に灯台または市場がない場合、 [ICON_TradeRoute] 交易路の容量+1。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER2_BUILDA_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]{LOC_DISTRICT_RURALCOMMUNITYA_NAME}に隣接するプランテーションにより [ICON_Amenities] 快適性+1。[NEWLINE][NEWLINE]この都市につづく国内 [ICON_TradeRoute] 交易路の [ICON_FOOD] 食料+4。</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER2_BUILDB_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市の開発済みの戦略資源のターン毎の蓄積量+1。[NEWLINE][NEWLINE]この都市につづく国内 [ICON_TradeRoute] 交易路の [ICON_PRODUCTION] 生産力+4。</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER2_BUILDC_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]{LOC_DISTRICT_RURALCOMMUNITYC_NAME}に隣接する沿岸タイルの [ICON_PRODUCTION] 生産力+1。この都市に養殖場を建設できる。[NEWLINE][NEWLINE]この都市につづく国内 [ICON_TradeRoute] 交易路の [ICON_FOOD] 食料+2、[ICON_PRODUCTION] 生産力+2。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDA_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市の{LOC_DISTRICT_RURALCOMMUNITYA_NAME}1つにつき、この都市につづく国内 [ICON_TradeRoute] 交易路の [ICON_FOOD] 食料+1。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDB_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市の{LOC_DISTRICT_RURALCOMMUNITYB_NAME}1つにつき、この都市につづく国内 [ICON_TradeRoute] 交易路の [ICON_Production] 生産力+1。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_RURCOM_TIER3_BUILDC_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市の{LOC_DISTRICT_RURALCOMMUNITYC_NAME}1つにつき、この都市につづく国内 [ICON_TradeRoute] 交易路の [ICON_FOOD] 食料+1。</Text>
+		</Replace>
+
+		<!-- DESCRIPTIONS -->
+
+		<!-- DISTRICT DESCRIPTIONS -->
+		
+		<Replace Tag="LOC_DISTRICT_NEIGHBORHOOD_DESCRIPTION" Language="ja_JP">
+			<Text>タイルのアピールに応じて住宅を提供する都市内部の区域:[NEWLINE]最高: [ICON_Housing] 住宅+6。[NEWLINE]素敵: [ICON_Housing] 住宅+5。[NEWLINE]平凡: [ICON_Housing] 住宅+4。[NEWLINE]不快: [ICON_Housing] 住宅+3。[NEWLINE]最悪: [ICON_Housing] 住宅+2。[NEWLINE][NEWLINE]アピールが「素敵」のタイルに建設された場合、 [ICON_Amenities] 快適性+1。アピールが「最高」のタイルに建設された場合、 [ICON_Amenities] 快適性+2。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_DESCRIPTION" Language="ja_JP">
+			<Text>他のすべての区域に標準の隣接ボーナスを提供し、またそれらから獲得する都心の第1段階の拡張区域。タイルのアピールに基づいて [ICON_Housing] 住宅を提供し、工業時代以降は成長ボーナスを提供する。都心および淡水の供給源（川、湖、山岳、オアシス）に隣接して建設しなければならない。[NEWLINE][NEWLINE][COLOR:Red]一部の基本タイル改善の効果を低下させる。高い維持費（ゴールド [ICON_Gold] -10）と快適性コスト（快適性 [ICON_Amenities] -3）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_DESCRIPTION_ADJACENCY" Language="ja_JP">
+			<Text>隣接する区域からの標準の産出ボーナス。隣接する区域に標準の産出ボーナスを提供する</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_DESCRIPTION" Language="ja_JP">
+			<Text>他のすべての区域に大の隣接ボーナスを提供し、またそれらから獲得する都心の第2段階の拡張区域。タイルのアピールに基づいて [ICON_Housing] 住宅を提供し、工業時代以降は成長ボーナスを提供する。都心および淡水の供給源（川、湖、山岳、オアシス）に隣接して建設しなければならない。[NEWLINE][NEWLINE][COLOR:Red]大半の基本タイル改善の効果を低下させる。非常に高い維持費（ゴールド [ICON_Gold] -15）と快適性コスト（快適性 [ICON_Amenities] -5）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_DESCRIPTION_ADJACENCY" Language="ja_JP">
+			<Text>隣接する区域からの大の産出ボーナス。隣接する区域に大の産出ボーナスを提供する</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_DESCRIPTION" Language="ja_JP">
+			<Text>他のすべての区域に最大の隣接ボーナスを提供し、またそれらから獲得する都心の第3段階の拡張区域。タイルのアピールに基づいて [ICON_Housing] 住宅を提供し、工業時代以降は成長ボーナスを提供する。都心および淡水の供給源（川、湖、山岳、オアシス）に隣接して建設しなければならない。[NEWLINE][NEWLINE][COLOR:Red]すべての基本タイル改善の効果を低下させる。極めて高い維持費（ゴールド [ICON_Gold] -20）と快適性コスト（快適性 [ICON_Amenities] -7）を持つ。農村コミュニティ区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_DESCRIPTION_ADJACENCY" Language="ja_JP">
+			<Text>隣接する区域からの最大の産出ボーナス。隣接する区域に最大の産出ボーナスを提供する</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYA_DESCRIPTION" Language="ja_JP">
+			<Text>田舎の活動に特化した区域。建設時に農民ユニットを1体提供する。この都市を目的地とする国内 [ICON_TradeRoute] 交易路の [ICON_Food] 食料+2。隣接する農場、牧草地、プランテーションに [ICON_GOLD] ゴールド+2 (「封建制度」「共通規格」の研究でそれぞれさらに+1)。[NEWLINE][NEWLINE][COLOR:Red]専門区域に対して隣接ボーナス-1。この都市におけるそれ以降のすべての田舎コミュニティ区域のコストを増加させる。都市区区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYB_DESCRIPTION" Language="ja_JP">
+			<Text>田舎の活動に特化した区域。建設時に鉱夫ユニットを1体提供する。この都市を目的地とする国内 [ICON_TradeRoute] 交易路の [ICON_Production] 生産力+2。隣接する鉱山、採石場、製材所に [ICON_GOLD] ゴールド+2 (「封建制度」「共通規格」の研究でそれぞれさらに+1)。[NEWLINE][NEWLINE][COLOR:Red]専門区域に対して隣接ボーナス-1。この都市におけるそれ以降のすべての田舎コミュニティ区域のコストを増加させる。都市区区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYC_DESCRIPTION" Language="ja_JP">
+			<Text>田舎の活動に特化した区域。建設時に漁師ユニットを1体提供する。この都市を目的地とする国内 [ICON_TradeRoute] 交易路の [ICON_Food] 食料+1、 [ICON_Production] 生産力+1。隣接する漁船、養殖場、キャンプに [ICON_GOLD] ゴールド+2 (「封建制度」「共通規格」の研究でそれぞれさらに+1)。[NEWLINE][NEWLINE][COLOR:Red]専門区域に対して隣接ボーナス-1。この都市におけるそれ以降のすべての田舎コミュニティ区域のコストを増加させる。都市区区域がある都市には建設できない。[ENDCOLOR]</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYA_DESCRIPTION_ADJACENCY" Language="ja_JP">
+			<Text>農地、牧場、高級資源農園に標準のゴールド隣接ボーナスを提供する。専門区域への標準の隣接ボーナスがマイナスになる。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYB_DESCRIPTION_ADJACENCY" Language="ja_JP">
+			<Text>鉱山、石切り場、製材所に標準のゴールド隣接ボーナスを提供する。専門区域への標準の隣接ボーナスがマイナスになる。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYC_DESCRIPTION_ADJACENCY" Language="ja_JP">
+			<Text>漁船、漁業、キャンプに標準のゴールド隣接ボーナスを提供する。専門区域への標準の隣接ボーナスがマイナスになる。</Text>
+		</Replace>
+
+		<!-- BUILDING DESCRIPTIONS -->
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Science] 科学力+5%。[NEWLINE][NEWLINE]固有のキャンパス区域プロジェクトの長老の知識の記録へのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+2以上のキャンパス区域が必要。[NEWLINE][NEWLINE]長老の知識の記録プロジェクトは、完了時にキャンパス区域に [ICON_Production] 生産力+2を与える。1つの都市で3回まで完了可能。3回目の完了時、キャンパス区域は [ICON_GreatScientist] 大科学者ポイント+2と専門家からの [ICON_Science] 科学力+1を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Culture] 文化+5%。[NEWLINE][NEWLINE]固有の劇場広場区域プロジェクトの歴史叙事詩の記録へのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+2以上の劇場広場区域が必要。[NEWLINE][NEWLINE]歴史叙事詩の記録プロジェクトは、完了時に都心に [ICON_GreatWork_Writing] 書物スロットを持つ歴史叙事詩の記念碑建物を置く。1つの都市で3回まで完了可能。3回目の完了時、劇場広場区域は [ICON_GreatWriter] 大文筆家ポイント+2と専門家からの [ICON_Culture] 文化+1を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Gold] ゴールド+5%。[NEWLINE][NEWLINE]固有の商業ハブ区域プロジェクトの商業台帳の記録へのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+2以上の商業ハブ区域が必要。[NEWLINE][NEWLINE]商業台帳の記録プロジェクトは、完了時に商業ハブ区域に [ICON_Gold] ゴールド+3を与える。1つの都市で3回まで完了可能。3回目の完了時、商業ハブ区域は [ICON_GreatMerchant] 大商人ポイント+2と専門家からの [ICON_Gold] ゴールド+2を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]隣接する固有の工学系区域（護水路、ダム、運河、近隣住区）1つにつき、古典期の都市区に [ICON_PRODUCTION] 生産力+2を与える。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]{LOC_WONDER_NAME}に隣接している場合、古典期の都市区に快適性 [ICON_AMENITIES] +2を与える。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER2_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]4タイル以内にある自身が所有する商業ハブ区域1つにつき、古典期の都市区に [ICON_GOLD] ゴールド+3を与える。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Science] 科学力+10%。[NEWLINE][NEWLINE]固有のキャンパス区域プロジェクトの学術会議へのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+3以上のキャンパス区域が必要。[NEWLINE][NEWLINE]学術会議プロジェクトは、キャンパス区域の建物からの [ICON_Science] 科学力を+15%にする。1つの都市で3回まで完了可能。3回目の完了時、キャンパス区域は [ICON_GreatScientist] 大科学者ポイント+3と専門家からの [ICON_Science] 科学力+1を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Culture] 文化+10%。[NEWLINE][NEWLINE]固有の劇場広場区域プロジェクトの大傑作の出版へのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+3以上の劇場広場区域が必要。[NEWLINE][NEWLINE]大傑作の出版プロジェクトは、 [ICON_GreatWork_Writing] 書物から得られる [ICON_Culture] 文化を+150%にする。1つの都市で3回まで完了可能。3回目の完了時、劇場広場区域は [ICON_GreatWriter] 大文筆家ポイント+2、[ICON_GreatArtist] 大芸術家ポイント+2、専門家からの [ICON_Culture] 文化+1を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Gold] ゴールド+10%。[NEWLINE][NEWLINE]固有の商業ハブ区域プロジェクトの外国貿易遠征へのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+3以上の商業ハブ区域が必要。[NEWLINE][NEWLINE]外国貿易遠征プロジェクトは、完了時に [ICON_TradeRoute] 交易ルートの容量を1増加させる。1つの都市で3回まで完了可能。3回目の完了時、商業ハブ区域は [ICON_GreatMerchant] 大商人ポイント+3と専門家からの [ICON_Gold] ゴールド+2を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]素敵なアピールのタイルに建設された際、この都市のすべての都市区に [ICON_TOURISM] 観光+2を与える。アピールが2高くなるごと（最大8まで）に、この観光ボーナスは2倍になる。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]自身の帝国におけるすべてのルネサンス期の都市区に [ICON_PRODUCTION] 生産力+2と [ICON_POWER] 快適性（電力）+1を与える。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER2_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市のすべての都市区に、その生産力 [ICON_PRODUCTION] 隣接ボーナスに等しい [ICON_GOLD] ゴールドを与える。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Science] 科学力+15%。[NEWLINE][NEWLINE]固有のキャンパス区域プロジェクトの研究助成金の支給へのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+4以上のキャンパス区域が必要。[NEWLINE][NEWLINE]研究助成金の支給プロジェクトは、完了時にランダムな2つの技術の [ICON_TechBoosted] ひらめき（エウレカ）を発動させる。1つの都市で3回まで完了 possible。3回目の完了時、キャンパス区域は [ICON_GreatScientist] 大科学者ポイント+4と専門家からの [ICON_Science] 科学力+1を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Culture] 文化+15%。[NEWLINE][NEWLINE]固有の劇場広場区域プロジェクトの観光マーケティングキャンペーンへのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+4以上の劇場広場区域が必要。[NEWLINE][NEWLINE]観光マーケティングキャンペーンプロジェクトは、完了時にこの都市のすべてのタイル改善の [ICON_Tourism] 観光を+25%にする。1つの都市で3回まで完了可能。3回目の完了時、劇場広場区域はすべての大傑作を産出する [ICON_GreatWork] 大人物ポイント+2と専門家からの [ICON_Culture] 文化+1を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE][ICON_Gold] ゴールド+15%。[NEWLINE][NEWLINE]固有の商業ハブ区域プロジェクトの新規公開株への資金提供へのアクセスを可能にする。このプロジェクトには、隣接ボーナスが少なくとも+4以上の商業ハブ区域が必要。[NEWLINE][NEWLINE]新規公開株への資金提供プロジェクトは、完了時に [ICON_Gold] ゴールド400（標準スピード時）を与え、専門区域1つにつき [ICON_Gold] ゴールド+3を与える。1つの都市で3回まで完了可能。3回目の完了時、商業ハブ区域は [ICON_GreatMerchant] 大商人ポイント+4と専門家からの [ICON_Gold] ゴールド+2を獲得する。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_SCI_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市の都市区1つにつき、労働者ユニットに対する [ICON_Production] 生産力+20%。労働者ユニットの使用回数+2。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_CUL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市のすべての都市区に +100% の [ICON_SCIENCE] 科学力隣接ボーナスを与える。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER2_GOL_DESCRIPTION" Language="ja_JP">
+			<Text>効果は建設した都市にのみ適用される。[NEWLINE][NEWLINE]この都市の都市区1つにつきアピール+1。都市の [ICON_Citizen] 人口1ごとに [ICON_PRODUCTION] 生産力+0.5。</Text>
+		</Replace>
+
+		<!-- PROJECT BUILDING DECRIPTIONS -->
+
+		<Replace Tag="LOC_BUILDING_COREX_DISABLE_INTERNAL_NAME" Language="ja_JP">
+			<Text>都市区プロジェクト</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_SCI_1_DESCRIPTION" Language="ja_JP">
+			<Text>長老の知識の記録は3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_SCI_2_DESCRIPTION" Language="ja_JP">
+			<Text>長老の知識の記録は3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_SCI_3_DESCRIPTION" Language="ja_JP">
+			<Text>長老の知識の記録は3回完了可能。(3/3)</Text>
+		</Replace>
+
+			<Replace Tag="LOC_BUILDING_COREXA_BLANK_DESCRIPTION" Language="ja_JP">
+				<Text>都市区区域プロジェクトによって完了</Text>
+			</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_1_DESCRIPTION" Language="ja_JP">
+			<Text>歴史叙事詩の記録は3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_2_DESCRIPTION" Language="ja_JP">
+			<Text>歴史叙事詩の記録は3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_3_DESCRIPTION" Language="ja_JP">
+			<Text>歴史叙事詩の記録は3回完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_CUL_1A_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_GreatWork_Writing] 書物を保管可能。歴史叙事詩の記録プロジェクトによって作成される。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_GOL_1_DESCRIPTION" Language="ja_JP">
+			<Text>商業台帳の記録は3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_GOL_2_DESCRIPTION" Language="ja_JP">
+			<Text>商業台帳の記録は3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXA_TIER1_GOL_3_DESCRIPTION" Language="ja_JP">
+			<Text>商業台帳の記録は3回完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_SCI_1_DESCRIPTION" Language="ja_JP">
+			<Text>学術会議は3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_SCI_2_DESCRIPTION" Language="ja_JP">
+			<Text>学術会議は3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_SCI_3_DESCRIPTION" Language="ja_JP">
+			<Text>学術会議は3回完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_CUL_1_DESCRIPTION" Language="ja_JP">
+			<Text>大傑作の出版は3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_CUL_2_DESCRIPTION" Language="ja_JP">
+			<Text>大傑作の出版は3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_CUL_3_DESCRIPTION" Language="ja_JP">
+			<Text>大傑作の出版は3回完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_GOL_1_DESCRIPTION" Language="ja_JP">
+			<Text>外国貿易遠征は3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_GOL_2_DESCRIPTION" Language="ja_JP">
+			<Text>外国貿易遠征は3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXB_TIER1_GOL_3_DESCRIPTION" Language="ja_JP">
+			<Text>外国貿易遠征は3回完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_SCI_1_DESCRIPTION" Language="ja_JP">
+			<Text>研究助成金の支給は3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_SCI_2_DESCRIPTION" Language="ja_JP">
+			<Text>研究助成金の支給は3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_SCI_3_DESCRIPTION" Language="ja_JP">
+			<Text>研究助成金の支給は3回完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_CUL_1_DESCRIPTION" Language="ja_JP">
+			<Text>観光マーケティングキャンペーンは3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_CUL_2_DESCRIPTION" Language="ja_JP">
+			<Text>観光マーケティングキャンペーンは3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_CUL_3_DESCRIPTION" Language="ja_JP">
+			<Text>観光マーケティングキャンペーンは3回完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_GOL_1_DESCRIPTION" Language="ja_JP">
+			<Text>新規公開株への資金提供は3回完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_GOL_2_DESCRIPTION" Language="ja_JP">
+			<Text>新規公開株への資金提供は3回完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_COREXC_TIER1_GOL_3_DESCRIPTION" Language="ja_JP">
+			<Text>新規公開株への資金提供は3回完了可能。(3/3)</Text>
+		</Replace>
+
+		<!-- UNIT NAMES -->
+
+		<Replace Tag="LOC_UNIT_RURCOM_FARMER_NAME" Language="ja_JP">
+			<Text>農民</Text>
+		</Replace>
+
+		<Replace Tag="LOC_UNIT_RURCOM_MINER_NAME" Language="ja_JP">
+			<Text>鉱夫</Text>
+		</Replace>
+
+		<Replace Tag="LOC_UNIT_RURCOM_FISHER_NAME" Language="ja_JP">
+			<Text>漁師</Text>
+		</Replace>				
+
+		<!-- UNIT DESCRIPTIONS -->
+
+		<Replace Tag="LOC_UNIT_RURCOM_FARMER_DESCRIPTION" Language="ja_JP">
+			<Text>農場、牧場地、プランテーション施設を建設できる。森や熱帯雨林などの特徴を除去できる。農民は2回使用可能。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_UNIT_RURCOM_MINER_DESCRIPTION" Language="ja_JP">
+			<Text>鉱山、採石場、製材所施設を建設できる。森や熱帯雨林などの特徴を除去できる。鉱夫は2回使用可能。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_UNIT_RURCOM_FISHER_DESCRIPTION" Language="ja_JP">
+			<Text>漁船、養殖場、キャンプ施設を建設できる。森や熱帯雨林などの特徴を除去できる。漁師は2回使用可能。</Text>
+		</Replace>				
+
+		<!-- PROJECT NAMES -->
+
+		<Replace Tag="LOC_PROJECT_COREX_HISTORIANS_1_NAME" Language="ja_JP">
+			<Text>歴史叙事詩の記録</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_RECORDS_1_NAME" Language="ja_JP">
+			<Text>商業台帳の記録</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_TEACHERS_1_NAME" Language="ja_JP">
+			<Text>長老の知識の記録</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_PUBLISHERS_1_NAME" Language="ja_JP">
+			<Text>大傑作の出版</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_TRADE_EXP_1_NAME" Language="ja_JP">
+			<Text>外国貿易遠征への資金提供</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_ACADEM_CONF_1_NAME" Language="ja_JP">
+			<Text>学術会議の開催</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_MARKETING_1_NAME" Language="ja_JP">
+			<Text>観光マーケティングキャンペーン</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_IPO_1_NAME" Language="ja_JP">
+			<Text>新規公開株への資金提供</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_RESEARCH_1_NAME" Language="ja_JP">
+			<Text>研究助成金の支給</Text>
+		</Replace>
+
+		<!-- PROJECT DESCRIPTIONS -->
+
+		<Replace Tag="LOC_PROJECT_COREX_HISTORIANS_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に都心に [ICON_GreatWork_Writing] 書物スロットを持つ歴史叙事詩の記念碑建物を置く。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_HISTORIANS_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に都心に [ICON_GreatWork_Writing] 書物スロットを持つ歴史叙事詩の記念碑建物を置く。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_HISTORIANS_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に都心に [ICON_GreatWork_Writing] 書物スロットを持つ歴史叙事詩の記念碑建物を置く。完了時に劇場広場区域の専門家から [ICON_GreatWriter] 大文筆家ポイント+2、[ICON_Culture] 文化+1。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_RECORDS_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に商業ハブ区域に [ICON_Gold] ゴールド+3を与える。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_RECORDS_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に商業ハブ区域に [ICON_Gold] ゴールド+3を与える。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_RECORDS_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に商業ハブ区域に [ICON_Gold] ゴールド+3を与える。完了時に商業ハブ区域の専門家から [ICON_GreatMerchant] 大商人ポイント+2、[ICON_Gold] ゴールド+2。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_TEACHERS_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にキャンパス区域に [ICON_Production] 生産力+2を与える。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_TEACHERS_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にキャンパス区域に [ICON_Production] 生産力+2を与える。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_TEACHERS_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にキャンパス区域に [ICON_Production] 生産力+2を与える。完了時にキャンパス区域の専門家から [ICON_GreatScientist] 大科学者ポイント+2、[ICON_Science] 科学力+1。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_PUBLISHERS_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_GreatWork_Writing] 書物から得られる [ICON_Culture] 文化を+50%にする。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_PUBLISHERS_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_GreatWork_Writing] 書物から得られる [ICON_Culture] 文化を+50%にする。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_PUBLISHERS_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_GreatWork_Writing] 書物から得られる [ICON_Culture] 文化を+50%にする。完了時に劇場広場区域の専門家から [ICON_GreatWriter] 大文筆家ポイント+2、[ICON_GreatArtist] 大芸術家ポイント+2、[ICON_Culture] 文化+1。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_TRADE_EXP_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_TradeRoute] 交易ルートの容量を1増加させる。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_TRADE_EXP_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_TradeRoute] 交易ルートの容量を1増加させる。完了時に商業ハブ区域の専門家から [ICON_GreatMerchant] 大商人ポイント+3、[ICON_Gold] ゴールド+2。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_TRADE_EXP_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_TradeRoute] 交易ルートの容量を1増加させる。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_ACADEM_CONF_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にキャンパス区域の建物から得られる [ICON_Science] 科学力を+15%にする。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_ACADEM_CONF_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にキャンパス区域の建物から得られる [ICON_Science] 科学力を+15%にする。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_ACADEM_CONF_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にキャンパス区域の建物から得られる [ICON_Science] 科学力を+15%にする。完了時にキャンパス区域の専門家から [ICON_GreatScientist] 大科学者ポイント+3、[ICON_Science] 科学力+1。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_RESEARCH_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にランダムな2つの技術の [ICON_TechBoosted] ひらめき（エウレカ）を発動させる。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_RESEARCH_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にランダムな2つの技術の [ICON_TechBoosted] ひらめき（エウレカ）を発動させる。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_RESEARCH_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にランダムな2つの技術の [ICON_TechBoosted] ひらめき（エウレカ）を発動させる。完了時にキャンパス区域の専門家から [ICON_GreatScientist] 大科学者ポイント+4、[ICON_Science] 科学力+1。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_MARKETING_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にこの都市のすべてのタイル改善の [ICON_Tourism] 観光を+25%にする。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_MARKETING_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にこの都市のすべてのタイル改善の [ICON_Tourism] 観光を+25%にする。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_MARKETING_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時にこの都市のすべてのタイル改善の [ICON_Tourism] 観光を+25%にする。完了時に劇場広場区域の専門家からすべての大傑作を産出する [ICON_GreatPerson] 大人物ポイント+2、[ICON_Culture] 文化+1。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_IPO_1_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_Gold] ゴールド400（標準スピード時）を与え、専門区域1つにつき [ICON_Gold] ゴールド+3を与える。3回まで完了可能。(1/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_IPO_2_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_Gold] ゴールド400（標準スピード時）を与え、専門区域1つにつき [ICON_Gold] ゴールド+3を与える。3回まで完了可能。(2/3)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_PROJECT_COREX_IPO_3_DESCRIPTION" Language="ja_JP">
+			<Text>完了時に [ICON_Gold] ゴールド400（標準スピード時）を与え、専門区域1つにつき [ICON_Gold] ゴールド+3を与える。完了時に商業ハブ区域の専門家から [ICON_GreatMerchant] 大商人ポイント+4、[ICON_Gold] ゴールド+2。3回まで完了可能。(3/3)</Text>
+		</Replace>
+
+		<!-- RESOURCES -->
+
+		<Replace Tag="LOC_RESOURCE_COREEX_COMPUTERS_NAME" Language="ja_JP">
+			<Text>パーソナルコンピュータ</Text>
+		</Replace>
+
+		<!-- ADJACENCY DESCRIPTIONS -->
+
+		<Replace Tag="COREXA_BREATHTAKING" Language="ja_JP">
+			<Text>最高のアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXA_CHARMING" Language="ja_JP">
+			<Text>素敵なアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXA_AVERAGE" Language="ja_JP">
+			<Text>平均的なアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXA_UNINVITING" Language="ja_JP">
+			<Text>見劣りするアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXA_DISGUSTING" Language="ja_JP">
+			<Text>最悪のアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+	
+		<Replace Tag="COREXB_BREATHTAKING" Language="ja_JP">
+			<Text>最高のアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXB_CHARMING" Language="ja_JP">
+			<Text>素敵なアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXB_AVERAGE" Language="ja_JP">
+			<Text>平均的なアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXB_UNINVITING" Language="ja_JP">
+			<Text>見劣りするアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXB_DISGUSTING" Language="ja_JP">
+			<Text>最悪のアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXC_BREATHTAKING" Language="ja_JP">
+			<Text>最高のアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXC_CHARMING" Language="ja_JP">
+			<Text>素敵なアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXC_AVERAGE" Language="ja_JP">
+			<Text>平均的なアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXC_UNINVITING" Language="ja_JP">
+			<Text>見劣りするアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="COREXC_DISGUSTING" Language="ja_JP">
+			<Text>最悪のアピールのタイルから [ICON_Housing] 住宅 +{1_num}。</Text>
+		</Replace>
+				
+		<!-- DISCTRICT ADJACENCY DESCRIPTIONS -->
+
+		<Replace Tag="LOC_COREEX_DISTRICT_PRODUCTION_1" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?区域; other?区域;} から [ICON_Production] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREEX_DISTRICT_PRODUCTION_2" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?区域; other?区域;} から [ICON_Production] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREEX_DISTRICT_PRODUCTION_3" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?区域; other?区域;} から [ICON_Production] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREEX_DISTRICT_GOLD_2" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?区域; other?区域;} から [ICON_Gold] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_CITYCENTER" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?都心; other?都心;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_CAMPUS" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?キャンパス; other?キャンパス;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_SPACE" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?宇宙船基地; other?宇宙船基地;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_HOLYSITE" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?聖地; other?聖地;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_COMMHUB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?商業ハブ; other?商業ハブ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_SUGUBA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?スグバ; other?スグバ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_THEATER" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?劇場広場; other?劇場広場;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_HARBOR" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?港; other?港;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_INDUSTRIAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?産業地帯; other?産業地帯;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_AQUEDUCT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?護水路; other?護水路;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_ACROPOLIS" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?アクロポリス; other?アクロポリス;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_BATH" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?浴場; other?浴場;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_HANSA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ハンザ; other?ハンザ;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_LAVRA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ラヴラ; other?ラヴラ;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_ROYALGOLD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?王立海軍造船所; other?王立海軍造船所;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_COTHON" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?コトン; other?コトン;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_CANAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?運河; other?運河;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_ENTERTAIMENT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?娯楽施設; other?娯楽施設;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_STREETCARNIVAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ストリートカーニバル; other?ストリートカーニバル;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_WATERPARK" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ウォーターパーク; other?ウォーターパーク;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_COPACABANA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?コパカバーナ; other?コパカバーナ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_DAM" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ダム; other?ダム;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_AERO" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?飛行場; other?飛行場;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_GOVCULT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?政府複合施設; other?政府複合施設;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_GOVSCIE" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?政府複合施設; other?政府複合施設;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_COREXA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_COREXB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONA_COREXC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_CAMPUS_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HOLYSITE_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_LAVRA_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COMMER_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_SUGUBA_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_THEATER_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_ACROPOLIS_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HARBOR_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_ROYALNAVY_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COTHON_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_FOOD 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_INDUSTRIAL_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HANSA_COREEXPANSIONA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_CITYCENTER" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?都心; other?都心;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_CAMPUS" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?キャンパス; other?キャンパス;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_HOLYSITE" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?聖地; other?聖地;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_COMMHUB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?商業ハブ; other?商業ハブ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_SUGUBA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?スグバ; other?スグバ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_THEATER" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?劇場広場; other?劇場広場;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_HARBOR" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?港; other?港;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_HARBORPROD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?港; other?港;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_INDUSTRIAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?産業地帯; other?産業地帯;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_AQUEDUCT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?護水路; other?護水路;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_ACROPOLIS" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?アクロポリス; other?アクロポリス;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_BATH" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?浴場; other?浴場;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_HANSA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ハンザ; other?ハンザ;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_LAVRA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ラヴラ; other?ラヴラ;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_ROYALGOLD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?王立海軍造船所; other?王立海軍造船所;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_ROYALPROD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?王立海軍造船所; other?王立海軍造船所;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_COTHON" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?コトン; other?コトン;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_COTHONPROD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?コトン; other?コトン;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_CANAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?運河; other?運河;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_ENTERTAIMENT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?娯楽施設; other?娯楽施設;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_STREETCARNIVAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ストリートカーニバル; other?ストリートカーニバル;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_WATERPARK" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ウォーターパーク; other?ウォーターパーク;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_COPACABANA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?コパカバーナ; other?コパカバーナ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_DAM" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ダム; other?ダム;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_GOVCULT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?政府複合施設; other?政府複合施設;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_GOVSCIE" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?政府複合施設; other?政府複合施設;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_COREXA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_COREXB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONB_COREXC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_CAMPUS_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HOLYSITE_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_LAVRA_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COMMER_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_SUGUBA_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_THEATER_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_ACROPOLIS_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HARBOR_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_ROYALNAVY_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COTHON_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_INDUSTRIAL_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HANSA_COREEXPANSIONB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_CITYCENTER" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?都心; other?都心;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_CAMPUS" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?キャンパス; other?キャンパス;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_HOLYSITE" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?聖地; other?聖地;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_COMMHUB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?商業ハブ; other?商業ハブ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_SUGUBA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?スグバ; other?スグバ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_THEATER" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?劇場広場; other?劇場広場;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_HARBOR" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?港; other?港;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_HARBORPROD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?港; other?港;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_INDUSTRIAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?産業地帯; other?産業地帯;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_AQUEDUCT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?護水路; other?護水路;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_ACROPOLIS" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?アクロポリス; other?アクロポリス;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_BATH" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?浴場; other?浴場;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_HANSA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ハンザ; other?ハンザ;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_LAVRA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ラヴラ; other?ラヴラ;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_ROYALGOLD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?王立海軍造船所; other?王立海軍造船所;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_ROYALPROD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?王立海軍造船所; other?王立海軍造船所;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_COTHON" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?コトン; other?コトン;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_COTHONPROD" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?コトン; other?コトン;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_CANAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?運河; other?運河;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_ENTERTAIMENT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?娯楽施設; other?娯楽施設;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_STREETCARNIVAL" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ストリートカーニバル; other?ストリートカーニバル;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_WATERPARK" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ウォーターパーク; other?ウォーターパーク;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_COPACABANA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?コパカバーナ; other?コパカバーナ;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_DAM" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ダム; other?ダム;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_GOVCULT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?政府複合施設; other?政府複合施設;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_GOVSCIE" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?政府複合施設; other?政府複合施設;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_COREXA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_COREXB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COREEXPANSIONC_COREXC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>		
+
+		<Replace Tag="LOC_DISTRICT_CAMPUS_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HOLYSITE_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_LAVRA_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COMMER_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_SUGUBA_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_THEATER_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_ACROPOLIS_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_CULTURE] 文化 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HARBOR_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_ROYALNAVY_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_COTHON_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_INDUSTRIAL_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_HANSA_COREEXPANSIONC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYA_HOLY_SITE" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?聖地; other?聖地;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYA_LAVRA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ラヴラ; other?ラヴラ;} から [ICON_FAITH] 信仰力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYA_SEOWON" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?書院; other?書院;} から [ICON_SCIENCE] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYA_ENCAMPMENT" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?軍事広場; other?軍事広場;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_RURALCOMMUNITYA_IKANDA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?イカンダ; other?イカンダ;} から [ICON_PRODUCTION] 生産力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_AQUADUCT_COREXA" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?古典期の都市区; other?古典期の都市区;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_AQUADUCT_COREXB" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?ルネサンス期の都市区; other?ルネサンス期の都市区;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_AQUADUCT_COREXC" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?現代の都市区; other?現代の都市区;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_DISTRICT_AQUADUCT_NEIGHBOR" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?近隣住区; other?近隣住区;} から [ICON_FOOD] 食料 +{1_num}。</Text>
+		</Replace>
+
+		<!-- RURAL COMMUNITY -->
+
+		<Replace Tag="LOC_RURCOM_TIER2_BUILDA_ADJ_FARM" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?農地; other?農地;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+		<Replace Tag="LOC_RURCOM_TIER2_BUILDA_ADJ_FISH" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?漁船; other?漁船;} から [ICON_GOLD] ゴールド +{1_num}。</Text>
+		</Replace>
+		
+		<Replace Tag="LOC_RurComA_negProd_1_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?農村コミュニティ; other?農村コミュニティ;} から [ICON_Production] 生産力 {1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_RurComA_negSci_1_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?農村コミュニティ; other?農村コミュニティ;} から [ICON_Science] 科学力 {1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_RurComA_Sci_1_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?農村コミュニティ; other?農村コミュニティ;} から [ICON_Science] 科学力 +{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_RurComA_negGold_1_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?農村コミュニティ; other?農村コミュニティ;} から [ICON_GOLD] ゴールド {1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_RurComA_negCul_1_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?農村コミュニティ; other?農村コミュニティ;} から [ICON_Culture] 文化 {1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_RurComA_negFood_1_DESCRIPTION" Language="ja_JP">
+			<Text>隣接する {1_Num : plural 1?農村コミュニティ; other?農村コミュニティ;} から [ICON_Food] 食料 {1_num}。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="9090e2c0-43bf-4b24-84b6-428c21805998">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>501</LoadOrder></Properties>
+			<File>BuildingTexts_AztecRework.sql</File>
+			<File>GovernorTexts_AztecRework.sql</File>
+			<File>ImprovementText_AztecRework.sql</File>
+			<File>ReplacementTexts_AztecRework.sql</File>
+		</UpdateText>
+	
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>501</LoadOrder></Properties>
+			<File>BuildingTexts_AztecRework.sql</File>
+			<File>GovernorTexts_AztecRework.sql</File>
+			<File>ImprovementText_AztecRework.sql</File>
+			<File>ReplacementTexts_AztecRework.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

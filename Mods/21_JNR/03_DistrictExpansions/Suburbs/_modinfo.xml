@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="cc42ab93-1a06-4095-b0a4-64ca2aab241a">
+	<ActionCriteria>
+		<Criteria id="UC">
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_PSY">
+			<ModInUse>dbcb84a8-dc88-4732-a2e7-60747d263a76</ModInUse>
+			<!-- Progressive Specialist Yields -->
+			<ModInUse inverse="1">236af578-08bc-4278-ab57-c700ab3e1457</ModInUse>
+			<!-- Golden Age -->
+			<ModInUse inverse="1">66add898-b3bb-4bd9-98a2-805d37f0da2e</ModInUse>
+			<!-- Harmony in Diversity - UC Patch -->
+		</Criteria>
+		<Criteria id="MOD_LCP_Trade">
+			<ModInUse>46b3efa3-258c-446b-a56b-145d7fe7f45e</ModInUse>
+			<!-- Leugi's Caravans & Pilgrims: Domestic Trade Bonuses -->
+		</Criteria>
+	</ActionCriteria>
+	<FrontEndActions />
+	<InGameActions>
+		<DoNothing id="JP_DE_Suburbs_InGameActions_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Sub_TextBase" />
+			<Exclude mod_id="cfa0509d-ffb5-4e66-92e7-11a7a6d38ec8" action_id="UC_Sub_TextModSupport_LCP_Trade" />
+		</DoNothing>
+		<UpdateText id="JP_DE_Suburbs_InGameActions_TextBase" criteria="UC">
+			<Properties>
+				<LoadOrder>320</LoadOrder>
+			</Properties>
+			<File>UC_NBH_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="JP_DE_Suburbs_InGameActions_TextModSupport_LCP_Trade" criteria="MOD_LCP_Trade">
+			<Properties>
+				<LoadOrder>10320</LoadOrder>
+			</Properties>
+			<File>UC_NBH_Text_LCP.sql</File>
+		</UpdateText>
+	</InGameActions>
+</Mod>

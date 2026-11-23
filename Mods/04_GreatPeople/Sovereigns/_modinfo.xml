@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="b820e109-c326-7375-b44f-1635a8bedbe5">
+	<ActionCriteria>	
+		<Criteria id="Alhambra_Sovereign">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>PlatiAlhambraRework</ConfigurationId>
+				<Value>1</Value>
+			</ConfigurationValueMatches>
+		</Criteria>
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- JP Translation Disabler -->
+		<DoNothing id="GP_JP_Translation_Config_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="67e09d61-e75a-4ae2-9b18-07c09ca1c9a7" action_id="Sovereign_Config_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<File>GreatSovereigns_Config_Text.xml</File>
+			<File>Alhambra_Config_Text.xml</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="ALHAMBRA_REWORK_UpdateText" criteria="Alhambra_Sovereign">
+			<Properties><LoadOrder>900</LoadOrder></Properties>
+			<File>Alhambra_Texts.sql</File>
+		</UpdateText>
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>900</LoadOrder></Properties>
+			<File>GreatSovereigns_Localisation.xml</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

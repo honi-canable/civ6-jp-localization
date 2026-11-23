@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="9388ec5d-e6c3-4314-95d4-ffa47046947d">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+		
+		<!-- JP Translation Disabler -->
+			<DoNothing id="6T_JP_Translation_Config_Disabler">
+				<Properties><LoadOrder>-1</LoadOrder></Properties>
+				<Exclude mod_id="a64cb923-ce1d-40bc-8e50-89ce0cecad9b" action_id="Eras_Config_Text"/> <!-- Extended Eras -->
+				<Exclude mod_id="8bb06e4e-ce63-4ee2-8c72-c8edd49b9d50" action_id="Eras_Config_Text"/> <!-- Extended Eras -->
+			</DoNothing>
+		<!-- end -->
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10000</LoadOrder></Properties>
+			<File>Localisation.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+			<DoNothing id="6T_JP_Translation_Config_Disabler">
+				<Properties><LoadOrder>-1</LoadOrder></Properties>
+				<Exclude mod_id="a64cb923-ce1d-40bc-8e50-89ce0cecad9b" action_id="Eras_Text"/>
+				<Exclude mod_id="8bb06e4e-ce63-4ee2-8c72-c8edd49b9d50" action_id="Eras_Text"/>
+			</DoNothing>
+		<!-- end -->
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10000</LoadOrder></Properties>
+			<File>Localisation_In_Game.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

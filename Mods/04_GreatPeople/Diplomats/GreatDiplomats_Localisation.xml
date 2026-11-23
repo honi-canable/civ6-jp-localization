@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text -->
+<!-- Author: Plati -->
+<GameData>
+	<LocalizedText>
+		<!-- Core -->
+		<Replace tag="LOC_UNIT_GREAT_GreatDiplomats_NAME" Language="ja_JP">
+			<Text>大外交官</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_CLASS_GreatDiplomats_NAME" Language="ja_JP">
+			<Text>大外交官</Text>
+		</Replace>
+		<Replace tag="LOC_UNIT_GREAT_GreatDiplomats_DESCRIPTION" Language="ja_JP">
+			<Text>偉大な外交官とは、力の均衡を保ち、安定を維持し、国際関係の複雑な網の目を正確かつ機転を利かせて操る達人である。先見の明と交渉術によって世界を再構築した歴史上の人物に代表されるように、同盟関係を構築し、紛争を管理し、あらゆる決定の波及効果を見極めることに長けている。政治力学への深い理解に裏打ちされた外交官は、利害の対立を調停し、争いの絶えない状況を均衡へと導く能力を備えている。武力よりも外交、イデオロギーよりもプラグマティズムを重視し、激動の時代を経て変革的な合意を作り上げた人々の仕事に見られるように、彼らの業績は平和と秩序のための永続的な枠組みの創造にあることが多い。</Text>
+		</Replace>
+		<!-- People -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_FIRST_NAME" Language="ja_JP">
+			<Text>クレメンス・フォン・メッテルニヒ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_DIP_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+200。どの文明とも戦争状態にない場合、追加の [ICON_Favor] 外交的支持+300。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_SECOND_NAME" Language="ja_JP">
+			<Text>ジャン・モネ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SECOND_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_LUGARD_NAME" Language="ja_JP">
+			<Text>フレデリック・ルガード</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_LUGARD_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+250。[ICON_Capital] 首都があるのとは違う大陸で占領した都市1つにつき [ICON_Envoy] 代表団+1。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_POPE_LEO_NAME" Language="ja_JP">
+			<Text>レオ1世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_POPE_LEO_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+50。他の文明から受け取った使節または大使館1つにつき [ICON_Faith] 信仰力+2。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_ARISTIDES_NAME" Language="ja_JP">
+			<Text>アリステイデス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ARISTIDES_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+50。同盟からの [ICON_Favor] 外交的支持+20%。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_PHILIP_OF_MACEDON_NAME" Language="ja_JP">
+			<Text>フェリペ2世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PHILIP_OF_MACEDON_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+50。レベルアップを1つ持つヘタイロイユニットが瞬時に完成する。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_RICHELIEU_NAME" Language="ja_JP">
+			<Text>枢機卿リシュリュー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RICHELIEU_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+150。戦争中、政府の軍事政策カード1つにつき毎ターン [ICON_FAVOR] 外交的支持+1。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_PETRUS_NAME" Language="ja_JP">
+			<Text>ペトロス・パトリキオス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PETRUS_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+100。[ICON_Governor] 総督の称号を1つ獲得するか、新たな [ICON_Governor] 総督を1名採用する。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_HIAWATHA_NAME" Language="ja_JP">
+			<Text>ハイアワサ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_HIAWATHA_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+100。 有効な同盟1つにつき陸上軍事ユニットの [ICON_Strength] 戦闘力+1。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HIAWATHA_BONUS_NAME" Language="ja_JP">
+			<Text>ハイアワサの業績</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HIAWATHA_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>有効な同盟1つにつき [ICON_Strength] 戦闘力+1。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HIAWATHA_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>有効な同盟1つにつき [ICON_Strength] 戦闘力+1。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_PHILIP_THE_FAIR_NAME" Language="ja_JP">
+			<Text>端麗王フィリップ4世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PHILIP_THE_FAIR_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+100。この都市の中世の{LOC_WONDER_NAME}1つにつき [ICON_Envoy] 代表団+1。</Text>
+		</Replace>
+		
+		<!-- SCRAPPED DUE TO FITTING POORLY WITH THE REST - AVAILABLE IN GAME FILES -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_SIGISMUND_NAME" Language="ja_JP">
+			<Text>ジギスムント・フォン・ヘルベルシュタイン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SIGISMUND_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+150。1タイル以内のツンドラタイル1つにつき [ICON_Culture] 文化力+80。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_GYULA_NAME" Language="ja_JP">
+			<Text>アンドラーシ・ジュラ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_GYULA_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+200。自分が発生させる [ICON_STAT_GRIEVANCE] 不平が75%低下する。他のプレイヤーが自分に対して抱く [ICON_STAT_GRIEVANCE] 不平も75%低下する。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GYULA_BONUS_NAME" Language="ja_JP">
+			<Text>アンドラーシの業績</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GYULA_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>有効な最大の同盟のレベルごとに [ICON_Strength] 戦闘力+1 (最大+3)。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GYULA_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>有効な最大の同盟のレベルごとに [ICON_Strength] 戦闘力+1。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_AL_MANSUR_NAME" Language="ja_JP">
+			<Text>アフマド・マンスール・ザハビー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_AL_MANSUR_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+150。現在訓練可能な最新の陸上戦闘ユニット2体が瞬時に完成する。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_BENJAMIN_NAME" Language="ja_JP">
+			<Text>ベンジャミン・フランクリン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BENJAMIN_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+150。外交政策スロット+1。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_KITAJOZA_NAME" Language="ja_JP">
+			<Text>李鸿章</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_KITAJOZA_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+250。レベル3の [ICON_PlatiAlliance] 同盟が有効な場合、ランダムな技術を1つ解除する。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_JOHN_HAY_NAME" Language="ja_JP">
+			<Text>ジョン・ミルトン・ヘイ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_JOHN_HAY_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+250。{LOC_WONDER_NAME}の建設に対して [ICON_Production] 生産力+400 (レベル3の [ICON_PlatiAlliance] 同盟が有効な場合は2倍。)</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_ITO_NAME" Language="ja_JP">
+			<Text>伊藤博文</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ITO_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Favor] 外交的支持+250。有効な [ICON_PlatiAlliance] 同盟1つにつき海洋ユニットの [ICON_Strength] 戦闘力+2。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_ABILITY_ITO_BONUS_NAME" Language="ja_JP">
+			<Text>伊藤博文</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_ITO_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>有効な [ICON_PlatiAlliance] 同盟1つにつき [ICON_Strength] 戦闘力+2。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_WILLY_NAME" Language="ja_JP">
+			<Text>ヴィリー・ブラント</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_WILLY_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_KOFI_NAME" Language="ja_JP">
+			<Text>コフィー・アナン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_KOFI_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+2。</Text>
+		</Replace>
+		
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DIPLOMAT_ZHOU_NAME" Language="ja_JP">
+			<Text>周恩來</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ZHOU_DIPLOMAT_ACTIVE" Language="ja_JP">
+			<Text>[ICON_InfluencePerTurn] 影響力ポイント+100%。</Text>
+		</Replace>
+		
+		<!-- POLICIES -->
+		<Replace Tag="LOC_POLICY_DIPLOMATS_NAME" Language="ja_JP">
+			<Text>盛宴</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_DIPLOMATS_DESCRIPTION" Language="ja_JP">
+			<Text>ターンごとに [ICON_GreatDiplomats] 大外交官ポイント+2。</Text>
+		</Replace>
+		
+	</LocalizedText>
+</GameData>

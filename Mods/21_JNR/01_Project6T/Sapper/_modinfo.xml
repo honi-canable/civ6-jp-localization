@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="e9c77c6d-5c14-4cc0-8246-7d178d2f5a0d">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>17000</LoadOrder></Properties>
+			<File>MC_Sappers_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

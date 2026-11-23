@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+
+	<Replace tag="LOC_SUMUS_MAGNUS_PEACE_VISIONARIES_NAME" Language="ja_JP">
+		<Text>Sumus Magnus: 平和の先見者</Text>
+	</Replace>
+	<Replace tag="LOC_SUMUS_MAGNUS_PEACE_VISIONARIES_DESC" Language="ja_JP">
+		<Text>[ICON_GREATWORK_WRITING] 傑作 (書物) の代わりに「外交による勝利」ポイント+1を与える5人の大著述家を追加する。これにより外交による勝利の達成は容易になるが、後の時代の大著述家のコストが増加する。</Text>
+	</Replace>
+	<Replace tag="LOC_SUMUS_MAGNUS_UNIQUE_IMPROV_NAME" Language="ja_JP">
+		<Text>Sumus Magnus: 文明固有能力の解除</Text>
+	</Replace>
+	<Replace tag="LOC_SUMUS_MAGNUS_UNIQUE_IMPROV_DESC" Language="ja_JP">
+		<Text>文明固有の改善やユニットを解除する数人の偉人を追加。[NEWLINE][NEWLINE]地形改善：オランダのポルダー (ヤン・アドリアーンスゾーン・レーフワーテル)、フランスのシャトー (フィリべール・ド・ロルム)、スペインの伝道所 (クリストファー・クラヴィウス)。[NEWLINE]ユニット：スウェーデンのカロライン (カール12世)、オスマンのバルバリア海賊 (バルバロス・ハイレッディン)、ポーランドのウイングフッサー (スタニスワフ・ジュウキェフスキ)。</Text>
+	</Replace>
+	<Replace tag="LOC_SUMUS_MAGNUS_REMOVE_UNIMPRESSIVES_NAME" Language="ja_JP">
+		<Text>Sumus Magnus: いくつかの偉人を除去</Text>
+	</Replace>
+	<Replace tag="LOC_SUMUS_MAGNUS_REMOVE_UNIMPRESSIVES_DESC" Language="ja_JP">
+		<Text>ベースゲームの偉人のうち、印象に残らないボーナスを持つ数人を削除する。[NEWLINE][NEWLINE]大商人としては、いくらかのゴールドや、使節のようなちょっとしたボーナスを与えるだけの人たち。大将軍や大提督では、武僧のような期待外れのユニットを与える人たち。大技術者の場合は、ちょっとした住居や快適性のボーナスを与える人たち。それ以外の偉人には手をつけない。[NEWLINE][NEWLINE]後世の大将軍、大商人、大提督、大技術者の採用に苦労している方におすすめ。</Text>
+	</Replace>
+
+  </LocalizedText>
+</GameData>

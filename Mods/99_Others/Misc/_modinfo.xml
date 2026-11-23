@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateDatabase id="Misc">
+			<Properties><LoadOrder>300</LoadOrder></Properties>
+			<File>Misc.sql</File>
+		</UpdateDatabase>
+
+		<!-- UI -->
+		<UpdateText id="Others_UI_Text">
+			<Properties><LoadOrder>15000</LoadOrder></Properties>
+			<File>UI.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

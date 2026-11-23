@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="8b858b76-6a79-4a30-a388-2316c4fbf496">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="Suk_Egypt_Text">
+			<File>Suk_EgyptRework_Localisation.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="Suk_Egypt_Text">
+			<File>Suk_EgyptRework_Localisation.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

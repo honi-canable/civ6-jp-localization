@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- POLICIES -->
+
+			<!-- CITY PATRON GODDESS -->
+
+				<Replace Tag="LOC_BELIEF_CITY_PATRON_GODDESS_DESCRIPTION" Language="ja_JP">
+					<Text>都市における最初の都市区区域に対する [ICON_Production] 生産力+25%。</Text>
+				</Replace>
+
+			<!-- GOD OF THE SEA -->
+
+				<Replace Tag="LOC_BELIEF_GOD_OF_THE_SEA_DESCRIPTION" Language="ja_JP">
+					<Text>漁船および漁村区域から [ICON_Production] 生産力+1。</Text>
+				</Replace>
+
+			<!-- RELIGIOUS IDOLS -->
+
+				<Replace Tag="LOC_BELIEF_RELIGIOUS_IDOLS_DESCRIPTION" Language="ja_JP">
+					<Text>採掘入植地区域に隣接する鉱山から [ICON_Faith] 信仰力+1。</Text>
+				</Replace>
+
+			<!-- STEWARDSHIP -->
+
+				<Replace Tag="LOC_BELIEF_STEWARDSHIP_EXPANSION2_DESCRIPTION" Language="ja_JP">
+					<Text>この宗教を信仰している都市の農村コミュニティ区域1つにつき [ICON_SCIENCE] 科学力+1。</Text>
+				</Replace>				
+
+			<!-- LAY MINISTER -->
+
+				<Replace Tag="LOC_BELIEF_LAY_MINISTRY_EXPANSION2_DESCRIPTION" Language="ja_JP">
+					<Text>この宗教を信仰している都市の農村コミュニティ区域1つにつき [ICON_CULTURE] 文化+1。</Text>
+				</Replace>				
+
+	</LocalizedText>
+</GameData>

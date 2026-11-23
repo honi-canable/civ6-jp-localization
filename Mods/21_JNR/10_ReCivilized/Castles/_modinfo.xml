@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="cbfe265b-c9d9-47b8-ae93-5645303dc3e5">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>MC_Castles_Text.sql</File>
+		</UpdateText>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="RC_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="11e19541-cc61-4edf-a7e5-67a1b417b968" action_id="Castles_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>MC_Castles_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

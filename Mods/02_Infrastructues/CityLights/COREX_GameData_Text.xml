@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- Hard Mode Descriptions -->
+
+	<Replace Tag="LOC_CL_HEADER_INTERNAL_NAME" Language="ja_JP">
+		<Text>[COLOR:ResGoldLabelCS]CITY LIGHTS: 設定[ENDCOLOR]</Text>
+	</Replace>
+
+	<Replace Tag="LOC_CL_HEADER_INTERNAL_DESCRIPTION" Language="ja_JP">
+		<Text></Text>
+	</Replace>	
+
+		<Replace Tag="LOC_CL_COST_DIFFICULTY_LEVEL_NAME" Language="ja_JP">
+			<Text>管理難易度</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_COST_DIFFICULTY_LEVEL_DESCRIPTION" Language="ja_JP">
+				<Text>City Lightsにおける新しい区域の快適性 [ICON_AMENITIES] と維持費 [ICON_Gold] のコストを設定する</Text>
+			</Replace>	
+
+		<Replace Tag="LOC_CL_DIFFICULTY_LVL_1_NAME" Language="ja_JP">
+			<Text>イージー</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_DIFFICULTY_LVL_1_DESCRIPTION" Language="ja_JP">
+				<Text>都市区域の快適性 [ICON_AMENITIES] と維持費 [ICON_Gold] のコストが低下する。都市区区域は基本タイル改善にペナルティを提供しない。よりゆったりとしたゲームを求めるプレイヤーに最適。</Text>
+			</Replace>
+
+		<Replace Tag="LOC_CL_DIFFICULTY_LVL_2_NAME" Language="ja_JP">
+			<Text>ミディアム</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_DIFFICULTY_LVL_2_DESCRIPTION" Language="ja_JP">
+				<Text>都市区域の快適性 [ICON_AMENITIES] と維持費 [ICON_Gold] のコストがデフォルトになる。バランスと戦略がうまく融合した設定。</Text>
+			</Replace>
+
+		<Replace Tag="LOC_CL_DIFFICULTY_LVL_3_NAME" Language="ja_JP">
+			<Text>ハード</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_DIFFICULTY_LVL_3_DESCRIPTION" Language="ja_JP">
+				<Text>都市区域の快適性 [ICON_AMENITIES] と維持費 [ICON_Gold] のコストが上昇する。都市区区域は専門区域として扱われ、人口を必要とする。さらなる管理の挑戦を求めるプレイヤーに最適</Text>
+			</Replace>
+
+		<Replace Tag="LOC_CL_INCLUDE_CIV_CHANGES_NAME" Language="ja_JP">
+			<Text>文明の統合</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_INCLUDE_CIV_CHANGES_DESCRIPTION" Language="ja_JP">
+				<Text>City Lightsにおける文明固有の要素を設定する。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_CL_CIV_CHANGES_LVL_1_NAME" Language="ja_JP">
+					<Text>なし</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_CIV_CHANGES_LVL_1_DESCRIPTION" Language="ja_JP">
+						<Text>文明固有の変更を一切含めない。</Text>
+					</Replace>
+
+				<Replace Tag="LOC_CL_CIV_CHANGES_LVL_2_NAME" Language="ja_JP">
+					<Text>最小限</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_CIV_CHANGES_LVL_2_DESCRIPTION" Language="ja_JP">
+						<Text>文明固有の新しい追加要素のみを含める。既存の文明の能力には変更を加えない。</Text>
+					</Replace>
+
+				<Replace Tag="LOC_CL_CIV_CHANGES_LVL_3_NAME" Language="ja_JP">
+					<Text>完全</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_CIV_CHANGES_LVL_3_DESCRIPTION" Language="ja_JP">
+						<Text>完全なCity Lightsの統合とバランス調整のため、文明固有の新しい追加要素と、基本文明能力への変更も含める。</Text>
+					</Replace>
+
+		<Replace Tag="LOC_CL_INCLUDE_GOV_CHANGES_NAME" Language="ja_JP">
+			<Text>総督の統合</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_INCLUDE_GOV_CHANGES_DESCRIPTION" Language="ja_JP">
+				<Text>City Lightsにおける総督固有の要素を設定する。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_CL_GOV_CHANGES_LVL_1_NAME" Language="ja_JP">
+					<Text>なし</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_GOV_CHANGES_LVL_1_DESCRIPTION" Language="ja_JP">
+						<Text>総督の能力変更を含めない。</Text>
+					</Replace>
+
+				<Replace Tag="LOC_CL_GOV_CHANGES_LVL_2_NAME" Language="ja_JP">
+					<Text>完全</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_GOV_CHANGES_LVL_2_DESCRIPTION" Language="ja_JP">
+						<Text>完全なCity Lightsの統合とバランス調整のため、総督固有の新しい追加要素と、基本総督能力への変更も含める。</Text>
+					</Replace>
+
+		<Replace Tag="LOC_CL_INCLUDE_IMP_CHANGES_NAME" Language="ja_JP">
+			<Text>改善の統合</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_INCLUDE_IMP_CHANGES_DESCRIPTION" Language="ja_JP">
+				<Text>City Lightsにおける新しい改善固有の要素を設定する。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_CL_IMP_CHANGES_LVL_1_NAME" Language="ja_JP">
+					<Text>なし</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_IMP_CHANGES_LVL_1_DESCRIPTION" Language="ja_JP">
+						<Text>技術ツリー、または区域の建造物によってアンロックされる新しい改善を一切含めない。</Text>
+					</Replace>
+
+				<Replace Tag="LOC_CL_IMP_CHANGES_LVL_2_NAME" Language="ja_JP">
+					<Text>完全</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_IMP_CHANGES_LVL_2_DESCRIPTION" Language="ja_JP">
+						<Text>技術ツリーおよび区域の建造物によってアンロックされる、すべての新しい追加改善を含める。</Text>
+					</Replace>					
+
+		<Replace Tag="LOC_CL_INCLUDE_POLICY_CHANGES_NAME" Language="ja_JP">
+			<Text>政策の統合</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_INCLUDE_POLICY_CHANGES_DESCRIPTION" Language="ja_JP">
+				<Text>City Lightsにおける新しい政策固有の要素を設定する。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_CL_POLICY_CHANGES_LVL_1_NAME" Language="ja_JP">
+					<Text>なし</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_POLICY_CHANGES_LVL_1_DESCRIPTION" Language="ja_JP">
+						<Text>新しい政策、または既存の政策への変更を一切含めない。</Text>
+					</Replace>
+
+				<Replace Tag="LOC_CL_POLICY_CHANGES_LVL_2_NAME" Language="ja_JP">
+					<Text>最小限</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_POLICY_CHANGES_LVL_2_DESCRIPTION" Language="ja_JP">
+						<Text>新しい政策のみを含め、既存の政策には変更を加えない。</Text>
+					</Replace>	
+
+				<Replace Tag="LOC_CL_POLICY_CHANGES_LVL_3_NAME" Language="ja_JP">
+					<Text>完全</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_POLICY_CHANGES_LVL_3_DESCRIPTION" Language="ja_JP">
+						<Text>すべての新しい追加政策と、一部の既存の政策への変更も含める。</Text>
+					</Replace>	
+
+		<Replace Tag="LOC_CL_INCLUDE_WONDER_CHANGES_NAME" Language="ja_JP">
+			<Text>{LOC_WONDER_NAME}の統合</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_INCLUDE_WONDER_CHANGES_DESCRIPTION" Language="ja_JP">
+				<Text>City Lightsにおける新しい{LOC_WONDER_NAME}固有の要素を設定する。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_CL_WONDER_CHANGES_LVL_1_NAME" Language="ja_JP">
+					<Text>なし</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_WONDER_CHANGES_LVL_1_DESCRIPTION" Language="ja_JP">
+						<Text>既存の{LOC_WONDER_NAME}への変更を含めない。</Text>
+					</Replace>
+
+				<Replace Tag="LOC_CL_WONDER_CHANGES_LVL_2_NAME" Language="ja_JP">
+					<Text>完全</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_WONDER_CHANGES_LVL_2_DESCRIPTION" Language="ja_JP">
+						<Text>一部の既存の{LOC_WONDER_NAME}への変更を含める。</Text>
+					</Replace>	
+
+		<Replace Tag="LOC_CL_INCLUDE_RELIGION_CHANGES_NAME" Language="ja_JP">
+			<Text>宗教の統合</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_INCLUDE_RELIGION_CHANGES_DESCRIPTION" Language="ja_JP">
+				<Text>City Lightsにおける新しい宗教固有の要素を設定する。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_CL_RELIGION_CHANGES_LVL_1_NAME" Language="ja_JP">
+					<Text>なし</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_RELIGION_CHANGES_LVL_1_DESCRIPTION" Language="ja_JP">
+						<Text>既存の宗教の信仰の証への変更を含めない。</Text>
+					</Replace>
+
+				<Replace Tag="LOC_CL_RELIGION_CHANGES_LVL_2_NAME" Language="ja_JP">
+					<Text>完全</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_RELIGION_CHANGES_LVL_2_DESCRIPTION" Language="ja_JP">
+						<Text>一部の既存の宗教の信仰の証への変更を含める。</Text>
+					</Replace>											
+
+		<Replace Tag="LOC_CL_GAME_MODE_NAME" Language="ja_JP">
+			<Text>ゲームモード</Text>
+		</Replace>
+
+			<Replace Tag="LOC_CL_GAME_MODE_DESCRIPTION" Language="ja_JP">
+				<Text>City Lightsをプレイするゲームモードを選択する。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_CL_GAME_MODE_LVL_1_NAME" Language="ja_JP">
+					<Text>シングルプレイヤー</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_GAME_MODE_LVL_1_DESCRIPTION" Language="ja_JP">
+						<Text>このモードでプレイする場合、変更は加えられない。</Text>
+					</Replace>
+
+				<Replace Tag="LOC_CL_GAME_MODE_LVL_2_NAME" Language="ja_JP">
+					<Text>マルチプレイヤー</Text>
+				</Replace>
+
+					<Replace Tag="LOC_CL_GAME_MODE_LVL_2_DESCRIPTION" Language="ja_JP">
+						<Text>より良いマルチプレイヤーサポートのための軽微な変更を含める</Text>
+					</Replace>		
+
+	<Replace Tag="LOC_CL_FOOTER_INTERNAL_NAME" Language="ja_JP">
+		<Text>[COLOR:ResGoldLabelCS]CITY LIGHTS: 設定[ENDCOLOR]</Text>
+	</Replace>
+
+	<Replace Tag="LOC_CL_FOOTER_INTERNAL_DESCRIPTION" Language="ja_JP">
+		<Text></Text>
+	</Replace>	
+
+	</LocalizedText>
+</GameData>

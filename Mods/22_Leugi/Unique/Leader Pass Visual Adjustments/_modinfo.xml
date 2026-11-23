@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="a5a06eb2-2406-49df-a422-1075460f7585">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10001</LoadOrder></Properties>
+			<File>LijiaPedias_Texts.sql</File>
+		</UpdateText>
+		
+	</InGameActions>
+</Mod>

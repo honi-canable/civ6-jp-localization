@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_CROESUS_NAME" Language="ja_JP">
+			<Text>クロイソス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_CROESUS_ACTIVE" Language="ja_JP">
+			<Text>現在の資金を2倍にする。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_APOLLODRO_NAME" Language="ja_JP">
+			<Text>ダマスカスのアポロドーロス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_APOLLODRO_ACTIVE" Language="ja_JP">
+			<Text>この都市の区域1つにつき [ICON_Production] 生産力+1、[ICON_Culture] 文化力+1。</Text>
+		</Replace>
+
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ARAGONESE_NAME" Language="ja_JP">
+			<Text>ルジェ・ダ・ラウリーア</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_ARAGONESE_ADMIRAL_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>未使用の [ICON_Movement] 移動力1ポイントにつき [ICON_Strength] 戦闘力+1。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_CONSULATE_OF_SEA_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>未使用の [ICON_Movement] 移動力1ポイントにつき [ICON_Strength] 戦闘力+1。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_CONSULATE_OF_SEA_BONUS_NAME" Language="ja_JP">
+			<Text>Consulate of Sea</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ARAGONESE_ACTIVE" Language="ja_JP">
+			<Text>近接海洋ユニットは、未使用の [ICON_Movement] 移動力1ポイントにつき [ICON_Strength] 戦闘力+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_JAN_ZIZKA_NAME" Language="ja_JP">
+			<Text>ヤン・ジシュカ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_JAN_ZIZKA_ACTIVE" Language="ja_JP">
+			<Text>陸上ユニットは、自分より基本戦闘力が高いユニットに対して [ICON_Strength] 戦闘力+4。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_JAN_ZIZKA_PASSIVE" Language="ja_JP">
+			<Text>2タイル以内にいる中世とルネサンス時代の近接戦闘陸上ユニットは、対長距離攻撃防御時、[ICON_Strength] 戦闘力+10。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_JAN_ZIZKA_NAME" Language="ja_JP">
+			<Text>ウォーワゴン</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_JAN_ZIZKA_DESCRIPTION" Language="ja_JP">
+			<Text>近接戦闘陸上ユニットは、対長距離攻撃防御時、[ICON_Strength] 戦闘力+10。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_JAN_ZIZKA_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>近接戦闘陸上ユニットは、対長距離攻撃防御時、[ICON_Strength] 戦闘力+10。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HUSSITE_LEGACY_NAME" Language="ja_JP">
+			<Text>フス戦争の教訓</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HUSSITE_LEGACY_DESCRIPTION" Language="ja_JP">
+			<Text>自分より基本戦闘力が高いユニットに対して [ICON_Strength] 戦闘力+4。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_HUSSITE_LEGACY_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>自分より基本戦闘力が高いユニットに対して [ICON_Strength] 戦闘力+4。</Text>
+		</Replace>
+
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FRANKLIN_NAME" Language="ja_JP">
+			<Text>ユリシーズ・グラント</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FRANKLIN_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SAKHAROV_NAME" Language="ja_JP">
+			<Text>アンドレイ・サハロフ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SAKHAROV_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。原子力時代または情報時代の1つのランダムな技術に対して [ICON_TechBoosted] ひらめきを発動する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FARADAY_NAME" Language="ja_JP">
+			<Text>マイケル・ファラデー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FARADAY_ACTIVE" Language="ja_JP">
+			<Text>この都市にターン毎の [ICON_Power] 電力+2。産業時代の1つのランダムな技術に対して [ICON_TechBoosted] ひらめきを発動する。([ICON_Charges] 使用回数2)</Text>
+		</Replace>
+
+		<!-- -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_TUSI_NAME" Language="ja_JP">
+			<Text>三浦按針</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_TUSI_ACTIVE" Language="ja_JP">
+			<Text>外交政策スロット+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_UNGERN_NAME" Language="ja_JP">
+			<Text>ロマン・フォン・ウンゲルン＝シュテルンベルクン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_UNGERN_ACTIVE" Language="ja_JP">
+			<Text>5体のケシクユニットが瞬時に完成する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_GAJAH_NAME" Language="ja_JP">
+			<Text>ガジャ・マダ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_GAJAH_PASSIVE" Language="ja_JP">
+			<Text>2タイル以内にいる中世およびルネサンス時代の陸上ユニットは、乗船中の [ICON_Strength] 戦闘力+10。さらに、乗船時と下船時に追加の [ICON_Movement] 移動コストがかからなくなる。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GAJAH_MADA_COMBAT_NAME" Language="ja_JP">
+			<Text>Jirnnodhara</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GAJAH_MADA_COMBAT_DESCRIPTION" Language="ja_JP">
+			<Text>乗船中の [ICON_Strength] 戦闘力+10 (ガジャ・マダ)。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GAJAH_MADA_COMBAT_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>乗船中の [ICON_Strength] 戦闘力+10。乗船と下船に追加移動コストを必要としなくなる。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GAJAH_MADA_DISEMBARK_DESCRIPTION" Language="ja_JP">
+			<Text>乗船と下船に追加移動コストを必要としなくなる (ガジャ・マダ)。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_GAJAH_ACTIVE" Language="ja_JP">
+			<Text>[ICON_RESOURCE_PEPPER] 胡椒+1。この都市が占領した都市であれば、さらに [ICON_RESOURCE_NUTMEG] ナツメグ+1。胡椒とナツメグは特別に生産される高級資源で、 [ICON_Amenities] 快適性+4をもたらす。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_FABERGE_NAME" Language="ja_JP">
+			<Text>ピーター・カール・ファベルジェ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_FABERGE_ACTIVE" Language="ja_JP">
+			<Text>[ICON_RESOURCE_EGG] ファベルジェの卵+2。ファベルジェの卵は特別に生産される高級資源で、 [ICON_Amenities] 快適性+5をもたらす。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_REX_NAME" Language="ja_JP">
+			<Text>カール12世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_REX_ACTIVE" Language="ja_JP">
+			<Text>カロラインの訓練が可能になる。(技術「鋳造」が必要)</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_REX_NAME" Language="ja_JP">
+			<Text>カロルス・レックス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_REX_PASSIVE" Language="ja_JP">
+			<Text>2タイル以内にいるルネサンスおよび産業時代の陸上ユニットは、未使用の [ICON_Movement] 移動力1ポイントにつき [ICON_Strength] 戦闘力+3。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_REX_DESCRIPTION" Language="ja_JP">
+			<Text>未使用の [ICON_Movement] 移動力1ポイントにつき [ICON_Strength] 戦闘力+3。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_REX_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>未使用の [ICON_Movement] 移動力1ポイントにつき [ICON_Strength] 戦闘力+3。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_AFANASIY_NAME" Language="ja_JP">
+			<Text>アファナーシー・ニキーチン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_AFANASIY_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Capital] 首都にこのタイルにある高級資源と同じものを1つ無料でもたらす。([ICON_Charges] 使用回数2)</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_AFANASIY_ALTERNATIVE_ACTIVE" Language="ja_JP">
+			<Text>この都市の異なる [ICON_District] 区域1つにつき [ICON_Gold] ゴールド+100。自文明の首都があるのとは別の大陸のタイルでなければならない。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_LAWRENCE_NAME" Language="ja_JP">
+			<Text>アラビアのロレンス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_LAWRENCE_ACTIVE" Language="ja_JP">
+			<Text>都市を解放してから10ターンの間、すべての都市の [ICON_Culture] 文化力+20%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_CECIL_NAME" Language="ja_JP">
+			<Text>セシル・ローズ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_CECIL_ACTIVE" Language="ja_JP">
+			<Text>レッドコートユニットが瞬時に完成する。最初の [ICON_Capital] 首都があるのとは違う大陸に存在し、なおかつ[ICON_Governor] 総督がいるすべての自国都市の [ICON_Gold] ゴールド+20%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_URBAN_NAME" Language="ja_JP">
+			<Text>ウルバン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_URBAN_ACTIVE" Language="ja_JP">
+			<Text>レベルアップを1つ持つ2体の射石砲ユニットが瞬時に完成する。どこでも発動可能。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_AGRIPPA_NAME" Language="ja_JP">
+			<Text>アグリッパ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_AGRIPPA_ACTIVE" Language="ja_JP">
+			<Text>{LOC_WONDER_NAME}の建設に対して [ICON_Production] 生産力+245。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_HENRY_NAME" Language="ja_JP">
+			<Text>ミヒール・デ・ロイテル</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_HENRY_ACTIVE" Language="ja_JP">
+			<Text>ターン毎にこの都市がおこなえる [ICON_Ranged] 長距離攻撃の回数+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_LIONHEART_NAME" Language="ja_JP">
+			<Text>スタニスワフ・ジュウキェフスキ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_LIONHEART_ACTIVE" Language="ja_JP">
+			<Text>ウイングフッサーの訓練が可能になる。(社会制度「重商主義」が必要)</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NORMAN_CAVALRY_PASSIVE" Language="ja_JP">
+			<Text>2タイル以内にいる中世とルネサンス時代の騎兵ユニットは、攻撃時に [ICON_Strength] 戦闘力+7。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_NORMAN_CAVALRY_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>攻撃時に [ICON_Strength] 戦闘力+7。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_NORMAN_NAME" Language="ja_JP">
+			<Text>ジュウキェフスキの戦術</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_NORMAN_DESCRIPTION" Language="ja_JP">
+			<Text>攻撃時に [ICON_Strength] 戦闘力+7。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_BANKER_NAME" Language="ja_JP">
+			<Text>ジョン・ピアポント・モルガン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BANKER_ACTIVE" Language="ja_JP">
+			<Text>銀行1つにつきターン毎 [ICON_FAVOR] 外交的支持+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NESTLE_NAME" Language="ja_JP">
+			<Text>ジャン・ノイハウス2世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NESTLE_ACTIVE" Language="ja_JP">
+			<Text>都心に [ICON_TEXTICON_CHOCOLATERIE] ショコラトリーを建設できるようになる。ショコラトリーは [ICON_Culture] 文化力を産出し [ICON_RESOURCE_PRALINE] プラリネ+1を与える。[ICON_RESOURCE_PRALINE] プラリネは特別に生産される高級資源で、 [ICON_Amenities] 快適性+4をもたらす。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ARISTOTLE_NAME" Language="ja_JP">
+			<Text>アリストテレス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ARISTOTLE_ACTIVE" Language="ja_JP">
+			<Text>ワイルドカード政策スロット+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_AL_AHMAR_NAME" Language="ja_JP">
+			<Text>ムハンマド5世</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_AL_AHMAR_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Capital] 宮殿に [ICON_GreatWork_Landscape] 傑作 (芸術) スロット+3。このスロットで展示された [ICON_GreatWork_Religious] 宗教画に [ICON_Faith] 信仰力+4。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SAUGUSTINE_NAME" Language="ja_JP">
+			<Text>アヴィセンナ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SAUGUSTINE_ACTIVE" Language="ja_JP">
+			<Text>中世の1つのランダムな技術に対して [ICON_TechBoosted] ひらめきを発動する。すべての宗教ユニットが神学戦争において [ICON_Religion] 宗教戦闘力+3。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_SAUGUSTINE_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>神学戦争において [ICON_Religion] 宗教戦闘力+3。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NIETZSCHE_NAME" Language="ja_JP">
+			<Text>フリードリヒ・ニーチェ</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_JACOBKETTLER_NAME" Language="ja_JP">
+			<Text>ヤーコプ・ケトラー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_JACOBKETTLER_ACTIVE" Language="ja_JP">
+			<Text>選択した港区域が隣接ボーナスとして [ICON_Gold] ゴールドだけでなく [ICON_Production] 生産力ももたらす。([ICON_Charges] 使用回数2)</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_MARITIME_JACOBKETTLER_ACTIVE" Language="ja_JP">
+			<Text>無償の開拓者とガレオン船を得る。選択した{LOC_DISTRICT_WATERFRONT_NAME}区域が隣接ボーナスとして [ICON_FOOD] 食料だけでなく [ICON_GOLD] ゴールドと [ICON_Production] 生産力ももたらす。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ERASMUS_NAME" Language="ja_JP">
+			<Text>エラスムス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ERASMUS_ACTIVE" Language="ja_JP">
+			<Text>どの文明とも戦争状態にない場合、大学1つにつき毎ターン [ICON_FAVOR] 外交的支持+1。中世とルネサンス時代の1つのランダムな技術に対して [ICON_TechBoosted] ひらめきを発動する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ALI_MASHADDI_NAME" Language="ja_JP">
+			<Text>ペイディアス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PHIDIAS_ACTIVE" Language="ja_JP">
+			<Text>この都市のすべての古典時代の{LOC_WONDER_NAME}に [ICON_GREATWORK_RELIC] 遺物、[ICON_GREATWORK_ARTIFACT] 秘宝、[ICON_GREATWORK_SCULPTURE] 彫刻のいずれかを所蔵できる傑作スロット+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_VIIKTOR_VASNETSOV_NAME" Language="ja_JP">
+			<Text>ランスロット・ブラウン</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_PARK_BONUS_DESC" Language="ja_JP">
+			<Text>すべての都心は隣接する都市公園1つにつき [ICON_Culture] 文化力+2を得る。都心が3つの都市公園に隣接している場合はさらに [ICON_Culture] 文化力+3。</Text>
+		</Replace>
+		<Replace tag="LOC_ADJ_PLATI_PARK_1_CULTURE" Language="ja_JP">
+			<Text>隣接する都市公園により [ICON_Culture] 文化力+2。(ランスロット・ブラウン)</Text>
+		</Replace>
+		<Replace tag="LOC_ADJ_PLATI_PARK_1_CENTR" Language="ja_JP">
+			<Text>3つの都市公園との隣接により [ICON_Culture] 文化力+3。(ランスロット・ブラウン)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_PICASSO_NAME" Language="ja_JP">
+			<Text>アンドレ・ル・ノートル</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_ANDRE_ACTIVATE" Language="ja_JP">
+			<Text>アンドレ・ル・ノートル</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ISAMBARD_NAME" Language="ja_JP">
+			<Text>イザムバード・キングダム・ブルネル</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ISAMBARD_ACTIVE" Language="ja_JP">
+			<Text>この都市は、建設された異なる [ICON_DISTRICT] 区域1つにつき [ICON_Production] 生産力+1%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_HOBBES_NAME" Language="ja_JP">
+			<Text>ヒッポのアウグスティヌス</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_KRUPP_NAME" Language="ja_JP">
+			<Text>アルフレート・クルップ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_KRUPP_ACTIVE" Language="ja_JP">
+			<Text>攻囲ユニットに対する [ICON_Production] 生産力+25%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_GARIBALDI_NAME" Language="ja_JP">
+			<Text>ジュゼッペ・ガリバルディ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_GARIBALDI_ACTIVE" Language="ja_JP">
+			<Text>近接戦闘ユニットは、自文明の首都がある大陸にいるとき、[ICON_Strength] 戦闘力+3。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_BAIBARS_NAME" Language="ja_JP">
+			<Text>バイバルス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BAIBARS_ACTIVE" Language="ja_JP">
+			<Text>負傷によるユニットの [ICON_Strength] 戦闘力の低下幅が20%減少。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_BAIBARS_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>移動あるいは攻撃した後でも、ターン終了時に回復する。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_BAIBARS_NAME" Language="ja_JP">
+			<Text>マムルークの規律</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_BAIBARS_DESCRIPTION" Language="ja_JP">
+			<Text>移動あるいは攻撃した後でも、ターン終了時に回復する。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_BAIBARS_PASSIVE_BUFF" Language="ja_JP">
+			<Text>2タイル以内にいる中世およびルネサンス時代の陸上ユニットは、移動あるいは攻撃した後でも、ターン終了時に回復する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SARGON_NAME" Language="ja_JP">
+			<Text>カール・グスタフ・エミール・マンネルヘイム</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SARGON_ACTIVE" Language="ja_JP">
+			<Text>すべての陸上ユニットは、防衛時に [ICON_Strength] 戦闘力+4。</Text>
+		</Replace>
+		<Replace tag="LOC_AABILITY_MANNERHEIM_BONUS_NAME" Language="ja_JP">
+			<Text>マンネルヘイムの隊列</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_MANNERHEIM_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>防衛時に [ICON_Strength] 戦闘力+4。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_IBNBATTUTA_NAME" Language="ja_JP">
+			<Text>イブン・バットゥータ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_IBNBATTUTA_ACTIVE" Language="ja_JP">
+			<Text>[ICON_TradeRoute] 交易路の移動距離4タイルごとに [ICON_Faith] 信仰力+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_COLBERT_NAME" Language="ja_JP">
+			<Text>渋沢栄一</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_COLBERT_ACTIVE" Language="ja_JP">
+			<Text>この都市は、開発済みの [ICON_Power] 電力を供給する戦略資源 (石炭、石油、ウラン) 1種類につき [ICON_AMENITIES] 快適性+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ELIZABETH_WILBRAHAM_NAME" Language="ja_JP">
+			<Text>アルベルト・サントス＝デュモン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ELIZABETH_WILBRAHAM_ACTIVE" Language="ja_JP">
+			<Text>すべての飛行場区域は隣接する区域1つにつき [ICON_Production] 生産力+2、[ICON_Culture] 文化力+2を得る。</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_AERO_ADJ_PRODUCTION" Language="ja_JP">
+			<Text>隣接する区域により [ICON_Production] 生産力+2。(アルベルト・サントス＝デュモン)</Text>
+		</Replace>
+		<Replace tag="LOC_PLATI_AERO_ADJ_KULT" Language="ja_JP">
+			<Text>隣接する区域により [ICON_Culture] 文化力+2。(アルベルト・サントス＝デュモン)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_PASTEUR_NAME" Language="ja_JP">
+			<Text>ルイ・パスツール</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_PASTEUR_ACTIVE" Language="ja_JP">
+			<Text>全都市の成長率が20%上昇。「公衆衛生」に対して [ICON_TechBoosted] ひらめきを発動。すでに発動している場合は研究が完了します。</Text>
+		</Replace>
+
+		<!-- VISIONARIES OF PEACE -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_LEIZU_NAME" Language="ja_JP">
+			<Text>フーゴー・グローティウス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_LEIZU_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_MAHBUB_NAME" Language="ja_JP">
+			<Text>ロベール・シューマン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_MAHBUB_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SAINT_AUGUSTINE_NAME" Language="ja_JP">
+			<Text>マブーブル・ハック</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SAINT_AUGUSTINE_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_LEIBNITZ_NAME" Language="ja_JP">
+			<Text>ヴォルテール</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_LEIBNITZ_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_RAILLORD_NAME" Language="ja_JP">
+			<Text>ジャン＝ジャック・ルソー</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RAILLORD_ACTIVE" Language="ja_JP">
+			<Text>「外交による勝利」ポイント+1。</Text>
+		</Replace>
+
+		<!-- VISIONARIES OF PEACE -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_HEIDEGGER_NAME" Language="ja_JP">
+			<Text>マルティン・ハイデッガー</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_LOVECRAFT_NAME" Language="ja_JP">
+			<Text>ハワード・フィリップス・ラヴクラフト</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_RHOWARD_NAME" Language="ja_JP">
+			<Text>ロバート・E・ハワード</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SFORZA_NAME" Language="ja_JP">
+			<Text>カテリーナ・スフォルツァ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SFORZA_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Culture] 文化力+300。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SUAREZ_NAME" Language="ja_JP">
+			<Text>エルナン・コルテス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SUAREZ_ACTIVE" Language="ja_JP">
+			<Text>レベルアップを1つ持つコンキスタドールユニットが瞬時に完成する。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SARGON_PASSIVE" Language="ja_JP">
+			<Text>2タイル以内にいる中世およびルネサンス時代の陸上近接戦闘ユニットで倒した敵ユニットは、自軍に加わる可能性がある。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_SARGON_NAME" Language="ja_JP">
+			<Text>コルテスの説得</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_SARGON_DESCRIPTION" Language="ja_JP">
+			<Text>倒した敵ユニットが自軍に加わる可能性がある。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_SARGON_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>倒した敵ユニットが自軍に加わる可能性がある。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_RURIK_NAME" Language="ja_JP">
+			<Text>リューリク</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RURIK_ACTIVE" Language="ja_JP">
+			<Text>無償の開拓者とベルセルクを得る。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_RURIK_NAME" Language="ja_JP">
+			<Text>ノヴゴロドの創設者</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_RURIK_DESCRIPTION" Language="ja_JP">
+			<Text>戦闘経験値+80%。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_RURIK_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>戦闘経験値+80%。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RURIK_PASSIVE" Language="ja_JP">
+			<Text>2タイル以内にいる中世およびルネサンス時代の陸上ユニットは、戦闘経験値+80%。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_DAHLBERG_NAME" Language="ja_JP">
+			<Text>ヴォーバン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_DAHLBERG_ACTIVE" Language="ja_JP">
+			<Text>無償の工兵を得る。すべての工業地帯は、隣接する要塞1つにつき [ICON_Production] 生産力+1を得る。</Text>
+		</Replace>
+		<Replace tag="LOC_DISTRICT_DAHLBERG" Language="ja_JP">
+			<Text>隣接する要塞により [ICON_Production] 生産力+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_CURIE_NAME" Language="ja_JP">
+			<Text>フランチェスコ・バルトロメオ・ラストレッリ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_RASTRELLI_UC_ACTIVE" Language="ja_JP">
+			<Text>この都市の{LOC_BUILDING_JNR_CABINET_NAME}、{LOC_BUILDING_JNR_MANSION_NAME}、および政府複合施設の建造物による [ICON_Culture] 文化力+4。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_ZEPPELIN_NAME" Language="ja_JP">
+			<Text>ウィトルウィウス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_ZEPPELIN_ACTIVE" Language="ja_JP">
+			<Text>「工学」、「軍事工学」に対して [ICON_TechBoosted] ひらめきを発動。すでに発動している場合は研究が完了します。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_VITRUVIUS_PASSIVE" Language="ja_JP">
+			<Text>2タイル以内にいる古典時代および中世の攻囲ユニットの [ICON_Strength] 戦闘力+5。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_VITRUVIUS_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>攻囲ユニットの [ICON_Strength] 戦闘力+5。(ウィトルウィウス)</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_VITRUVIUS_NAME" Language="ja_JP">
+			<Text>ウィトルウィウスの建築論</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_VITRUVIUS_DESCRIPTION" Language="ja_JP">
+			<Text>攻囲ユニットの [ICON_Strength] 戦闘力+5。(ウィトルウィウス)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_CAI_LUN_NAME" Language="ja_JP">
+			<Text>蔡倫</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_CAI_LUN_ACTIVE" Language="ja_JP">
+			<Text>都心に [ICON_TEXTICON_PAPER_MAKER] 製紙工場を建設できるようになる。この都市に即座に建設される。製紙工場は [ICON_Science] 科学力+1、 [ICON_Gold] ゴールド+2を産出する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SHEN_KUO_NAME" Language="ja_JP">
+			<Text>沈括</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SHEN_KUO_ACTIVE" Language="ja_JP">
+			<Text>選択したキャンパス区域が隣接ボーナスとして [ICON_Science] 科学力だけでなく [ICON_Production] 生産力ももたらす。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_LODBROK_NAME" Language="ja_JP">
+			<Text>ラグナル・ロズブローク</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_PIRACY_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>敵の船を拿捕できる可能性がある。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_PLATI_CAPTURE_SHIPS_NAME" Language="ja_JP">
+			<Text>大海賊の窃取</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_PLATI_CAPTURE_SHIPS_DESCRIPTION" Language="ja_JP">
+			<Text>敵の船を拿捕できる可能性がある。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_LODBROK_ACTIVE" Language="ja_JP">
+			<Text>施設から略奪できる量が2倍になる。</Text>
+		</Replace>
+		<Replace tag="LOC_PIRATE_PASSIVE_MEDIEVAL" Language="ja_JP">
+			<Text>2タイル以内にいる中世およびルネサンス時代の海洋近接戦闘ユニットは、敵の船を拿捕できる可能性がある。</Text>
+		</Replace>
+		<Replace tag="LOC_PIRATE_PASSIVE_RENAISSANCE" Language="ja_JP">
+			<Text>2タイル以内にいるルネサンス時代および産業時代の海洋近接戦闘ユニットは、敵の船を拿捕できる可能性がある。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_BARBAROSA_NAME" Language="ja_JP">
+			<Text>バルバロス・ハイレッディン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BARBAROSA_ACTIVE" Language="ja_JP">
+			<Text>バルバリア海賊の訓練が可能になる。(社会制度「中世の市」が必要)</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_BAYINNAUNG_NAME" Language="ja_JP">
+			<Text>ユーグ・ド・パイヤン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BAYINNAUNG_ACTIVE" Language="ja_JP">
+			<Text>都心に [ICON_TEXTICON_TEMPALR_VAULT] テンプル騎士団の金庫を建設できるようになる。この都市に即座に建設される。テンプル騎士団の金庫は都市の産出する [ICON_Faith] 信仰力の10%に等しい [ICON_Gold] ゴールドを産出する。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_BAYINNAUNG_PASSIVE" Language="ja_JP">
+			<Text>2タイル以内にいる中世およびルネサンス時代の陸上ユニットは、敵ユニットを倒したときに [ICON_Faith] 信仰力を得られる。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_BAYINNAUNG_NAME" Language="ja_JP">
+			<Text>テンプル騎士団</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_BAYINNAUNG_DESCRIPTION" Language="ja_JP">
+			<Text>敵ユニットを倒したときに [ICON_Faith] 信仰力を得られる。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_BAYINNAUNG_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>敵ユニットを倒したときに [ICON_Faith] 信仰力を得られる。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_SUNDIATA_NAME" Language="ja_JP">
+			<Text>ハーリド・イブン・アル＝ワリード</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_SUNDIATA_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Faith] 信仰力+200。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_KHALID_PASSIVE_BUFF" Language="ja_JP">
+			<Text>2タイル以内にいる中世およびルネサンス時代の陸上ユニットは、異なる宗教を信奉するプレイヤーとの戦闘時に [ICON_Strength] 戦闘力+7。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_KHALID_BUFF" Language="ja_JP">
+			<Text>2タイル以内にいる中世およびルネサンス時代の陸上ユニットは、異なる宗教を信奉するプレイヤーとの戦闘時に [ICON_Strength] 戦闘力+7。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_KHALID_WALID_NAME" Language="ja_JP">
+			<Text>信仰の剣</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_KHALID_WALID_DESCRIPTION" Language="ja_JP">
+			<Text>他の宗教を信じる文明に対して [ICON_Strength] 戦闘力+7。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_AVERROES_NAME" Language="ja_JP">
+			<Text>アヴェロエス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_AVERROES_ACTIVE" Language="ja_JP">
+			<Text>[ICON_GLORY_GOLDEN_AGE] 黄金時代の間、[ICON_GreatWork_Writing] 傑作 (書物) 1つにつき [ICON_Science] 科学力+1、[ICON_Faith] 信仰力+2。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_NIELS_JUEL_NAME" Language="ja_JP">
+			<Text>アンドレア・ドーリア</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_NIELS_JUEL_ACTIVE" Language="ja_JP">
+			<Text>海洋近接戦闘ユニットが占領した都市は、自文明の主流宗教が伝播する。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GENOESE_NAVAL_CONVERSION_BONUS_NAME" Language="ja_JP">
+			<Text>ジェノバのネプチューン</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GENOESE_NAVAL_CONVERSION_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>海洋近接戦闘ユニットが占領した都市に自文明の主流宗教が伝播する。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_GENOESE_ADMIRAL_BONUS_DESCRIPTION" Language="ja_JP">
+			<Text>海洋近接戦闘ユニットが占領した都市に自文明の主流宗教が伝播する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_HAMILTON_NAME" Language="ja_JP">
+			<Text>アレクサンダー・ハミルトン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_HAMILTON_ACTIVE" Language="ja_JP">
+			<Text>経済政策スロット+1。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_TOKUGAWA_NAME" Language="ja_JP">
+			<Text>ウィリアム・ランドラム・ミッチェル</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_TOKUGAWA_ACTIVE" Language="ja_JP">
+			<Text>飛行場区域とその建造物を築くと、航空戦闘機ユニットが無償で手に入る。この無償のユニットは [ICON_DISTRICT] 区域に対する [ICON_Strength] 戦闘力ペナルティが発生しない。</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_CLAUSEWITZ_PASSIVE" Language="ja_JP">
+			<Text>防御に適した区域を攻撃する際の [ICON_Strength] 戦闘力+17。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_FOG_OF_WAR_NAME" Language="ja_JP">
+			<Text>英雄と異端者の遺産</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_FOG_OF_WAR_DESCRIPTION" Language="ja_JP">
+			<Text>防御に適した区域を攻撃する際の [ICON_Strength] 戦闘力+17。</Text>
+		</Replace>
+		<Replace tag="LOC_ABILITY_CLAUSEWITZ_BUFF_MODIFIER_DESCRIPTION" Language="ja_JP">
+			<Text>防御に適した区域を攻撃する際の [ICON_Strength] 戦闘力+17。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_MAJID_NAME" Language="ja_JP">
+			<Text>アフマド・イブン・マージド</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_MAJID_ACTIVE" Language="ja_JP">
+			<Text>全海洋ユニットの [ICON_Movement] 移動力+2。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_MORGAN_NAME" Language="ja_JP">
+			<Text>ヘンリー・モーガン</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_MORGAN_ACTIVE" Language="ja_JP">
+			<Text>[ICON_Governor] 総督の称号を1つ獲得するか、新たな [ICON_Governor] 総督を1名採用する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_VITUS_NAME" Language="ja_JP">
+			<Text>ヴィトゥス・ベーリング</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_VITUS_ACTIVE" Language="ja_JP">
+			<Text>すべての港区域は隣接するツンドラタイルから [ICON_GOLD] ゴールド+1、隣接する雪原タイルから [ICON_Culture] 文化力+3を得る。</Text>
+		</Replace>
+		<Replace tag="LOC_VITUS_GREAT_PERSON_BONUS_GOLD" Language="ja_JP">
+			<Text>隣接するツンドラタイルにより [ICON_GOLD] ゴールド+1。</Text>
+		</Replace>
+		<Replace tag="LOC_VITUS_GREAT_PERSON_BONUS_PROD" Language="ja_JP">
+			<Text>隣接する雪原タイルにより [ICON_Culture] 文化力+3。</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_COOK_NAME" Language="ja_JP">
+			<Text>アフォンソ・デ・アルブケルケ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_COOK_ACTIVE" Language="ja_JP">
+			<Text>この都市が自文明の首都があるのとは別の大陸にあれば、 [ICON_RESOURCE_NUTMEG] ナツメグ+1 ([ICON_GLORY_GOLDEN_AGE] 黄金時代であれば+2)。ナツメグは特別に生産される高級資源で、 [ICON_Amenities] 快適性+4をもたらす。</Text>
+		</Replace>
+
+		<!-- IMPROVEMENTS EXPANSION -->
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_CHATEAU_NAME" Language="ja_JP">
+			<Text>フィリべール・ド・ロルム</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_CHATEAU_ACTIVE" Language="ja_JP">
+			<Text>選択した工業地帯区域が隣接ボーナスとして [ICON_Production] 生産力だけでなく [ICON_Culture] 文化力ももたらす。労働者がシャトーを建設できるようになる。(社会制度「ヒューマニズム」が必要)</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_MISSION_NAME" Language="ja_JP">
+			<Text>クリストファー・クラヴィウス</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_MISSION_ACTIVE" Language="ja_JP">
+			<Text>現在の [ICON_Faith] 信仰力の産出量の半分に等しい [ICON_Science] 科学力を獲得する。労働者が伝道所を建設できるようになる。(技術「教育」が必要)</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_POLDER_NAME" Language="ja_JP">
+			<Text>ヤン・アドリアーンスゾーン・レーフワーテル</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_POLDER_ACTIVE" Language="ja_JP">
+			<Text>この都市の施設、建造物、区域は環境効果によるダメージを受けなくなる。労働者がポルダーを建設できるようになる。(社会制度「ギルド」が必要)</Text>
+		</Replace>
+		<Replace tag="LOC_GREAT_PERSON_INDIVIDUAL_PLATI_VENETIAN_SMUGGLER_NAME" Language="ja_JP">
+			<Text>ボン・ダ・マラモッコ</Text>
+		</Replace>
+		<Replace tag="LOC_GREATPERSON_PLATI_VENETIAN_SMUGGLER_ACTIVE" Language="ja_JP">
+			<Text>無償の [ICON_GreatWork_Relic] 遺物+1、[ICON_TradeRoute] 交易路の数+1。他文明の港区域で発動。</Text>
+		</Replace>
+
+		<!-- Great Works -->
+		<Replace tag="LOC_GREATWORK_PLATI_NIETZSCHE_1_NAME" Language="ja_JP">
+			<Text>『ツァラトゥストラはかく語りき』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_NIETZSCHE_1_QUOTE" Language="ja_JP">
+			<Text>「君は奴隷か？それなら君は、友となれない。君は暴君か？それなら君は、友を持てない。」</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_NIETZSCHE_2_NAME" Language="ja_JP">
+			<Text>『力への意志』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_NIETZSCHE_2_QUOTE" Language="ja_JP">
+			<Text>「ニヒリズムとは何か？ それは、絶対的な価値が価値を失うことだ。」</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREATWORK_PLATI_DESCARTES_1_NAME" Language="ja_JP">
+			<Text>『第一哲学に関する諸省察』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_DESCARTES_1_QUOTE" Language="ja_JP">
+			<Text>「一度たりとも我々を瞞したものには、決してすっかり信頼しないのが賢明なことである。」</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_DESCARTES_2_NAME" Language="ja_JP">
+			<Text>『方法序説』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_DESCARTES_2_QUOTE" Language="ja_JP">
+			<Text>「我思う、ゆえに我あり。」</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREATWORK_PLATI_HOBBES_1_NAME" Language="ja_JP">
+			<Text>『告白』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_HOBBES_1_QUOTE" Language="ja_JP">
+			<Text>「自らから遠く離れているのに、どうして神に近づくことができるだろうか？」</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_HOBBES_2_NAME" Language="ja_JP">
+			<Text>『神の国』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_HOBBES_2_QUOTE" Language="ja_JP">
+			<Text>「二つの都市は二つの愛によって形成された。一つは神を蔑むほどに自己を愛することで築かれた地上の都市、もう一つは自己を蔑むほどに神を愛することで築かれた天上の都市である。」</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREATWORK_PLATI_CICERO_1_NAME" Language="ja_JP">
+			<Text>『弁論家について』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_CICERO_1_QUOTE" Language="ja_JP">
+			<Text>「失敗ほど目立ち、記憶にしっかりと刻まれるものはない。」</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_CICERO_2_NAME" Language="ja_JP">
+			<Text>『国家について』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_CICERO_2_QUOTE" Language="ja_JP">
+			<Text>「正義は報酬や代価を求めるものではなく、それ自体のために追求される。それはすべての徳の原因であり、意味でもある……最も邪悪な不正は、不正から利益を得ようとすることである。」</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREATWORK_PLATI_HEIDEGGER_1_NAME" Language="ja_JP">
+			<Text>『存在と時間』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_HEIDEGGER_1_QUOTE" Language="ja_JP">
+			<Text>我々は『存在がある』『時間がある』とは言わない。むしろ『存在がそこにあり、時間がそこにある』と言うのだ。」</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_HEIDEGGER_2_NAME" Language="ja_JP">
+			<Text>『詩、言語、思索』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_HEIDEGGER_2_QUOTE" Language="ja_JP">
+			<Text>「私は住まう、君も住まう。我々人間がこの地上に生きるあり方、それこそが『住まうこと』なのだ。人間であることは、死すべきものとして地上に存在することであり、それはすなわち住まうことを意味する。」</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREATWORK_PLATI_LOVECRAFT_1_NAME" Language="ja_JP">
+			<Text>『クトゥルフの呼び声』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_LOVECRAFT_1_QUOTE" Language="ja_JP">
+			<Text>「死せるクトゥルー、ルルイエの館にて、夢見るままに待ちいたり」</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_LOVECRAFT_2_NAME" Language="ja_JP">
+			<Text>『インスマスの影』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_LOVECRAFT_2_QUOTE" Language="ja_JP">
+			<Text>「狂気の終わりはどこで、現実の始まりはどこなのか？」</Text>
+		</Replace>
+
+		<Replace tag="LOC_GREATWORK_PLATI_RHOWARD_1_NAME" Language="ja_JP">
+			<Text>『英雄コナン (シリーズ)』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_RHOWARD_1_QUOTE" Language="ja_JP">
+			<Text>「俺は生きる。俺は生命の炎に燃え、俺は愛し、俺は殺し、そして俺は満ち足りる。」</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_RHOWARD_2_NAME" Language="ja_JP">
+			<Text>『ソロモン・ケーン (シリーズ)』</Text>
+		</Replace>
+		<Replace tag="LOC_GREATWORK_PLATI_RHOWARD_2_QUOTE" Language="ja_JP">
+			<Text>「人の唯一の武器は、地獄の門の前ですら怯まぬ勇気である。そのような勇気の前には、地獄の軍勢すら立ち向かえぬのだ。」</Text>
+		</Replace>
+
+		<!-- Art -->
+
+		<!-- Resources -->
+		<Replace tag="LOC_RESOURCE_EGG_NAME" Language="ja_JP">
+			<Text>ファベルジェの卵</Text>
+		</Replace>
+
+		<Replace tag="LOC_RESOURCE_PEPPER_NAME" Language="ja_JP">
+			<Text>胡椒</Text>
+		</Replace>
+
+		<Replace tag="LOC_RESOURCE_NUTMEG_NAME" Language="ja_JP">
+			<Text>ナツメグ</Text>
+		</Replace>
+
+		<Replace tag="LOC_RESOURCE_PRALINE_NAME" Language="ja_JP">
+			<Text>プラリネ</Text>
+		</Replace>
+
+		<!-- Buildings -->
+		<Replace tag="LOC_BUILDING_PLATI_PAPER_MAKER_NAME" Language="ja_JP">
+			<Text>製紙工場</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_PLATI_PAPER_MAKER_DESCRIPTION" Language="ja_JP">
+			<Text>偉人「蔡倫」固有の建造物。[ICON_Science] 科学力+1、 [ICON_Gold] ゴールド+2。</Text>
+		</Replace>
+
+		<Replace tag="LOC_BUILDING_PLATI_TEMPLAR_VAULT_NAME" Language="ja_JP">
+			<Text>テンプル騎士団の金庫</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_PLATI_TEMPLAR_VAULT_DESCRIPTION" Language="ja_JP">
+			<Text>偉人「ユーグ・ド・パイヤン」固有の建造物。都市の産出する [ICON_Faith] 信仰力の10%に等しい [ICON_Gold] ゴールドを産出する。</Text>
+		</Replace>
+
+		<Replace tag="LOC_BUILDING_PLATI_CHOCOLATERIE_NAME" Language="ja_JP">
+			<Text>ショコラトリー</Text>
+		</Replace>
+		<Replace tag="LOC_BUILDING_PLATI_CHOCOLATERIE_DESCRIPTION" Language="ja_JP">
+			<Text>偉人「ジャン・ノイハウス2世」固有の建造物。建設すると [ICON_RESOURCE_PRALINE] プラリネ+1を与える。[ICON_RESOURCE_PRALINE] プラリネは特別に生産される高級資源で、 [ICON_Amenities] 快適性+4をもたらす。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

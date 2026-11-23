@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="48a2ffab-93d4-4ec4-bc92-a84dc3e063b9">
+	<ActionCriteria>	
+
+		<!-- Maya & Gran Colombia DLC -->
+		<Criteria id="NFP_01">
+			<ModInUse>9DE86512-DE1A-400D-8C0A-AB46EBBF76B9</ModInUse>				
+		</Criteria>
+
+		<Criteria id="BD_Wetlands_Criteria">
+			<ModInUse>73b1478a-73bf-4907-8914-b1b5acca388b</ModInUse>				
+		</Criteria>
+		
+		<!-- Latin American Resources -->
+		<Criteria id="Latin_Criteria">
+			<ModInUse>78aa4d0b-742a-4d7a-be7d-a8317d69fb30</ModInUse>				
+		</Criteria>
+
+		<!-- Reindeer -->
+		<Criteria id="Reindeer_Criteria">
+			<ModInUse>a847b8ed-e266-4d30-8037-a7372f4f4b40</ModInUse>				
+		</Criteria>
+
+		<!-- Sukritact's Resources -->
+		<Criteria id="SukRes_Criteria">
+			<ModInUse>37fdca0b-9275-4235-9c18-c7ec348f930e</ModInUse>				
+		</Criteria>
+
+		<!-- Sukritact's Oceans -->
+		<Criteria id="Suk_Oceans_Criteria">
+			<ConfigurationValueMatches>
+				<Group>Game</Group>
+				<ConfigurationId>GAMEMODE_SUK_OCEANS</ConfigurationId>				
+				<Value>1</Value>
+			</ConfigurationValueMatches>				
+		</Criteria>
+
+		<!-- Resourceful 2 -->
+		<Criteria id="Resourceful2_Criteria">
+			<ModInUse>23879c66-7cbb-4320-a891-ad24026f1b6b</ModInUse>				
+		</Criteria>
+		
+    	<!-- Leugi's Caravans & Pilgrims -->
+		<Criteria id="Domestic_Trade_Criteria">
+			<ModInUse>c468d41d-7975-45b8-8459-58da843d9ae1</ModInUse>
+		</Criteria>
+
+		<!-- Better Tech Tree (UI) -->
+		<Criteria id="MOD_BTT">
+			<ModInUse>23acd19c-377a-4da8-b8cb-87d3c7fc71af</ModInUse>				
+		</Criteria>
+		<Criteria id="MOD_No_BTT">
+			<ModInUse inverse="1">23acd19c-377a-4da8-b8cb-87d3c7fc71af</ModInUse>
+		</Criteria>
+
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="UC_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="Resource_TextNFP"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="Resource_TextModSupport_Wetlands"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="Resource_TextModSupport_Latin"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="TextModSupport_Reindeer"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="Resource_TextModSupport_Suk"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="Resource_TextModSupport_Suk_Oceans"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="Resource_TextModSupport_Resourceful"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="Resource_Text_TechCivic"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="Resource_Text_TechCivic_BTT"/> 
+			<Exclude mod_id="5a9b1b0e-2029-4ac1-b685-5bdb69699ee1" action_id="TextModSupport_LCP"/> 
+		</DoNothing>
+
+		<UpdateText id="UC_RIB_TextBase">
+			<Properties><LoadOrder>11414</LoadOrder></Properties>
+			<File>RIB_Text_Base.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_TextNFP" criteria="NFP_01">
+			<Properties><LoadOrder>11415</LoadOrder></Properties>
+			<File>RIB_Text_NFP.sql</File>
+		</UpdateText>
+		<UpdateText id="TextModSupport_Wetlands" criteria="BD_Wetlands_Criteria">
+			<Properties><LoadOrder>11419</LoadOrder></Properties>
+			<File>ModSupport/RIB_Text_Wetlands.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_TextModSupport_Latin" criteria="Latin_Criteria">
+			<Properties><LoadOrder>11419</LoadOrder></Properties>
+			<File>ModSupport/RIB_Text_Latin.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_TextModSupport_Reindeer" criteria="Reindeer_Criteria">
+			<Properties><LoadOrder>11419</LoadOrder></Properties>
+			<File>ModSupport/RIB_Text_Reindeer.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_TextModSupport_Suk" criteria="SukRes_Criteria">
+			<Properties><LoadOrder>11419</LoadOrder></Properties>
+			<File>ModSupport/RIB_Text_Suk.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_TextModSupport_Suk_Oceans" criteria="Suk_Oceans_Criteria">
+			<Properties><LoadOrder>11419</LoadOrder></Properties>
+			<File>ModSupport/RIB_Text_Suk_Oceans.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_TextModSupport_Resourceful" criteria="Resourceful2_Criteria">
+			<Properties><LoadOrder>11420</LoadOrder></Properties>
+			<File>ModSupport/RIB_Text_Resourceful.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_TextModSupport_LCP" criteria="Domestic_Trade_Criteria">
+			<Properties><LoadOrder>13415</LoadOrder></Properties>
+			<File>ModSupport/RIB_Text_LCP.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_Text_TechCivic" criteria="MOD_No_BTT">
+			<Properties><LoadOrder>1301</LoadOrder></Properties>
+			<File>RIB_Text_TechCivic.sql</File>
+		</UpdateText>
+		<UpdateText id="UC_RIB_Text_TechCivic_BTT" criteria="MOD_BTT">
+			<Properties><LoadOrder>1301</LoadOrder></Properties>
+			<File>ModSupport/RIB_Text_TechCivic_BTT.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

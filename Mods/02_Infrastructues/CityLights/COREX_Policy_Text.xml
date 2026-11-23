@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- POLICIES -->
+
+		<!-- POLICIES NAMES -->
+
+		<Replace Tag="LOC_COREX_POLICY_1_NAME" Language="ja_JP">
+			<Text>農本主義の苦役</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREX_POLICY_2_NAME" Language="ja_JP">
+			<Text>都市への流入</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREX_POLICY_3_NAME" Language="ja_JP">
+			<Text>社会サービス</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREX_POLICY_4_NAME" Language="ja_JP">
+			<Text>農村開発</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREX_POLICY_5_NAME" Language="ja_JP">
+			<Text>福祉国家</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREX_POLICY_6_NAME" Language="ja_JP">
+			<Text>郊外開発</Text>
+		</Replace>
+
+		<!-- POLICIES DESCRIPTIONS -->
+
+		<Replace Tag="LOC_COREX_POLICY_1_DESCRIPTION" Language="ja_JP">
+			<Text>専門区域がない都市において、農村コミュニティ区域に対する [ICON_PRODUCTION] 生産力+30%。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREX_POLICY_2_DESCRIPTION" Language="ja_JP">
+			<Text>都市区区域は6タイル以内にあるすべての農村コミュニティ区域から [ICON_FOOD] 食料+2を獲得し、それらの農村コミュニティ区域の [ICON_FOOD] 食料を2低下させる。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREX_POLICY_3_DESCRIPTION" Language="ja_JP">
+			<Text>都市は快適性 [ICON_Amenities] +2を獲得するが、[ICON_Citizen] 人口1ごとに [ICON_Gold] ゴールドを1失う。</Text>
+		</Replace>		
+
+		<Replace Tag="LOC_COREX_POLICY_4_DESCRIPTION" Language="ja_JP">
+			<Text>農村コミュニティ区域に対する [ICON_PRODUCTION] 生産力+50%。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_COREX_POLICY_5_DESCRIPTION" Language="ja_JP">
+			<Text>都市は快適性 [ICON_Amenities] +4を獲得するが、[ICON_Citizen] 人口1ごとに [ICON_Gold] ゴールドを2失う。</Text>
+		</Replace>	
+
+		<Replace Tag="LOC_COREX_POLICY_6_DESCRIPTION" Language="ja_JP">
+			<Text>近近隣住区区域に対する [ICON_PRODUCTION] 生産力+30%。近隣住区は、平均的なアピール以上のアピールレベル1ごとに [ICON_Gold] ゴールド+2を獲得する。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

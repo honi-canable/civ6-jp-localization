@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="c6775ded-6693-474a-ade5-b4c51d932bd8">
+	<ActionCriteria>	
+
+		<Criteria id="XP2">
+			<GameCoreInUse>Expansion2</GameCoreInUse>
+		</Criteria>
+		<Criteria id="XP1 or XP2" any="1">
+			<GameCoreInUse>Expansion1,Expansion2</GameCoreInUse>
+		</Criteria>
+		
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<UpdateText id="ReX_Config_Text">
+			<Properties><LoadOrder>10005</LoadOrder></Properties>
+			<File>Config_Text.sql</File>
+		</UpdateText>
+			
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<UpdateText id="ReX_Localisation">
+			<Properties><LoadOrder>10005</LoadOrder></Properties>
+			<File>Religion_Text.sql</File>
+		</UpdateText>
+		<UpdateText id="ReX_Localisation_XP1_or_XP2">
+			<Properties><LoadOrder>10005</LoadOrder></Properties>
+			<Criteria>XP1 or XP2</Criteria>
+			<File>Religion_Text_XP1_or_XP2.sql</File>
+		</UpdateText>
+		<UpdateText id="ReX_Localisation_XP2">
+			<Properties><LoadOrder>10005</LoadOrder></Properties>
+			<Criteria>XP2</Criteria>
+			<File>Religion_Text_XP2.sql</File>
+		</UpdateText>
+			
+	</InGameActions>
+</Mod>

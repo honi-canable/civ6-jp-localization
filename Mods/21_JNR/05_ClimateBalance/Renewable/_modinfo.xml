@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="95f89921-a4be-4cce-841d-a6a67b48a0f8">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+      	<!-- JP Translation Disabler -->
+		<DoNothing id="CB_JP_Translation_Disabler">
+			<Properties><LoadOrder>-1</LoadOrder></Properties>
+			<Exclude mod_id="a14e86d8-0b5d-46cd-863f-86d1d92c207c" action_id="Cli_REC_Text"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>14</LoadOrder></Properties>
+			<File>CB_REC_Text.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

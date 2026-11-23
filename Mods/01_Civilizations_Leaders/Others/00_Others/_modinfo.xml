@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="e9a14e1c-a6e8-4756-921b-2feb35303e62">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- Immersive Dialogue -->
+		<UpdateText id="IMMERSIVEDIAG_Text">
+			<Properties><LoadOrder>100100</LoadOrder></Properties>
+			<File>Immersive_Dialogue.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

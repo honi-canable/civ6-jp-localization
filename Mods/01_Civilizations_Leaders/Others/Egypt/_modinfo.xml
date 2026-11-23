@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="d3f1e993-5b37-4d70-a5a6-c591fbc8d27b">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+
+		<!-- Necropolis: Unique District for Egypt -->
+		<UpdateText id="Necropolis_Config_Text">
+			<Properties><LoadOrder>51</LoadOrder></Properties>
+			<File>Necropolis_Localisation.sql</File>
+		</UpdateText>
+		
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- Necropolis: Unique District for Egypt -->
+		<UpdateText id="Necropolis_Text">
+			<Properties><LoadOrder>51</LoadOrder></Properties>
+			<File>Necropolis_Localisation.sql</File>
+		</UpdateText>
+
+	</InGameActions>
+</Mod>

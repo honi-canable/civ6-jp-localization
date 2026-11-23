@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="c468d41d-7975-45b8-8459-58da843d9ae1">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- JP Translation Disabler -->
+		<DoNothing id="CP_JP_Translation_Config_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Religious_Pressure_CPSetupText"/>
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Religious_Pressure_Config_Text_Arabia"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>1</LoadOrder></Properties>
+			<File>CaravansAndPilgrims_ConfigurationTexts.sql</File>
+		</UpdateText>
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>51001</LoadOrder></Properties>
+			<File>TradeTweaksTexts.sql</File>
+			<File>ArabiaRework_Texts.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="CP_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<!-- <Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Religious_Pressure_BasePressureTweaksText"/> アイコン関連は未対応 -->
+			<Exclude mod_id="f8de1533-39e6-4fff-bf5a-aebf6f61a38b" action_id="Religious_Pressure_ChichenItzaReworkText"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>50001</LoadOrder></Properties>
+			<File>TradeTweaksTexts.sql</File>
+		</UpdateText>
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>51001</LoadOrder></Properties>
+			<File>ChichenItzaRework_Texts.sql</File>
+			<File>Inculutarion_Texts.sql</File>
+			<File>TradePolicies_Texts.sql</File>
+			<File>SankoreRework_Texts.sql</File>
+			<File>ArabiaRework_Texts.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>

@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<!-- Saaremaa -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_ONE_NAME" Language="ja_JP">
+			<Text>サーレマー</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_ONE_DESCRIPTION" Language="ja_JP">
+			<Text>サーレマー都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_ONE_ADJECTIVE" Language="ja_JP">
+			<Text>サーレマーの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_ONE" Language="ja_JP">
+			<Text>サーレマー</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_FIRST_NAME" Language="ja_JP">
+			<Text>サーレマー</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FIRST_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス サーレマー</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FIRST_DESCRIPTION" Language="ja_JP">
+			<Text>港区域 (他文明のものを含む) から4タイル以内でユニットを倒すと、相手ユニットの [ICON_STRENGTH] 戦闘力に等しい [ICON_GOLD] ゴールドが得られる。</Text>
+		</Replace>
+		<!--  -->
+		<!-- Tortuga -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_TWO_NAME" Language="ja_JP">
+			<Text>トルトゥーガ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_TWO_DESCRIPTION" Language="ja_JP">
+			<Text>トルトゥーガ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_TWO_ADJECTIVE" Language="ja_JP">
+			<Text>トルトゥーガの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_TWO" Language="ja_JP">
+			<Text>トルトゥーガ</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_SECON_NAME" Language="ja_JP">
+			<Text>トルトゥーガ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_SECON_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス トルトゥーガ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_SECON_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_GreatAdmiral] 大提督の使用可能回数が1回多くなる。</Text>
+		</Replace>
+		<!--  -->
+		<!-- Algiers -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_THR_NAME" Language="ja_JP">
+			<Text>アルジェ</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_THIRD_NAME" Language="ja_JP">
+			<Text>アルジェ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_THR_DESCRIPTION" Language="ja_JP">
+			<Text>アルジェ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_THR_ADJECTIVE" Language="ja_JP">
+			<Text>アルジェの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_THR" Language="ja_JP">
+			<Text>アルジェ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_THIRD_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス アルジェ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_THIRD_DESCRIPTION" Language="ja_JP">
+			<Text>神殿のある都市では、海洋ユニットの [ICON_GOLD] ゴールドによる購入コストが50%低減。</Text>
+		</Replace>
+		<!--  -->
+		<!-- A -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_FOR_NAME" Language="ja_JP">
+			<Text>チットール</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_FOURTH_NAME" Language="ja_JP">
+			<Text>チットール</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_FOR_DESCRIPTION" Language="ja_JP">
+			<Text>チットール都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_FOR_ADJECTIVE" Language="ja_JP">
+			<Text>チットールの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_FOR" Language="ja_JP">
+			<Text>チットール</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FOURTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス チットール</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FOURTH_DESCRIPTION" Language="ja_JP">
+			<Text>高級資源の [ICON_RESOURCE_SAFFRON] サフランと [ICON_RESOURCE_SAPPHIRES] サファイアを得ることができ、それぞれが [ICON_Amenities] 快適性6を供給する。この2つの資源を手に入れる他の手段はゲーム内に存在しない。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_FIV_NAME" Language="ja_JP">
+			<Text>蘭芳</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_FIFTH_NAME" Language="ja_JP">
+			<Text>蘭芳</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_FIV_DESCRIPTION" Language="ja_JP">
+			<Text>蘭芳都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_FIV_ADJECTIVE" Language="ja_JP">
+			<Text>蘭芳の</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_FIV" Language="ja_JP">
+			<Text>蘭芳</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FIFTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス 蘭芳</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FIFTH_DESCRIPTION" Language="ja_JP">
+			<Text>高級資源の [ICON_RESOURCE_OPIUM] アヘンと [ICON_RESOURCE_YANWO] 燕窩を得ることができ、それぞれが [ICON_Amenities] 快適性6を供給する。この2つの資源を手に入れる他の手段はゲーム内に存在しない。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_SIX_NAME" Language="ja_JP">
+			<Text>ミタウ</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_SIXTH_NAME" Language="ja_JP">
+			<Text>ミタウ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_SIX_DESCRIPTION" Language="ja_JP">
+			<Text>ミタウ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_SIX_ADJECTIVE" Language="ja_JP">
+			<Text>ミタウの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_SIX" Language="ja_JP">
+			<Text>ミタウ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_SIXTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス ミタウ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_SIXTH_DESCRIPTION" Language="ja_JP">
+			<Text>複数の大陸にまたがる [ICON_TradeRoute] 交易路は、起点都市の外洋タイル1つにつき [ICON_PRODUCTION] 生産力+0.5。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_SEV_NAME" Language="ja_JP">
+			<Text>ヨムスボルグ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_SEV_DESCRIPTION" Language="ja_JP">
+			<Text>ヨムスボルグ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_SEV_ADJECTIVE" Language="ja_JP">
+			<Text>ヨムスボルグの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_SEV" Language="ja_JP">
+			<Text>ヨムスボルグ</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_SEVENTH_NAME" Language="ja_JP">
+			<Text>ヨムスボルグ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_SEVENTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス ヨムスボルグ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_SEVENTH_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_GreatGeneral] 大将軍の使用可能回数が1回多くなる。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_EIG_NAME" Language="ja_JP">
+			<Text>アラムート</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_EIGHTH_NAME" Language="ja_JP">
+			<Text>アラムート</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_EIGDESCRIPTION" Language="ja_JP">
+			<Text>アラムート都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_EIG_DESCRIPTION" Language="ja_JP">
+			<Text>アラムート都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_EIG_ADJECTIVE" Language="ja_JP">
+			<Text>アラムートの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_EIG" Language="ja_JP">
+			<Text>アラムート</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_EIGHTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス アラムート</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_EIGHT_DESCRIPTION" Language="ja_JP">
+			<Text>他の文明に対して1レベル高い外交的視野を得る。</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_EIGHTH_DESCRIPTION" Language="ja_JP">
+			<Text>他の文明に対して1レベル高い外交的視野を得る。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_NIN_NAME" Language="ja_JP">
+			<Text>シーラーズ</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_NINTH_NAME" Language="ja_JP">
+			<Text>シーラーズ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_NIN_DESCRIPTION" Language="ja_JP">
+			<Text>シーラーズ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_NIN_ADJECTIVE" Language="ja_JP">
+			<Text>シーラーズの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_NIN" Language="ja_JP">
+			<Text>シーラーズ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_NINTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス シーラーズ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_NINTH_DESCRIPTION" Language="ja_JP">
+			<Text>高級資源の [ICON_RESOURCE_RUGS] 絨毯と [ICON_RESOURCE_PORCELAIN] 瓷器を得ることができ、それぞれが [ICON_Amenities] 快適性6を供給する。この2つの資源を手に入れる他の手段はゲーム内に存在しない。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_TEN_NAME" Language="ja_JP">
+			<Text>ブルゴーニュ</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_TENTH_NAME" Language="ja_JP">
+			<Text>ブルゴーニュ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_TEN_DESCRIPTION" Language="ja_JP">
+			<Text>ブルゴーニュ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_TEN_ADJECTIVE" Language="ja_JP">
+			<Text>ブルゴーニュの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_TEN" Language="ja_JP">
+			<Text>ブルゴーニュ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_TENTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス ブルゴーニュ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_TENTH_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_ALLIANCE] 同盟国につづく [ICON_TradeRoute] 交易路がある都市は、 [ICON_CULTURE] 文化力+10%。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_ELE_NAME" Language="ja_JP">
+			<Text>タウングー</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_ELEVENTH_NAME" Language="ja_JP">
+			<Text>タウングー</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_ELE_DESCRIPTION" Language="ja_JP">
+			<Text>タウングー都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_ELE_ADJECTIVE" Language="ja_JP">
+			<Text>タウングーの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_ELE" Language="ja_JP">
+			<Text>タウングー</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_ELEVENTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス タウングー</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_ELEVENTH_DESCRIPTION" Language="ja_JP">
+			<Text>兵営区域のある都市では、各 [ICON_Citizen] 市民が毎ターン及ぼす忠誠心への圧力+0.5。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_TWE_NAME" Language="ja_JP">
+			<Text>アッシュル</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_TWELWTH_NAME" Language="ja_JP">
+			<Text>アッシュル</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_TWE_DESCRIPTION" Language="ja_JP">
+			<Text>アッシュル都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_TWE_ADJECTIVE" Language="ja_JP">
+			<Text>アッシュルの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_TWE" Language="ja_JP">
+			<Text>アッシュル</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_TWELWTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス アッシュル</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_TWELWTH_DESCRIPTION" Language="ja_JP">
+			<Text>新たな時代に入ると、その時代の1つのランダムな技術に対して [ICON_TechBoosted] ひらめきを発動する。([ICON_GLORY_GOLDEN_AGE] 黄金時代であれば2つ。)</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_THT_NAME" Language="ja_JP">
+			<Text>ファイユーム</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_THIRTEENTH_NAME" Language="ja_JP">
+			<Text>ファイユーム</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_THT_DESCRIPTION" Language="ja_JP">
+			<Text>ファイユーム都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_THT_ADJECTIVE" Language="ja_JP">
+			<Text>ファイユームの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_THT" Language="ja_JP">
+			<Text>ファイユーム</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_THIRTEENTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス ファイユーム</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_THIRTEENTH_DESCRIPTION" Language="ja_JP">
+			<Text>ダムおよび運河1つにつき [ICON_TradeRoute] 交易路の数+1。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_FRT_NAME" Language="ja_JP">
+			<Text>アンブロジアーナ</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_FOURTEENTH_NAME" Language="ja_JP">
+			<Text>アンブロジアーナ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_FRT_DESCRIPTION" Language="ja_JP">
+			<Text>アンブロジアーナ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_FRT_ADJECTIVE" Language="ja_JP">
+			<Text>アンブロジアーナの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_FRT" Language="ja_JP">
+			<Text>アンブロジアーナ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FOURTEENTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス アンブロジアーナ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FOURTEENTH_DESCRIPTION" Language="ja_JP">
+			<Text>[ICON_GreatScientist] 大科学者の使用可能回数が1回多くなる。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_FVT_NAME" Language="ja_JP">
+			<Text>マイスール</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_PLATI_FIVETEENTH_NAME" Language="ja_JP">
+			<Text>マイスール</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_FVT_DESCRIPTION" Language="ja_JP">
+			<Text>マイスール都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_FVT_ADJECTIVE" Language="ja_JP">
+			<Text>マイスールの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_FVT" Language="ja_JP">
+			<Text>マイスール</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FIVETEENTH_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス マイスール</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_FIVETEENTH_DESCRIPTION" Language="ja_JP">
+			<Text>主要文明との戦争中は、軍事政策スロット+1。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_CORPORATION_NAME" Language="ja_JP">
+			<Text>マカオ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_CORPORATION_DESCRIPTION" Language="ja_JP">
+			<Text>マカオ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_CORPORATION_ADJECTIVE" Language="ja_JP">
+			<Text>マカオの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_CORPORATION" Language="ja_JP">
+			<Text>マカオ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_CORPORATION_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス マカオ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_CORPORATION_DESCRIPTION" Language="ja_JP">
+			<Text>産業を建設すると、隣接するタイルで文化爆弾が発動する。沿岸タイルに建設された産業の [ICON_PRODUCTION] 生産力+2。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_EXPLORATION_NAME" Language="ja_JP">
+			<Text>ケープタウン</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_EXPLORATION_DESCRIPTION" Language="ja_JP">
+			<Text>ケープタウン都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_EXPLORATION_ADJECTIVE" Language="ja_JP">
+			<Text>ケープタウン</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_EXPLORATION" Language="ja_JP">
+			<Text>ケープタウン</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_EXPLORATION_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス ケープタウン</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_EXPLORATION_DESCRIPTION" Language="ja_JP">
+			<Text>ターン毎の [ICON_JNR_GreatExplorer] 大探検家ポイント+100%。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_DOJO_NAME" Language="ja_JP">
+			<Text>薩摩</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_DOJO_DESCRIPTION" Language="ja_JP">
+			<Text>薩摩都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_DOJO_ADJECTIVE" Language="ja_JP">
+			<Text>薩摩</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_DOJO" Language="ja_JP">
+			<Text>薩摩</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_DOJO_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス 薩摩</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_DOJO_DESCRIPTION" Language="ja_JP">
+			<Text>劇場広場区域に道場を建設できるようになる。[NEWLINE][NEWLINE]美術館に取ってかわる建造物。テーマ化できないが、追加の [ICON_GreatWork_Writing] 傑作 (書物) スロットを1つ持つ。この都市が所蔵する傑作1つにつき [ICON_Production] 生産力+1。総合娯楽施設とウォーターパークの建造物は、そのレベルに等しい [ICON_Faith] 信仰力を産出する。この都市で訓練されたすべての陸上ユニットは、負傷による [ICON_Strength] 戦闘力の低下幅-50%。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_THEODORO_NAME" Language="ja_JP">
+			<Text>テオドロ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_THEODORO_DESCRIPTION" Language="ja_JP">
+			<Text>テオドロ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_THEODORO_ADJECTIVE" Language="ja_JP">
+			<Text>テオドロの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_THEODORO" Language="ja_JP">
+			<Text>テオドロ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_THEODORO_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス テオドロ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_THEODORO_DESCRIPTION" Language="ja_JP">
+			<Text>聖地区域とその建造物を築くと、[ICON_Movement] 移動力+1の重騎兵ユニットが無償で手に入る。</Text>
+		</Replace>
+		<!--  -->
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_RRIGA_NAME" Language="ja_JP">
+			<Text>リガ</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_RRIGA_DESCRIPTION" Language="ja_JP">
+			<Text>リガ都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_RRIGA_ADJECTIVE" Language="ja_JP">
+			<Text>リガの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_RRIGA" Language="ja_JP">
+			<Text>リガ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_RRIGA_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス リガ</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_RRIGA_DESCRIPTION" Language="ja_JP">
+			<Text>沿岸に隣接する工業地帯区域1つにつき [ICON_TradeRoute] 交易路の数+1。</Text>
+		</Replace>
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_VIENNA_NAME" Language="ja_JP">
+			<Text>ウィーン</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_VIENNA_DESCRIPTION" Language="ja_JP">
+			<Text>ウィーン都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_VIENNA_ADJECTIVE" Language="ja_JP">
+			<Text>ウィーンの</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_VIENNA" Language="ja_JP">
+			<Text>ウィーン</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_VIENNA_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス ウィーン</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_VIENNA_DESCRIPTION" Language="ja_JP">
+			<Text>ターン毎の [ICON_GreatDiplomats] 大外交官ポイントと [ICON_GreatMusician] 大音楽家ポイント+50%。</Text>
+		</Replace>
+		<!--  -->
+		<Replace Tag="LOC_PLATI_CITI_STAT_LOSANGELES_NAME" Language="ja_JP">
+			<Text>ロサンゼルス</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_LOSANGELES_DESCRIPTION" Language="ja_JP">
+			<Text>ロサンゼルス都市国家</Text>
+		</Replace>
+		<Replace Tag="LOC_PLATI_CITI_STAT_LOSANGELES_ADJECTIVE" Language="ja_JP">
+			<Text>ロサンゼルス</Text>
+		</Replace>
+		<Replace Tag="LOC_CITY_NAME_LOSANGELES" Language="ja_JP">
+			<Text>ロサンゼルス</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_LOSANGELES_NAME" Language="ja_JP">
+			<Text>宗主国ボーナス ロサンゼルス</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_PLATI_LOSANGELES_DESCRIPTION" Language="ja_JP">
+			<Text>ターン毎の [ICON_GreatEntertainers] 大芸能人ポイント+100%。</Text>
+		</Replace>
+		<!-- Resources -->
+		<Replace tag="LOC_RESOURCE_OPIUM_NAME" Language="ja_JP">
+			<Text>アヘン</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_OPIUM_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>アヘンは、ケシから採取される物質であり、数千年にわたる複雑な歴史を有する。古代地中海、アジア、中東などの文明において使用されていたことが確認されている。古くからその鎮痛作用が知られ、鎮静や痛み止めとして広く用いられてきた。一方で、娯楽的な使用や依存性が問題とされており、19世紀にはこの問題が深刻化してアヘン戦争を引き起こし、中国と欧米諸国との間に衝突をもたらした。この戦争の結果、アヘン貿易に対する厳格な規制が導入されることとなった。その後、合成オピオイドの開発や依存の危険性に対する認識の向上により、アヘンの使用と流通を管理しようとする国際的な取り組みが進められている。今日においても、アヘンおよびその誘導体は医療分野で一定の重要性を保ちつつ、違法生産・取引の抑制が国際社会にとって重要な課題となっている。</Text>
+		</Replace>
+		<Replace tag="LOC_RESOURCE_YANWO_NAME" Language="ja_JP">
+			<Text>燕窩</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_YANWO_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>燕窩（えんか）は、食用のツバメの巣として知られ、東南アジア（特にマレーシア、インドネシア、タイ）や中国の一部地域において長い歴史を有してきた。ツバメの一種であるアナツバメが唾液を用いて作るこの巣は、硬化した後に採取され、食用・薬用として珍重されてきた。中国文化においては、その健康増進効果が信じられ、長年にわたり高級食材・漢方薬の一つとして用いられている。この燕窩の採取と取引は、現在では一大産業へと発展しており、環境保護と持続可能な採取方法の確保に関する取り組みも進んでいる。燕窩は現代においても伝統医療と高級料理の分野で高い需要を持ち続けている。</Text>
+		</Replace>
+		<Replace tag="LOC_RESOURCE_SAFFRON_NAME" Language="ja_JP">
+			<Text>サフラン</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_SAFFRON_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>サフランは、クロッカス属の植物の花から採取される高価な香辛料であり、その歴史は数千年に及ぶ。中東、アジア、地中海沿岸の古代文明において使用されていた記録が残る。インドのラージャスターン州に位置するメーワールやチットール地方においても、サフランは文化的・食文化的に重要な役割を果たしてきた。メーワールのマハーラージャたちは、王侯貴族の料理や儀礼においてサフランを多用し、その栽培や使用を支援していたことが知られている。サフランは王侯文化の象徴であり、その豊かな香りと鮮やかな色彩によって、富と威信を体現する存在として高く評価されていた。</Text>
+		</Replace>
+		<Replace tag="LOC_RESOURCE_SAPPHIRES_NAME" Language="ja_JP">
+			<Text>サファイア</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_SAPPHIRES_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>サファイアは、青色を呈するコランダム系の貴石であり、古代より美しさと神秘性から高く評価されてきた宝石である。インド・ラージャスターン州のメーワールやチットール地方において、サファイアは王族の装飾品として重要な位置を占めていた。特にチットールガル（チットール）の支配者たちは、サファイアや他の宝石を王室の宝飾品に用い、その威信と権威を示していた。サファイアはメーワール王国における贅沢さと伝統を象徴する存在であり、現在においてもその文化的価値と歴史的意義は継承されている。</Text>
+		</Replace>
+		<Replace tag="LOC_RESOURCE_RUGS_NAME" Language="ja_JP">
+			<Text>絨毯</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_RUGS_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>ペルシャ絨毯は、その精緻な手工芸技術と芸術性の高さによって、2000年以上にわたる伝統を持つ。イラン（旧ペルシャ）では、多くの王朝の下で絨毯製作が栄え、とりわけファールス王国（現シーラーズ）ではその中心的な役割を果たしていた。ペルシャ絨毯はその品質と芸術的価値から国際的に高い評価を受け、長い間贅沢品として取引されてきた。デザインや技法は時代と共に変遷しながらも、地域の多様な文化的要素を反映してきた。現代においても、ペルシャ絨毯はペルシャ文化の象徴であり続けている。</Text>
+		</Replace>
+		<Replace tag="LOC_RESOURCE_PORCELAIN_NAME" Language="ja_JP">
+			<Text>瓷器</Text>
+		</Replace>
+		<Replace tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_PORCELAIN_CHAPTER_HISTORY_PARA_1" Language="ja_JP">
+			<Text>瓷器は、高温で焼成された陶瓷器の一種であり、その硬さと透光性により高く評価されている。起源は古代中国に遡るが、「ポーセリン（瓷器）」や「チャイナウェア」という用語は、シルクロードにおける重要な交易拠点であったイランのファールス王国やシーラーズの影響を受けているとされる。真の瓷器技術は唐代（7～10世紀）および宋代（10～13世紀）の中国で完成を見た。その製法は長く秘匿され、瓷器は富と地位の象徴として国際的な貿易において極めて高い価値を持った。後にその技術は他国にも伝わり、世界各地で独自の瓷器文化が発展したが、いずれにしても中国瓷器の歴史的意義は今なお色褪せていない。</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

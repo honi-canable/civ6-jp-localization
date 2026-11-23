@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+
+		<!-- ウォーターフロント区域 -->
+
+		<Replace Tag="LOC_DISTRICT_WATERFRONT_NAME" Language="ja_JP">
+			<Text>ウォーターフロント</Text>
+		</Replace>	
+
+			<Replace Tag="LOC_DISTRICT_WATERFRONT_DESCRIPTION" Language="ja_JP">
+				<Text>沿岸タイルに建設する区域。都市の成長率と住宅を増加させる。都心に隣接している場合、[ICON_Amenities] 快適性+1。礁には建設できない。</Text>
+			</Replace>	
+
+				<Replace Tag="LOC_PEDIA_DISTRICT_WATERFRONT_1" Language="ja_JP">
+					<Text>現代の都市計画において、ウォーターフロント地区とは、大きな水域（河川、運河、湖、海など）のほとりに位置する地区を指す。</Text>
+				</Replace>	
+
+				<Replace Tag="LOC_PEDIA_DISTRICT_WATERFRONT_2" Language="ja_JP">
+					<Text>20世紀初頭以降、都市中心部の埠頭は徐々に時代遅れとなった。国際旅客船の衰退、自動化されたコンテナターミナルの登場、特殊船舶の大型化がその要因である。このため、荒廃したウォーターフロントを再生するために、多くの住宅開発プロジェクトが進められた。その多くは、広大な水域を見渡せる不動産の価値の高さにより、大成功を収めている。</Text>
+				</Replace>	
+
+				<Replace Tag="LOC_WTR_CityCenter_Food_Description" Language="ja_JP">
+					<Text>隣接する都心区域により [ICON_FOOD] 食料+{1_num}。</Text>
+				</Replace>	
+
+				<Replace Tag="LOC_WTR_WTR_Harbor_Food_Description" Language="ja_JP">
+					<Text>隣接する港区域により [ICON_FOOD] 食料+{1_num}。</Text>
+				</Replace>	
+
+				<Replace Tag="LOC_WTR_Government_Food_Description" Language="ja_JP">
+					<Text>隣接する政府複合施設により [ICON_FOOD] 食料+{1_num}。</Text>
+				</Replace>	
+
+				<Replace Tag="LOC_WTR_Reef_Food_Description" Language="ja_JP">
+					<Text>隣接する{LOC_FEATURE_REEF_NAME}により [ICON_FOOD] 食料+{1_num}。</Text>
+				</Replace>	
+
+				<Replace Tag="LOC_WTR_District_Food_Description" Language="ja_JP">
+					<Text>隣接する区域により [ICON_FOOD] 食料+{1_num}。</Text>
+				</Replace>
+
+				<Replace Tag="LOC_WTR_Kelp_Food_Description" Language="ja_JP">
+					<Text>隣接する{LOC_FEATURE_SUK_KELP_NAME}により [ICON_FOOD] 食料+{1_num}。</Text>
+				</Replace>	
+
+		<!-- ウォーターフロント区域 - 建造物 -->
+
+		<Replace Tag="LOC_BUILDING_WTR_BREAKWATER_NAME" Language="ja_JP">
+			<Text>防波堤</Text>
+		</Replace>	
+
+			<Replace Tag="LOC_BUILDING_WTR_BREAKWATER_DESCRIPTION" Language="ja_JP">
+				<Text>この都市の沿岸タイルの [ICON_FOOD] 食料+1。この都市の{LOC_FEATURE_REEF_NAME}の [ICON_SCIENCE] 科学力+1。</Text>
+			</Replace>	
+
+				<Replace Tag="LOC_PEDIA_BUILDING_WTR_BREAKWATER_1" Language="ja_JP">
+					<Text>防波堤は、天候や沿岸流の影響から停泊地を守るために建設される構造物であり、波の勢いを弱めることで安全な港を提供する。また、海岸侵食を防ぐ目的でも使用されることが多い。</Text>
+				</Replace>	
+
+		<Replace Tag="LOC_BUILDING_WTR_BOARDWALK_NAME" Language="ja_JP">
+			<Text>ボードウォーク</Text>
+		</Replace>	
+
+			<Replace Tag="LOC_BUILDING_WTR_BOARDWALK_DESCRIPTION" Language="ja_JP">
+				<Text>隣接するタイルの [ICON_CULTURE] 文化力+1、[ICON_FAITH] 信仰力+1。隣接する沿岸特徴タイルおよびアピールが「最高」の陸上タイルは、さらに [ICON_CULTURE] 文化力+1、 [ICON_FAITH] 信仰力+1、 [ICON_FOOD] 食料+2。ウォーターフロント区域の隣接ボーナスによる [ICON_FOOD] 食料に等しい [ICON_TOURISM] 観光力をもたらす。</Text>
+			</Replace>	
+
+				<Replace Tag="LOC_PEDIA_BUILDING_WTR_BOARDWALK_1" Language="ja_JP">
+					<Text>ボードウォークとは、ウォーターフロントやビーチ沿いの遊歩道を指す。一般的には木の板で作られるが、人通りの増加に伴い、耐久性の高いコンクリートやレンガで舗装された遊歩道へと発展することもある。</Text>
+				</Replace>	
+
+		<!-- 工廠区域 -->
+
+		<Replace Tag="LOC_DISTRICT_ARSENAL_NAME" Language="ja_JP">
+			<Text>工廠</Text>
+		</Replace>	
+
+			<Replace Tag="LOC_DISTRICT_ARSENAL_DESCRIPTION" Language="ja_JP">
+				<Text>海上の軍事施設を建造するための区域。このタイルでの乗船や下船は [ICON_Movement] 移動ペナルティなしでおこなえる。陸地に隣接する沿岸や湖にのみ建設可能。兵営がある都市には建設できない。また、礁には建設できない。</Text>
+			</Replace>	
+
+				<Replace Tag="LOC_PEDIA_DISTRICT_ARSENAL_1" Language="ja_JP">
+					<Text>工廠(アーセナル)は、元来、軍艦の建造、整備、修理、保存を行う施設を指していた。17世紀以降、その意味は拡張され、軍事装備の製造・保管施設全般を指すようになった。</Text>
+				</Replace>
+
+		<!-- 工廠区域 - 建造物 -->
+
+		<Replace Tag="LOC_BUILDING_ARS_WAREHOUSE_NAME" Language="ja_JP">
+			<Text>兵器庫</Text>
+		</Replace>	
+
+			<Replace Tag="LOC_BUILDING_ARS_WAREHOUSE_DESCRIPTION" Language="ja_JP">
+				<Text>この都市で訓練を受けた海洋ユニットの戦闘経験値+25%。[NEWLINE]戦略資源の備蓄+10 (標準のスピードで)。</Text>
+			</Replace>	
+
+				<Replace Tag="LOC_PEDIA_BUILDING_ARS_WAREHOUSE_1" Language="ja_JP">
+					<Text>工廠には、大量の装備を保管するための広大な倉庫が必要であった。これにより、当時の複雑な軍艦の運用・維持が可能となった。</Text>
+				</Replace>	
+
+		<Replace Tag="LOC_BUILDING_ARS_DRYDOCK_NAME" Language="ja_JP">
+			<Text>乾船渠</Text>
+		</Replace>
+
+			<Replace Tag="LOC_BUILDING_ARS_DRYDOCK_DESCRIPTION" Language="ja_JP">
+				<Text>この都市で訓練を受けた海洋ユニットの戦闘経験値+25%。この都市の未開発の沿岸タイルの [ICON_PRODUCTION] 生産力+1。隣接する未開発のタイルの [ICON_PRODUCTION] 生産力+1。[NEWLINE]戦略資源の備蓄+10 (標準のスピードで)。[NEWLINE]この都市で工兵を訓練可能。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_PEDIA_BUILDING_ARS_DRYDOCK_1" Language="ja_JP">
+					<Text>乾船渠は、船舶の修理、保守、建造、および解体を行うために、水を抜くことができる細長い施設である。</Text>
+				</Replace>
+
+		<Replace Tag="LOC_BUILDING_ARS_NAVALACADEMY_NAME" Language="ja_JP">
+			<Text>海兵学校</Text>
+		</Replace>
+
+			<Replace Tag="LOC_BUILDING_ARS_NAVALACADEMY_DESCRIPTION" Language="ja_JP">
+				<Text>この都市で訓練を受けた海洋ユニットの戦闘経験値+25%。[NEWLINE]戦略資源の備蓄+10 (標準のスピードで)。艦隊と大艦隊を直接訓練できる。[NEWLINE]艦隊と大艦隊の訓練コストが25%低下する。</Text>
+			</Replace>
+
+				<Replace Tag="LOC_PEDIA_BUILDING_ARS_NAVALACADEMY_1" Language="ja_JP">
+					<Text>海兵学校は、将来の海軍士官のための学士課程教育を提供する国家機関である。20世紀以前、海軍の訓練は主に艦上で行われていたが、近代になると陸上に施設が建設された。フランスやイギリスの海軍学校は比較的最近になって陸上の訓練施設を持つようになったが、陸軍の士官学校とは対照的に、その歴史は比較的短い。</Text>
+				</Replace>
+
+		<!-- バニラ区域 -->
+
+		<Replace Tag="LOC_WTR_Waterfront_Gold_Description" Language="ja_JP">
+			<Text>隣接するウォーターフロント区域により [ICON_GOLD] ゴールド+{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_WTR_Arsenal_Gold_Description" Language="ja_JP">
+			<Text>隣接する工廠区域により [ICON_GOLD] ゴールド+{1_num}。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_WTR_Arsenal_Prod_Description" Language="ja_JP">
+			<Text>隣接する工廠区域により [ICON_PRODUCTION] 生産力+{1_num}。</Text>
+		</Replace>
+
+		<!-- バニラ建造物 -->
+
+		<Replace Tag="LOC_BUILDING_LIGHTHOUSE_EXPANSION2_DESCRIPTION" Language="ja_JP">
+			<Text>この都市の漁船の [ICON_GOLD] ゴールド+2。この都市が沿岸に隣接している場合、[ICON_HOUSING] 住宅+2。市場がない場合、 [ICON_TradeRoute] 交易路の容量+1。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_SHIPYARD_EXPANSION2_DESCRIPTION" Language="ja_JP">
+			<Text>港区域の隣接ボーナスと同じ [ICON_Production] 生産力ボーナスを得る。この都市の漁船の [ICON_PRODUCTION] 生産力+1。この都市を起点とする国際 [ICON_TradeRoute] 交易路の [ICON_GOLD] ゴールド+6。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_SEAPORT_DESCRIPTION" Language="ja_JP">
+			<Text>この都市の全沿岸タイルの [ICON_Gold] ゴールド+1。この都市の漁船の [ICON_GOLD] ゴールド+2。</Text>
+		</Replace>
+
+		<!-- エチオピアパック -->
+
+		<Replace Tag="LOC_BUILDING_CONSULATE_DESCRIPTION" Language="ja_JP">
+			<Text>ターンごとの影響力ポイント+2。この都市や兵営区域、工廠区域のある都市を狙う敵スパイのレベルが1低下する。</Text>
+		</Replace>
+
+		<!-- バニラ世界遺産 -->
+
+		<Replace Tag="LOC_BUILDING_VENETIAN_ARSENAL_DESCRIPTION" Language="ja_JP">
+			<Text>海洋ユニットを訓練するごとにもう1つ海洋ユニットを得る。工廠区域に隣接した沿岸タイルにのみ建設可能。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_BUILDING_SYDNEY_OPERA_HOUSE_DESCRIPTION" Language="ja_JP">
+			<Text>陸地とウォーターフロント区域に隣接した沿岸にのみ建設可能。</Text>
+		</Replace>
+
+		<!-- バニラ政策 -->
+
+		<Replace Tag="LOC_POLICY_MILITARY_RESEARCH_EXPANSION1_DESCRIPTION" Language="ja_JP">
+			<Text>士官学校、海兵学校、ルネサンス時代の防壁の [ICON_Science] 科学力+2。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_VETERANCY_DESCRIPTION_XP2" Language="ja_JP">
+			<Text>兵営区域と工廠区域、およびこれらの区域の建造物に対して [ICON_Production] 生産力+30%。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_THIRD_ALTERNATIVE_DESCRIPTION_XP2" Language="ja_JP">
+			<Text>各研究所、士官学校、海兵学校、石炭火力発電所、石油火力発電所、原子力発電所からの [ICON_Culture] 文化力+2、 [ICON_Gold] ゴールド+4。</Text>
+		</Replace>
+
+		<Replace Tag="LOC_POLICY_INTEGRATED_SPACE_CELL_DESCRIPTION" Language="ja_JP">
+			<Text>都市に士官学校または海兵学校がある場合、宇宙開発競争プロジェクトに対する [ICON_Production] 生産力+15%。</Text>
+		</Replace>
+
+		<!-- ロックバンド -->
+
+		<Replace Tag="LOC_PROMOTION_SURF_ROCK_DESCRIPTION" Language="ja_JP">
+			<Text>シーサイドリゾートとウォーターフロント区域で演奏すると、 [ICON_TOURISM] 観光力+500。(ウォーターフロント区域にボードウォークがあれば [ICON_TOURISM] 観光力+1000)。本来の経験より1レベル高い能力を発揮する。</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>

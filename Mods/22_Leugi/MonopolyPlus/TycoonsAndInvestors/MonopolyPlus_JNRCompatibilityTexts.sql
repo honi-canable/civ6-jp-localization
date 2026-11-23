@@ -1,0 +1,2 @@
+INSERT OR REPLACE INTO LocalizedText (Language,	Tag, Text) VALUES
+("ja_JP", "LOC_UNIT_LEU_INVESTOR_DESCRIPTION", "高コストの民間人ユニット。購入には{LOC_BUILDING_BANK_NAME}か{LOC_BUILDING_JNR_GUILDHALL_NAME}か{LOC_BUILDING_JNR_MERCHANT_QUARTER_NAME}のある商業ハブ区域が必要。[ICON_GOLD] ゴールドでのみ購入できる。[NEWLINE][NEWLINE]高級資源のタイルで大企業を創設し、都市が「商品」を開発できるようになる。また、高級資源や戦略資源のある中立タイルに多国籍企業や洋上タンカーを建設し、それらの資源を獲得できる。さらに、他文明の高級資源の隣に倉庫やコンテナ港を建設し、国際 [ICON_TRADEROUTE] 交易路や大企業の産出を強化できる。");
