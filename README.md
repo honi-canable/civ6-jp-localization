@@ -68,13 +68,6 @@ Discord: [Civ6日本語moddingサーバー](https://discord.gg/XmtPrhsQ7j)
 | [More Maritime: Seaside Sectors](https://steamcommunity.com/sharedfiles/filedetails/?id=2601169154) | 追加建造物のBreakwaterを「防波堤」、既存のFlood Barrierを「防潮堤」と表記。 |
 | [Hospital District](https://steamcommunity.com/sharedfiles/filedetails/?id=3483460357) |  |
 | [light Industrial Zone](https://steamcommunity.com/sharedfiles/filedetails/?id=3489161598) |  |
-| [Maritime District Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3668683945) |  |
-| [Walled Quarter](https://steamcommunity.com/sharedfiles/filedetails/?id=2851654918) |  |
-| [Modular Adjacency Bonuses · Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3429735059) |  |
-| [District Pleasure Boat](https://steamcommunity.com/sharedfiles/filedetails/?id=3567787952) |  |
-| [Manor District and Great Agriculturalist](https://steamcommunity.com/sharedfiles/filedetails/?id=3516350860) | 区域と大農学者のテキストに対応。 |
-| [Generator Districts](https://steamcommunity.com/sharedfiles/filedetails/?id=3504749688) |  |
-| [Port Lime - Bridge Districts](https://steamcommunity.com/sharedfiles/filedetails/?id=2331527458) |  |
 | [Sailor Cat's Watchtower Improvement](https://steamcommunity.com/sharedfiles/filedetails/?id=1897241626) |  |
 
 <a id="units"></a>
@@ -316,7 +309,7 @@ Appeal, Loyalty and Prestige (Diplo VP) Font Iconsのアイコン置換部分は
 | [Leugi's Victory Projects and Test of Time Game Mode](https://steamcommunity.com/sharedfiles/filedetails/?id=2959768438) | Diplomacy Compatibility PatchやHide Stats Evolvedとの併用では、世界ランキング画面の表示不具合が報告されています。 |
 
 <a id="other-mods"></a>
-### 交易・UI・その他
+### その他
 
 | MOD | 対応範囲・補足 |
 | --- | --- |
