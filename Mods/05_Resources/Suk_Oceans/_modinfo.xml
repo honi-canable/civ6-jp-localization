@@ -37,7 +37,7 @@
 		</UpdateText>
 
 		<UpdateText id="AltEconLocalisation">
-			<Properties><LoadOrder>6</LoadOrder></Properties>
+			<Properties><LoadOrder>10</LoadOrder></Properties>
 			<Criteria>Monopolies_Mode</Criteria>
 			<Criteria>Suk_Oceans_Mode</Criteria>
 			<File>Suk_AltEcon_Localisation.sql</File>

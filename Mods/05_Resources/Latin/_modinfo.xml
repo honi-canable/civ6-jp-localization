@@ -27,7 +27,7 @@
 		</DoNothing>
 
 		<UpdateText id="UpdateText">
-			<Properties><LoadOrder>15</LoadOrder></Properties>
+			<Properties><LoadOrder>10</LoadOrder></Properties>
 			<File>Latin American Resources_jp.sql</File>
 		</UpdateText>
 

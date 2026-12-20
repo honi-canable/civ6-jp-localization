@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="664d17a5-f3be-493a-9332-8e20da1166fa">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- JP Translation Disabler -->
+		<DoNothing id="Resources_JP_Translation_Disabler">
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="CIVITAS_ResourcesText"/>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="CIVITAS_ResourcesMODEText"/>
+		</DoNothing>
+
+		<UpdateText id="UpdateText">
+			<Properties><LoadOrder>10</LoadOrder></Properties>
+			<File>p0k_Resources_Localisation.sql</File>
+		</UpdateText>
+
+		<UpdateText id="Monopolies_UpdateText">
+			<Criteria>Monopolies_Mode</Criteria>
+			<Properties><LoadOrder>15</LoadOrder></Properties>
+			<File>p0k_Resources_MODE_Localisation.sql</File>
+		</UpdateText>
+		
+	</InGameActions>
+</Mod>

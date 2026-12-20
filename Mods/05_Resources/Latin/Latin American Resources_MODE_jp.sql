@@ -1,111 +1,80 @@
 --========================================================================================================================
--- リソース情報をセット
---========================================================================================================================
---------------------------------------------------------------------
-	DROP TABLE IF EXISTS LatResources;
-	CREATE TEMPORARY TABLE "LatResources"(
-		"ResourceType" 					TEXT,
-		"ResourceTypeShort" 			TEXT,
-		"ResourceEffectDescription" 	TEXT,
-		"SingularResourceName"			TEXT
-	);
-
-	INSERT INTO LatResources
-			(ResourceType,					ResourceTypeShort,			ResourceEffectDescription,			SingularResourceName)
-	VALUES	("RESOURCE_LEU_P0K_CAPYBARAS",	"LEU_P0K_CAPYBARAS",		'SCIENCE_YIELD_BONUS',				'Capybara'),
-			("RESOURCE_LEU_P0K_COCA",		"LEU_P0K_COCA",				'GOLD_YIELD_BONUS',					'Coca'),
-			("RESOURCE_LEU_P0K_LLAMAS",		"LEU_P0K_LLAMAS",			'CIVILIAN_UNIT_DISCOUNT',			'Llama'),
-			("RESOURCE_LEU_P0K_QUINOA",		"LEU_P0K_QUINOA",			'CITY_GROWTH_DISCOUNT',				'Quinoa'),
-			("RESOURCE_LEU_P0K_YERBAMATE",	"LEU_P0K_YERBAMATE",		'MILITARY_UNIT_DISCOUNT',			'Yerba Mate');
-			
---========================================================================================================================
--- 商品とプロジェクトのテキスト
---========================================================================================================================
 -- PRODUCT
---------------------------------------------------------------------
+-- 元modのテーブル (LatResources) を使用
+--========================================================================================================================
+-------------------------------------
 -- Name
 -------------------------------------
-INSERT OR REPLACE INTO LocalizedText	(Tag, Language, Text)
+INSERT OR REPLACE INTO LocalizedText
+		(
+			Tag,
+			Language,
+			Text
+		)
 SELECT
-	"LOC_PROJECT_CREATE_CORPORATION_PRODUCT_"||ResourceTypeShort||"_NAME", "ja_JP",
+	"LOC_PROJECT_CREATE_CORPORATION_PRODUCT_"||ResourceTypeShort||"_NAME",
+	"ja_JP",
 	"[ICON_"||ResourceType||"] {LOC_"||ResourceType||"_NAME}の大企業: 新商品の開発"
 FROM LatResources;
 -------------------------------------
 -- Short Name
 -------------------------------------
-INSERT OR REPLACE INTO LocalizedText	(Tag, Language, Text)
+INSERT OR REPLACE INTO LocalizedText
+		(
+			Tag,
+			Language,
+			Text
+		)
 SELECT
-	"LOC_PROJECT_CREATE_CORPORATION_PRODUCT_"||ResourceTypeShort||"_SHORT_NAME", "ja_JP",
-	"[ICON_"||ResourceType||"] {LOC_"||ResourceType||"_NAME}の新商品の開発"
+	"LOC_PROJECT_CREATE_CORPORATION_PRODUCT_"||ResourceTypeShort||"_SHORT_NAME",
+	"ja_JP",
+	"[ICON_"||ResourceType||"] {LOC_"||ResourceType||"_NAME}の新商品開発"
 FROM LatResources;
 -------------------------------------
 -- Description
 -------------------------------------
-INSERT OR REPLACE INTO LocalizedText	(Tag, Language, Text)
+INSERT OR REPLACE INTO LocalizedText
+		(
+			Tag,
+			Language,
+			Text
+		)
 SELECT
-	"LOC_PROJECT_CREATE_CORPORATION_PRODUCT_"||ResourceTypeShort||"_DESCRIPTION", "ja_JP",
+	"LOC_PROJECT_CREATE_CORPORATION_PRODUCT_"||ResourceTypeShort||"_DESCRIPTION",
+	"ja_JP",
 	"[ICON_"||ResourceType||"] {LOC_"||ResourceType||"_NAME}資源を用いた新商品を開発、発売する。{LOC_INDUSTRY_"||ResourceEffectDescription||"_DESCRIPTION}"
 FROM LatResources;
--------------------------------------
--- Pedia Blurb
--------------------------------------
-INSERT OR REPLACE INTO LocalizedText	(Tag, Language, Text)
+
+--========================================================================================================================
+-- Civilopedia
+--========================================================================================================================
+INSERT OR REPLACE INTO LocalizedText
+		(
+			Tag,
+			Language,
+			Text
+		)
 SELECT
-	"LOC_PEDIA_CONCEPTS_"||ResourceTypeShort, "ja_JP",
-	"[NEWLINE][ICON_BULLET]{LOC_"||ResourceType||"_NAME}: {LOC_LEU_P0K_"||ResourceEffectDescription||"_DESCRIPTION}"
+	"LOC_PEDIA_CONCEPTS_"||ResourceTypeShort,
+	"ja_JP",
+	"[NEWLINE][ICON_BULLET]{LOC_"||ResourceType||"_NAME}: {LOC_LEU_P0K_RESOURCE_"||ResourceEffectDescription||"_DESCRIPTION}"
 FROM LatResources;
---========================================================================================================================
--- Civilopedia Entry
---========================================================================================================================
--- UPDATE LocalizedText
--- SET Text = Text || "[NEWLINE][NEWLINE]Latin American Resources:"||(SELECT GROUP_CONCAT("{LOC_PEDIA_CONCEPTS_"||ResourceTypeShort||"}", "") FROM LatResources)
--- WHERE Language='ja_JP' and Tag = "LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_INDUSTRIES_PARA_2";
+
 --========================================================================================================================
 -- Product Effects
 --========================================================================================================================
 INSERT OR REPLACE INTO LocalizedText
-		(Tag,					Text, Language)
-VALUES
-		(
-			"LOC_LEU_P0K_RESOURCE_CITY_GROWTH_DISCOUNT_DESCRIPTION",
-			"人口の成長+20%、 [ICON_Housing] 住宅+3。",
-			"ja_JP"
-		),
-		(
-			"LOC_LEU_P0K_RESOURCE_MILITARY_UNIT_DISCOUNT_DESCRIPTION",
-			"軍事ユニットの [ICON_Production] 生産力+30%。",
-			"ja_JP"
-		),
-		(
-			"LOC_LEU_P0K_RESOURCE_CIVILIAN_UNIT_DISCOUNT_DESCRIPTION",
-			"民間人ユニットの [ICON_Production] 生産力+30%。",
-			"ja_JP"
-		),
-		(
-			"LOC_LEU_P0K_RESOURCE_BUILDING_DISCOUNT_DESCRIPTION",
-			"建造物の [ICON_Production] 生産力+30%。",
-			"ja_JP"
-		),
-		(
-			"LOC_LEU_P0K_RESOURCE_GOLD_YIELD_BONUS_DESCRIPTION",
-			"[ICON_Gold] ゴールドの産出+25%。",
-			"ja_JP"
-		),
-		(
-			"LOC_LEU_P0K_RESOURCE_FAITH_YIELD_BONUS_DESCRIPTION",
-			"[ICON_Faith] 信仰力の産出+25%。",
-			"ja_JP"
-		),
-		(
-			"LOC_LEU_P0K_RESOURCE_SCIENCE_YIELD_BONUS_DESCRIPTION",
-			"[ICON_Science] 科学力の産出+15%。",
-			"ja_JP"
-		),
-		(
-			"LOC_LEU_P0K_RESOURCE_CULTURE_YIELD_BONUS_DESCRIPTION",
-			"[ICON_Culture] 文化力の産出+20%。",
-			"ja_JP"
-		);
+		(Language,	Tag,	Text)
+VALUES	
+		('ja_JP', 'LOC_LEU_P0K_RESOURCE_CITY_GROWTH_DISCOUNT_DESCRIPTION', '人口の成長+20%、 [ICON_Housing] 住宅+3。'),
+		('ja_JP', 'LOC_LEU_P0K_RESOURCE_MILITARY_UNIT_DISCOUNT_DESCRIPTION', '軍事ユニットの [ICON_Production] 生産力+30%。'),
+		('ja_JP', 'LOC_LEU_P0K_RESOURCE_CIVILIAN_UNIT_DISCOUNT_DESCRIPTION', '民間人ユニットの [ICON_Production] 生産力+30%。'),
+		('ja_JP', 'LOC_LEU_P0K_RESOURCE_BUILDING_DISCOUNT_DESCRIPTION', '建造物の [ICON_Production] 生産力+30%。'),
+		('ja_JP', 'LOC_LEU_P0K_RESOURCE_GOLD_YIELD_BONUS_DESCRIPTION', '[ICON_Gold] ゴールドの産出+25%。'),
+		('ja_JP', 'LOC_LEU_P0K_RESOURCE_FAITH_YIELD_BONUS_DESCRIPTION', '[ICON_Faith] 信仰力の産出+25%。'),
+		('ja_JP', 'LOC_LEU_P0K_RESOURCE_SCIENCE_YIELD_BONUS_DESCRIPTION', '[ICON_Science] 科学力の産出+15%。'),
+		('ja_JP', 'LOC_LEU_P0K_RESOURCE_CULTURE_YIELD_BONUS_DESCRIPTION', '[ICON_Culture] 文化力の産出+20%。');
+
 --========================================================================================================================
 -- Product Names
 --========================================================================================================================

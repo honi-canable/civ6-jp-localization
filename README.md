@@ -57,6 +57,7 @@ Discord: [Civ6日本語moddingサーバー](https://discord.gg/XmtPrhsQ7j)
 | [CIVILIZATION VI: WALLS OF BABYLON](https://steamcommunity.com/sharedfiles/filedetails/?id=2857775718) |  |
 | [Phantagonist's Chinese Dynasty Uniques（中国王朝特性）](https://steamcommunity.com/sharedfiles/filedetails/?id=3310033009) | ベースゲームの指導者を対象に、固有名詞・説明文を確認。 |
 | [TCS Kingdom of Jerusalem](https://steamcommunity.com/sharedfiles/filedetails/?id=1135036035) | 最低限の説明文と都市名を日本語化。 |
+| [Dootoon's Korea Remake（두툰식 한국 리메이크）](https://steamcommunity.com/sharedfiles/filedetails/?id=2944089419) |  |
 
 <a id="infrastructures"></a>
 ### 区域・建造物・施設
@@ -117,11 +118,14 @@ Sukritact氏・Albro氏の遺産は、対応する個々のMODを以下に掲載
 | [CIVILIZATION VI: EMPIRE STATE BUILDING](https://steamcommunity.com/sharedfiles/filedetails/?id=2384183359) |  |
 | [CIVILIZATION VI: KINKAKU JI](https://steamcommunity.com/sharedfiles/filedetails/?id=2329124484) |  |
 | [CIVILIZATION VI: GYEONGBOK PALACE](https://steamcommunity.com/sharedfiles/filedetails/?id=3153339483) |  |
+| [CIVILIZATION VI: SUI GUSUKU](https://steamcommunity.com/sharedfiles/filedetails/?id=3858539138) |  |
 | [CIV VI WONDER: MONG KOK](https://steamcommunity.com/sharedfiles/filedetails/?id=3158034476) |  |
 | [p0kiehl's Temple of Poseidon](https://steamcommunity.com/sharedfiles/filedetails/?id=1746376988) |  |
 | [Leugi's Suez Canal Wonder](https://steamcommunity.com/sharedfiles/filedetails/?id=3158120712) |  |
 | [MC's Lefkós Pýrgos (White Tower)](https://steamcommunity.com/sharedfiles/filedetails/?id=3005514279) |  |
 | [Yellow Crane Tower (2023)](https://steamcommunity.com/sharedfiles/filedetails/?id=2928899584) | WindFly氏の旧バージョンには非対応。旧版では説明文と効果が一致しません。 |
+| [Lakhta Center](https://steamcommunity.com/sharedfiles/filedetails/?id=3856791849) |  |
+| [Smolny Cathedral](https://steamcommunity.com/sharedfiles/filedetails/?id=3858648987) |  |
 
 <a id="natural-wonders"></a>
 ### 自然遺産
@@ -148,6 +152,7 @@ Sukritact氏・Albro氏の遺産は、対応する個々のMODを以下に掲載
 | [Sukritact's Oceans](https://steamcommunity.com/sharedfiles/filedetails/?id=2542898147) |  |
 | [Sukritact's Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=1150492115) |  |
 | [Latin American Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=2155632734) |  |
+| [CIVITAS Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=1293801965) |  |
 | [CIVITAS City-States Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1331757859) | 説明文の誤訳を修正。GrayPockets氏のパッチにも対応。都市国家名は本MODでは日本語化していないため、[adon氏の日本語化MOD](https://steamcommunity.com/sharedfiles/filedetails/?id=3119916817) を併用してください。 |
 | [Plati's City States](https://steamcommunity.com/sharedfiles/filedetails/?id=3072442713) |  |
 | [Religion Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1178185727) | Buttoを「仏塔」、既存のPagodaを「ストゥーパ」と表記。 |

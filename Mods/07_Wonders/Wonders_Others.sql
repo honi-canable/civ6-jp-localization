@@ -29,7 +29,13 @@ INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
 ('ja_JP', 'LOC_YC_THEATER', "隣接する川により [ICON_Culture] 文化力+{1_num}。(黄鶴楼)"),
 
 ('ja_JP', 'LOC_BUILDING_DOME_OF_THE_ROCK_DESCRIPTION', "自文明の都市に建設されている礼拝所1種類につき、重騎兵ユニットの [ICON_Strength] 戦闘力+3、宗教ユニットの [ICON_Religion] 宗教戦闘力+3。礼拝所のある聖地区域に隣接した丘陵タイルにのみ建設可能。"),
-('ja_JP', 'LOC_MODFEAT_DOME_OF_THE_ROCK_STRENGTH', "岩のドームにより+{1_Value}");
+('ja_JP', 'LOC_MODFEAT_DOME_OF_THE_ROCK_STRENGTH', "岩のドームにより+{1_Value}"),
+
+('ja_JP', 'LOC_BUILDING_LAKHTA_CENTER_NAME', 'ラフタ・センター'),
+('ja_JP', 'LOC_BUILDING_LAKHTA_CENTER_DESCRIPTION', '[ICON_TradeRoute] 交易路の容量+2。完成すると、この都市に交易商ユニットを2つ得る。[NEWLINE][NEWLINE]自文明のすべての国際 [ICON_TradeRoute] 交易路の [ICON_Science] 科学力+3、 [ICON_Production] 生産力+2。[NEWLINE][NEWLINE]港区域に隣接した平らな土地にのみ建設可能。'),
+
+('ja_JP', 'LOC_BUILDING_SMOLNY_CATHEDRAL_NAME', 'スモーリヌイ大聖堂'),
+('ja_JP', 'LOC_BUILDING_SMOLNY_CATHEDRAL_DESCRIPTION', 'この都市の傑作 (書物) の [ICON_Science] 科学力+2。[NEWLINE][NEWLINE]川に隣接した平らな土地にのみ建設可能。');
 
 UPDATE LocalizedText
 SET Text = '完成すると、隣接する運河区域が1つまたは2つ、自動的に建設される。海洋ユニットが運河の{LOC_WONDER_NAME}タイルを通行可能になる。[NEWLINE][NEWLINE]建設するタイルを挟んで向かい合う2つの隣接タイルのうち、1つはパナマ運河の建設タイルと連結する運河区域を築けるタイルで、もう1つは都市か水域タイル、あるいは連結する運河を築けるタイルでなければならない。森林、湿地、熱帯雨林を除去せずに建設できる。[NEWLINE][NEWLINE]この都市で工兵が訓練できるようになる。工兵の [ICON_MOVEMENT] 移動力+2、 [ICON_CHARGES] 労働力+2。運河、ダム、用水路区域から [ICON_POWER] 電力+2。これらの区域は森林、湿地、熱帯雨林を除去せずに建設できるようになる。'
@@ -62,55 +68,33 @@ DROP TABLE TempLefkosPyrgosTexts;
 --------------------------------------------------------------------------------------------------------------------------
 -- Civilopedia & Quote
 --------------------------------------------------------------------------------------------------------------------------
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_P0K_BUILDING_TEMPLE_POSEIDON_QUOTE';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_P0K_BUILDING_TEMPLE_POSEIDON_CHAPTER_HISTORY_PARA_1';
+INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
+/*
+('ja_JP', 'LOC_P0K_BUILDING_TEMPLE_POSEIDON_QUOTE', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_P0K_BUILDING_TEMPLE_POSEIDON_CHAPTER_HISTORY_PARA_1', ''),
 
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_BUILDING_LEU_SUEZ_CANAL_QUOTE';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_1';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_2';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_3';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_4';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_5';
+('ja_JP', 'LOC_BUILDING_LEU_SUEZ_CANAL_QUOTE', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_1', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_2', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_3', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_4', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LEU_SUEZ_CANAL_CHAPTER_HISTORY_PARA_5', ''),
 
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_BUILDING_MC_LEFKOS_PYRGOS_QUOTE';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_MC_LEFKOS_PYRGOS_CHAPTER_HISTORY_PARA_1';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_MC_COASTAL_WALL_CHAPTER_HISTORY_PARA_1';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_MC_COASTAL_WALL_CHAPTER_HISTORY_PARA_2';
+('ja_JP', 'LOC_BUILDING_MC_LEFKOS_PYRGOS_QUOTE', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_MC_LEFKOS_PYRGOS_CHAPTER_HISTORY_PARA_1', ''),
+('ja_JP', 'LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_MC_COASTAL_WALL_CHAPTER_HISTORY_PARA_1', ''),
+('ja_JP', 'LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_MC_COASTAL_WALL_CHAPTER_HISTORY_PARA_2', ''),
 
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_BUILDING_YELLOWCRANE_TOWER_QUOTE';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_YELLOWCRANE_TOWER_CHAPTER_HISTORY_PARA_1';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_YELLOWCRANE_TOWER_CHAPTER_HISTORY_PARA_2';
---UPDATE LocalizedText
---SET Text = ""
---WHERE Language = 'ja_JP' And Tag = 'LOC_PEDIA_WONDERS_PAGE_BUILDING_YELLOWCRANE_TOWER_CHAPTER_HISTORY_PARA_3';
-		
+('ja_JP', 'LOC_BUILDING_YELLOWCRANE_TOWER_QUOTE', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_YELLOWCRANE_TOWER_CHAPTER_HISTORY_PARA_1', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_YELLOWCRANE_TOWER_CHAPTER_HISTORY_PARA_2', ''),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_YELLOWCRANE_TOWER_CHAPTER_HISTORY_PARA_3', ''),
+*/
+
+('ja_JP', 'LOC_BUILDING_LAKHTA_CENTER_QUOTE', '「この新たな海路を通って、[NEWLINE]あらゆる国旗が我らを訪ねてくるだろう……」[NEWLINE]― アレクサンドル・プーシキン『青銅の騎士』'),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LAKHTA_CENTER_CHAPTER_HISTORY_PARA_1', 'サンクトペテルブルクへ海から入る船にとって、尖塔は何世紀にもわたり目印となってきた。海軍省の建物の頂には金色の帆船が輝き、ペトロパヴロフスク大聖堂の尖塔には天使が見守るように立っている。21世紀に入ると、はるか西のフィンランド湾岸、ラフタの地にガラスと鋼鉄の尖塔が加わった。'),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_LAKHTA_CENTER_CHAPTER_HISTORY_PARA_2', 'ラフタ・センターのタワーは高さ462メートル。平面形は五芒星に似ている。階を重ねるごとに下の階に対してわずかに角度がずれており、基部から頂部に至るまでに90度回転する。見る者がその場に立っているだけでも、外壁の各面に光が当たり、空や湾の水面をかわるがわる映し出すため、建物の姿が次々と変わっていくように見える。'),
+
+('ja_JP', 'LOC_BUILDING_SMOLNY_CATHEDRAL_QUOTE', '「ドームと尖塔が十字架の黄金の輝きに照らされる……」[NEWLINE]― アレクサンドル・ブノワ『ある芸術家の生涯』'),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_SMOLNY_CATHEDRAL_CHAPTER_HISTORY_PARA_1', '1748年、女帝エリザヴェータはサンクトペテルブルクのスモーリヌイ大聖堂の礎石を据えた。フランチェスコ・バルトロメオ・ラストレッリは、修道院の中庭の中央に白と水色の5つのドームをいただく大聖堂を配した、バロック様式の建築群を設計した。建設はヴァシーリー・スタソフの指揮の下で完了し、着工から90年近くを経た1835年に献堂された。'),
+('ja_JP', 'LOC_PEDIA_WONDERS_PAGE_BUILDING_SMOLNY_CATHEDRAL_CHAPTER_HISTORY_PARA_2', 'エカチェリーナ2世の時代、修道院の建物には後にスモーリヌイ女学院と呼ばれるようになった学校が置かれた。学校はその後、専用の校舎へ移転した。大聖堂の献堂に際し、ニコライ1世は教育の後援者であった母マリア・フョードロヴナをしのび、この聖堂に「あらゆる教育機関の大聖堂」の称号を授けた。');

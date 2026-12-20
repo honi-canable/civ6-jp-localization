@@ -1,27 +1,30 @@
 
 INSERT OR REPLACE INTO LocalizedText 
-        (Language,  Tag, Text) 
+		(Language,  Tag, Text) 
 VALUES  ('ja_JP',   'LOC_BUILDING_AL_STPETERSBASILICA_NAME', "サン・ピエトロ大聖堂"),
-        ('ja_JP',   'LOC_BUILDING_AL_STPETERSBASILICA_DESCRIPTION', "自分が創始した宗教を信仰している首都1つごとに、この都市の [ICON_CULTURE] 文化力+5%、 [ICON_FAITH] 信仰力+5%。この都市の[ICON_GreatWork_Religious] 傑作 (宗教画) は [ICON_FAITH] 信仰力+3、 [ICON_TOURISM] 観光力+300%。[NEWLINE][NEWLINE][ICON_CAPITAL] 首都に隣接した土地にのみ建設可能。宗教を創始している必要がある。"),
+		('ja_JP',   'LOC_BUILDING_AL_STPETERSBASILICA_DESCRIPTION', "自分が創始した宗教を信仰している首都1つごとに、この都市の [ICON_CULTURE] 文化力+5%、 [ICON_FAITH] 信仰力+5%。この都市の[ICON_GreatWork_Religious] 傑作 (宗教画) は [ICON_FAITH] 信仰力+3、 [ICON_TOURISM] 観光力+300%。[NEWLINE][NEWLINE][ICON_CAPITAL] 首都に隣接した土地にのみ建設可能。宗教を創始している必要がある。"),
 
-        ('ja_JP',   'LOC_WON_CL_BUILDING_ARECIBO_NAME', "アレシボ天文台"),
-        ('ja_JP',   'LOC_WON_CL_BUILDING_ARECIBO_DESCRIPTION', "山岳タイルに接しているキャンパス区域に追加の通常の隣接ボーナス。ランダムな技術を1つ得る。宇宙開発競争プロジェクトが完了するたびに、ランダムな技術1つに対してひらめきを発動する。[NEWLINE][NEWLINE]熱帯雨林の上にのみ建設可能。"),
-        ('ja_JP',   'LOC_ARECIBO_MOUNTAINS_SCIENCE', "隣接する山岳タイルにより [ICON_Science] 科学力+{1_num}。(アレシボ天文台)"),
+		('ja_JP',   'LOC_WON_CL_BUILDING_ARECIBO_NAME', "アレシボ天文台"),
+		('ja_JP',   'LOC_WON_CL_BUILDING_ARECIBO_DESCRIPTION', "山岳タイルに接しているキャンパス区域に追加の通常の隣接ボーナス。ランダムな技術を1つ得る。宇宙開発競争プロジェクトが完了するたびに、ランダムな技術1つに対してひらめきを発動する。[NEWLINE][NEWLINE]熱帯雨林の上にのみ建設可能。"),
+		('ja_JP',   'LOC_ARECIBO_MOUNTAINS_SCIENCE', "隣接する山岳タイルにより [ICON_Science] 科学力+{1_num}。(アレシボ天文台)"),
 
-        ('ja_JP',   'LOC_CL_BUILDING_CN_TOWER_NAME', "CNタワー"),
-        ('ja_JP',   'LOC_CL_BUILDING_CN_TOWER_DESCRIPTION', "美術館または考古博物館のある劇場広場区域に、放送センターが即座に建設される (CNタワーより後に建設された場合も含む)。総合娯楽施設の効果範囲が4タイル拡大する。動物園とスタジアムから、効果範囲内にある都心に [ICON_CULTURE] 文化力+2のボーナスが及ぶ。このボーナスは1つの都市に対して一度だけ適用され、効果範囲内に同種の建造物が2つ以上あってもボーナスが増えることはない。[NEWLINE][NEWLINE]総合娯楽施設区域に隣接した土地にのみ建設可能。"),
+		('ja_JP',   'LOC_CL_BUILDING_CN_TOWER_NAME', "CNタワー"),
+		('ja_JP',   'LOC_CL_BUILDING_CN_TOWER_DESCRIPTION', "美術館または考古博物館のある劇場広場区域に、放送センターが即座に建設される (CNタワーより後に建設された場合も含む)。総合娯楽施設の効果範囲が4タイル拡大する。動物園とスタジアムから、効果範囲内にある都心に [ICON_CULTURE] 文化力+2のボーナスが及ぶ。このボーナスは1つの都市に対して一度だけ適用され、効果範囲内に同種の建造物が2つ以上あってもボーナスが増えることはない。[NEWLINE][NEWLINE]総合娯楽施設区域に隣接した土地にのみ建設可能。"),
 
-        ('ja_JP',   'LOC_WON_CL_EMPIRE_STATES_NAME', "エンパイア・ステート・ビルディング"),
-        ('ja_JP',   'LOC_WON_CL_EMPIRE_STATES_DESCRIPTION', "この都市の [ICON_GOLD] ゴールド+20%。この都市のすべての{LOC_WONDER_NAME}の [ICON_GOLD] ゴールド+6、 [ICON_Tourism] 観光力+50%。[NEWLINE][NEWLINE]都心に隣接する平らな土地にのみ建設可能。"),
+		('ja_JP',   'LOC_WON_CL_EMPIRE_STATES_NAME', "エンパイア・ステート・ビルディング"),
+		('ja_JP',   'LOC_WON_CL_EMPIRE_STATES_DESCRIPTION', "この都市の [ICON_GOLD] ゴールド+20%。この都市のすべての{LOC_WONDER_NAME}の [ICON_GOLD] ゴールド+6、 [ICON_Tourism] 観光力+50%。[NEWLINE][NEWLINE]都心に隣接する平らな土地にのみ建設可能。"),
 
-        ('ja_JP',   'LOC_WON_CL_KINKAKU_NAME', "金閣寺"),
-        ('ja_JP',   'LOC_WON_CL_KINKAKU_DESCRIPTION', "この{LOC_WONDER_NAME}から6タイル以内にある聖地区域は、隣接する未開発のタイルの [ICON_CULTURE] 文化力+2。「航空技術」の研究後は、これらの聖地区域が隣接ボーナスの半分に等しい [ICON_TOURISM] 観光力をもたらす。アピールが「最高」のタイルでは、 [ICON_CULTURE] 文化力と [ICON_TOURISM] 観光力のボーナスが2倍になる。[NEWLINE][NEWLINE]湖タイルにのみ建設可能。"),
+		('ja_JP',   'LOC_WON_CL_KINKAKU_NAME', "金閣寺"),
+		('ja_JP',   'LOC_WON_CL_KINKAKU_DESCRIPTION', "この{LOC_WONDER_NAME}から6タイル以内にある聖地区域は、隣接する未開発のタイルの [ICON_CULTURE] 文化力+2。「航空技術」の研究後は、これらの聖地区域が隣接ボーナスの半分に等しい [ICON_TOURISM] 観光力をもたらす。アピールが「最高」のタイルでは、 [ICON_CULTURE] 文化力と [ICON_TOURISM] 観光力のボーナスが2倍になる。[NEWLINE][NEWLINE]湖タイルにのみ建設可能。"),
 
-        ('ja_JP',   'LOC_BUILDING_AL_GYEONGBOK_NAME', "景福宮"),
-        ('ja_JP',   'LOC_BUILDING_AL_GYEONGBOK_DESCRIPTION', "すべての図書館と大学が [ICON_GreatWork_Writing] 傑作 (書物) のスロットを1つ得る。すべてのキャンパス区域から [ICON_GreatWriter] 大著述家ポイント+1。 [ICON_GreatWriter] 大著述家を無料で1人得る。[NEWLINE][NEWLINE]山岳に隣接する平坦なタイルにのみ建設可能。"),
+		('ja_JP',   'LOC_BUILDING_AL_GYEONGBOK_NAME', "景福宮"),
+		('ja_JP',   'LOC_BUILDING_AL_GYEONGBOK_DESCRIPTION', "すべての図書館と大学が [ICON_GreatWork_Writing] 傑作 (書物) のスロットを1つ得る。すべてのキャンパス区域から [ICON_GreatWriter] 大著述家ポイント+1。 [ICON_GreatWriter] 大著述家を無料で1人得る。[NEWLINE][NEWLINE]山岳に隣接する平坦なタイルにのみ建設可能。"),
 
-        ('ja_JP',   'LOC_BUILDING_WON_MONGKOK_NAME', "旺角"),
-        ('ja_JP',   'LOC_BUILDING_WON_MONGKOK_DESCRIPTION', "この都市のすべての区域と{LOC_WONDER_NAME}の [ICON_TOURISM] 観光力+15。建設時に、この都市の区域と{LOC_WONDER_NAME}ごとに [ICON_GOLD] ゴールド300、[ICON_CULTURE] 文化力150を1度だけ獲得する (標準のスピードで)。[NEWLINE][NEWLINE]都心と沿岸に隣接した土地にのみ建設可能。");
+		('ja_JP',   'LOC_BUILDING_WON_MONGKOK_NAME', "旺角"),
+		('ja_JP',   'LOC_BUILDING_WON_MONGKOK_DESCRIPTION', "この都市のすべての区域と{LOC_WONDER_NAME}の [ICON_TOURISM] 観光力+15。建設時に、この都市の区域と{LOC_WONDER_NAME}ごとに [ICON_GOLD] ゴールド300、[ICON_CULTURE] 文化力150を1度だけ獲得する (標準のスピードで)。[NEWLINE][NEWLINE]都心と沿岸に隣接した土地にのみ建設可能。"),
+
+		('ja_JP', 'LOC_BUILDING_AL_SUI_GUSUKU_NAME', '首里城'),
+		('ja_JP', 'LOC_BUILDING_AL_SUI_GUSUKU_DESCRIPTION', 'レベル2以上の有効な同盟1つにつき [ICON_TradeRoute] 交易路の容量+1。[NEWLINE][NEWLINE]首里城がある都市の沿岸タイル1つにつき、同盟国の都市を目的地とする自文明の国際 [ICON_TradeRoute] 交易路の [ICON_Gold] ゴールド+0.5。すべての主要文明と和平状態にある間はこのボーナスが2倍になる。[NEWLINE][NEWLINE]港区域に隣接した丘陵にのみ建設可能。');
 
 --------------------------------------------------------------------------------------------------------------------------
 -- Civilopedia & Quote
@@ -68,3 +71,8 @@ INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
 INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
 ('ja_JP', 'LOC_PEDIA_BUILDING_WON_MONGKOK_1', "旺角は香港の九龍に位置する活気ある地区であり、歴史は数世紀前の漁村時代にまでさかのぼる。その名は広東語で「にぎやかな角」という意味を持ち、その名称どおり今日でも賑わいを見せている。19世紀後半には交通の便の良さから急速な都市化が進み、交易と商業の重要な拠点へと発展した。植民地時代においては、製造業と小売業の中心として栄え、各地から商人や起業家が集まり、経済の発展に寄与した。狭い路地や活気ある市場は、香港の経済力と文化の象徴として人々に知られるようになった。"),
 ('ja_JP', 'LOC_PEDIA_BUILDING_WON_MONGKOK_2', "旺角の歴史は、その活気だけでなく、多様な文化の融合と回復力にも特徴づけられている。時代の移り変わりとともに、さまざまな背景を持つ人々がこの地に集まり、多彩な文化が交差する都市空間が形成された。現在でもその雑踏と市場の賑わいは、香港のエネルギーを体現する風景のひとつである。困難な時代を経てもなお、旺角は商業と文化の発信地としての地位を保ち続けており、伝統と現代性が自然に融合したその雰囲気は、多くの訪問者を惹きつけてやまない。今日の旺角は、香港の不屈の精神を体現する存在として、都市の魅力と活力を象徴している。");
+
+INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text)
+VALUES
+('ja_JP', 'LOC_PEDIA_BUILDING_AL_SUI_GUSUKU_1', '那覇港を見下ろす丘の頂にそびえる首里城（沖縄の言葉でスイグスク）は、約450年にわたって琉球王国の中心であり続けた。築城の時期は定かではない（おそらく14世紀）が、1429年に尚巴志王が争い合っていた沖縄の三山を統一したのち、諸国と良好な関係を築くことで富を得た島国の王宮となった。琉球は明に朝貢し、日本、朝鮮、東南アジアと交易を行った。そのことを大いに誇り、1458年に正殿のため鋳造された万国津梁の鐘には、琉球が船をもって万国の架け橋となることが刻まれている。こうした国柄を反映し、朱塗りの正殿には中国と日本双方の建築様式が取り入れられ、柱には龍が巻きつき、屋根にも龍があしらわれた。しかし友好関係にも限界があった。1609年に薩摩が侵攻し、1879年には日本が王国を正式に併合し、最後の国王を東京へ移した。正殿は1453年、1660年、1709年、1945年、2019年と、火災や砲撃によって5度失われ、そのたびに沖縄の人々は再建してきた。その事実は首里城に対する人々の愛着を物語っているのか、それとも防火対策について何かを物語っているのか。'),
+('ja_JP', 'LOC_BUILDING_AL_SUI_GUSUKU_QUOTE', '「戦世ん終まち　弥勒世んやがてぃ　嘆くなよ臣下　命どぅ宝」[NEWLINE]― 山里永吉『首里城明け渡し』');

@@ -52,6 +52,12 @@
 		<Criteria id="F_Mods__01_Civilizations_Leaders__Others__Jerusalem_InGameCriteria">
 			<ModInUse>71d6dfbe-d130-4df3-82c4-f3d7c5c3600d</ModInUse>
 		</Criteria>
+		<Criteria id="F_Mods__01_Civilizations_Leaders__Others__Korea_FrontEndCriteria">
+			<ModIsEnabled>889f3896-d3c4-43bc-9d79-8a5d0f09329e</ModIsEnabled>
+		</Criteria>
+		<Criteria id="F_Mods__01_Civilizations_Leaders__Others__Korea_InGameCriteria">
+			<ModInUse>889f3896-d3c4-43bc-9d79-8a5d0f09329e</ModInUse>
+		</Criteria>
 		<Criteria id="F_Mods__01_Civilizations_Leaders__Others__Maya_FrontEndCriteria">
 			<ModIsEnabled>be5b6091-8219-4d62-8b75-e2492adbccd8</ModIsEnabled>
 		</Criteria>
@@ -196,6 +202,9 @@
 		</Criteria>
 		<Criteria id="F_Mods__04_GreatPeople__Sumus_InGameCriteria">
 			<ModInUse>5a18be19-df93-4322-a3d5-35c5b5087b36</ModInUse>
+		</Criteria>
+		<Criteria id="F_Mods__05_Resources__CIVITAS_InGameCriteria">
+			<ModInUse>664d17a5-f3be-493a-9332-8e20da1166fa</ModInUse>
 		</Criteria>
 		<Criteria id="F_Mods__05_Resources__Latin_Monopolies_Mode">
 			<ConfigurationValueMatches>
@@ -1326,6 +1335,13 @@
 			</Properties>
 			<File>Mods/01_Civilizations_Leaders/Others/Jerusalem/TCS_Jerusalem_Text.sql</File>
 		</UpdateText>
+		<UpdateText id="DootoonsKoreaRemake_ConfigText">
+			<Criteria>F_Mods__01_Civilizations_Leaders__Others__Korea_FrontEndCriteria</Criteria>
+			<Properties>
+				<LoadOrder>5000</LoadOrder>
+			</Properties>
+			<File>Mods/01_Civilizations_Leaders/Others/Korea/Dootoon_Korea_Text.sql</File>
+		</UpdateText>
 		<UpdateText id="MayaRework_LongCountCalender_Text">
 			<Criteria>F_Mods__01_Civilizations_Leaders__Others__Maya_FrontEndCriteria</Criteria>
 			<Properties>
@@ -2153,6 +2169,13 @@
 			</Properties>
 			<File>Mods/01_Civilizations_Leaders/Others/Jerusalem/TCS_Jerusalem_Text.sql</File>
 		</UpdateText>
+		<UpdateText id="DootoonsKoreaRemake_Text">
+			<Criteria>F_Mods__01_Civilizations_Leaders__Others__Korea_InGameCriteria</Criteria>
+			<Properties>
+				<LoadOrder>5200</LoadOrder>
+			</Properties>
+			<File>Mods/01_Civilizations_Leaders/Others/Korea/Dootoon_Korea_Text.sql</File>
+		</UpdateText>
 		<UpdateText id="MayaRework_LongCountCalender_Text">
 			<Criteria>F_Mods__01_Civilizations_Leaders__Others__Maya_InGameCriteria</Criteria>
 			<Properties>
@@ -2404,6 +2427,29 @@
 			<File>Mods/04_GreatPeople/Sumus/PLATI_Localisation.xml</File>
 		</UpdateText>
 		<DoNothing id="Resources_JP_Translation_Disabler">
+			<Criteria>F_Mods__05_Resources__CIVITAS_InGameCriteria</Criteria>
+			<Properties>
+				<LoadOrder>-1</LoadOrder>
+			</Properties>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="CIVITAS_ResourcesText"></Exclude>
+			<Exclude mod_id="3fb98cfd-657b-4092-af52-47f4bfd1e1c0" action_id="CIVITAS_ResourcesMODEText"></Exclude>
+		</DoNothing>
+		<UpdateText id="UpdateText">
+			<Criteria>F_Mods__05_Resources__CIVITAS_InGameCriteria</Criteria>
+			<Properties>
+				<LoadOrder>10</LoadOrder>
+			</Properties>
+			<File>Mods/05_Resources/CIVITAS/p0k_Resources_Localisation.sql</File>
+		</UpdateText>
+		<UpdateText id="Monopolies_UpdateText">
+			<Criteria>F_Mods__05_Resources__CIVITAS_InGameCriteria</Criteria>
+			<Criteria>Monopolies_Mode</Criteria>
+			<Properties>
+				<LoadOrder>15</LoadOrder>
+			</Properties>
+			<File>Mods/05_Resources/CIVITAS/p0k_Resources_MODE_Localisation.sql</File>
+		</UpdateText>
+		<DoNothing id="Resources_JP_Translation_Disabler">
 			<Criteria>F_Mods__05_Resources__Latin_InGameCriteria</Criteria>
 			<Properties>
 				<LoadOrder>-1</LoadOrder>
@@ -2414,7 +2460,7 @@
 		<UpdateText id="UpdateText">
 			<Criteria>F_Mods__05_Resources__Latin_InGameCriteria</Criteria>
 			<Properties>
-				<LoadOrder>15</LoadOrder>
+				<LoadOrder>10</LoadOrder>
 			</Properties>
 			<File>Mods/05_Resources/Latin/Latin American Resources_jp.sql</File>
 		</UpdateText>
@@ -2437,7 +2483,7 @@
 		<UpdateText id="AltEconLocalisation">
 			<Criteria>F_Mods__05_Resources__Suk_Oceans_InGameCriteria</Criteria>
 			<Properties>
-				<LoadOrder>6</LoadOrder>
+				<LoadOrder>10</LoadOrder>
 			</Properties>
 			<Criteria>F_Mods__05_Resources__Suk_Oceans_Monopolies_Mode</Criteria>
 			<Criteria>F_Mods__05_Resources__Suk_Oceans_Suk_Oceans_Mode</Criteria>
@@ -2454,7 +2500,7 @@
 		<UpdateText id="UpdateText">
 			<Criteria>F_Mods__05_Resources__Suk_Res_InGameCriteria</Criteria>
 			<Properties>
-				<LoadOrder>15</LoadOrder>
+				<LoadOrder>10</LoadOrder>
 			</Properties>
 			<File>Mods/05_Resources/Suk_Res/Sukritact Resources_jp.sql</File>
 		</UpdateText>
@@ -4360,6 +4406,7 @@
 		<File>Mods/01_Civilizations_Leaders/Others/China/ChineseDynastyUniques_Text.sql</File>
 		<File>Mods/01_Civilizations_Leaders/Others/Egypt/Necropolis_Localisation.sql</File>
 		<File>Mods/01_Civilizations_Leaders/Others/Jerusalem/TCS_Jerusalem_Text.sql</File>
+		<File>Mods/01_Civilizations_Leaders/Others/Korea/Dootoon_Korea_Text.sql</File>
 		<File>Mods/01_Civilizations_Leaders/Others/Maya/MayaRework_LongCount_ConfigText.sql</File>
 		<File>Mods/01_Civilizations_Leaders/Others/Maya/MayaRework_LongCount_Text.sql</File>
 		<File>Mods/01_Civilizations_Leaders/Sukritact/Egypt/Suk_EgyptRework_Localisation.sql</File>
@@ -4405,6 +4452,8 @@
 		<File>Mods/04_GreatPeople/Sovereigns/GreatSovereigns_Localisation.xml</File>
 		<File>Mods/04_GreatPeople/Sumus/PLATI_Localisation.xml</File>
 		<File>Mods/04_GreatPeople/Sumus/SumusMagnus_Config_Text.xml</File>
+		<File>Mods/05_Resources/CIVITAS/p0k_Resources_Localisation.sql</File>
+		<File>Mods/05_Resources/CIVITAS/p0k_Resources_MODE_Localisation.sql</File>
 		<File>Mods/05_Resources/Latin/Latin American Resources_MODE_jp.sql</File>
 		<File>Mods/05_Resources/Latin/Latin American Resources_jp.sql</File>
 		<File>Mods/05_Resources/Suk_Oceans/Suk_AltEcon_Localisation.sql</File>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="889f3896-d3c4-43bc-9d79-8a5d0f09329e">
+	<ActionCriteria>	
+	</ActionCriteria>
+
+	<FrontEndActions>
+	
+		<!-- Dootoon's Korea Remake -->
+		<UpdateText id="DootoonsKoreaRemake_ConfigText">
+			<Properties><LoadOrder>5000</LoadOrder></Properties>
+			<File>Dootoon_Korea_Text.sql</File>
+		</UpdateText>
+				
+	</FrontEndActions>
+
+	<InGameActions>
+
+		<!-- Dootoon's Korea Remake -->
+		<UpdateText id="DootoonsKoreaRemake_Text">
+			<Properties><LoadOrder>5200</LoadOrder></Properties>
+			<File>Dootoon_Korea_Text.sql</File>
+		</UpdateText>
+				
+	</InGameActions>
+</Mod>
