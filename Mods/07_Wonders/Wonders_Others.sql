@@ -35,7 +35,7 @@ INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
 ('ja_JP', 'LOC_BUILDING_LAKHTA_CENTER_DESCRIPTION', '[ICON_TradeRoute] 交易路の容量+2。完成すると、この都市に交易商ユニットを2つ得る。[NEWLINE][NEWLINE]自文明のすべての国際 [ICON_TradeRoute] 交易路の [ICON_Science] 科学力+3、 [ICON_Production] 生産力+2。[NEWLINE][NEWLINE]港区域に隣接した平らな土地にのみ建設可能。'),
 
 ('ja_JP', 'LOC_BUILDING_SMOLNY_CATHEDRAL_NAME', 'スモーリヌイ大聖堂'),
-('ja_JP', 'LOC_BUILDING_SMOLNY_CATHEDRAL_DESCRIPTION', 'この都市の傑作 (書物) の [ICON_Science] 科学力+2。[NEWLINE][NEWLINE]川に隣接した平らな土地にのみ建設可能。');
+('ja_JP', 'LOC_BUILDING_SMOLNY_CATHEDRAL_DESCRIPTION', 'この都市の劇場広場区域の建造物1つにつき [ICON_Science] 科学力+2 (最大+6)。[NEWLINE][NEWLINE]川に隣接した平らな土地にのみ建設可能。');
 
 UPDATE LocalizedText
 SET Text = '完成すると、隣接する運河区域が1つまたは2つ、自動的に建設される。海洋ユニットが運河の{LOC_WONDER_NAME}タイルを通行可能になる。[NEWLINE][NEWLINE]建設するタイルを挟んで向かい合う2つの隣接タイルのうち、1つはパナマ運河の建設タイルと連結する運河区域を築けるタイルで、もう1つは都市か水域タイル、あるいは連結する運河を築けるタイルでなければならない。森林、湿地、熱帯雨林を除去せずに建設できる。[NEWLINE][NEWLINE]この都市で工兵が訓練できるようになる。工兵の [ICON_MOVEMENT] 移動力+2、 [ICON_CHARGES] 労働力+2。運河、ダム、用水路区域から [ICON_POWER] 電力+2。これらの区域は森林、湿地、熱帯雨林を除去せずに建設できるようになる。'
